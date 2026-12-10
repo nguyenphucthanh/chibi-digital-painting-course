@@ -25,6 +25,18 @@ const lessons4 = [
   { n: 2, title: 'Vẽ bàn tay và bàn chân', tags: ['Tay', 'Chân'] },
   { n: 3, title: 'Trang phục người Do Thái', tags: ['Trang phục'] },
 ].map((l) => ({ ...l, href: `/chibi-drawing-level-1/buoi-4-tiet-${l.n}`, goal: goal4, duration: '60 phút' }));
+const goal5 = 'Nắm đường tầm mắt, điểm tụ; đo chiều cao và chia khoảng cách bằng đường chéo; vẽ căn phòng 1 điểm tụ.';
+const lessons5 = [
+  { n: 1, title: 'Làm quen phối cảnh 1 điểm tụ', tags: ['Tầm mắt', 'Điểm tụ'] },
+  { n: 2, title: 'Đường giống & chia khoảng cách bằng đường chéo', tags: ['Đo chiều cao', 'Đường chéo'] },
+  { n: 3, title: 'Vẽ nội thất căn phòng', tags: ['Căn phòng'] },
+].map((l) => ({ ...l, href: `/chibi-drawing-level-1/buoi-5-tiet-${l.n}`, goal: goal5, duration: '60 phút' }));
+const goal6 = 'Vẽ tranh đơn giản có nhân vật trong phối cảnh: không gian hài hòa, tỉ lệ các đối tượng đúng.';
+const lessons6 = [
+  { n: 1, title: 'Ôn phối cảnh & đo chiều cao hai nhân vật', tags: ['Ôn tập', 'Đo chiều cao'] },
+  { n: 2, title: 'Kiểm tra: tranh 2 nhân vật (phần 1)', tags: ['Kiểm tra'] },
+  { n: 3, title: 'Kiểm tra: hoàn thiện bức tranh (phần 2)', tags: ['Kiểm tra'] },
+].map((l) => ({ ...l, href: `/chibi-drawing-level-1/buoi-6-tiet-${l.n}`, goal: goal6, duration: '60 phút' }));
 ---
 
 <CourseIndex
@@ -33,13 +45,15 @@ const lessons4 = [
   badge="Giáo án chuẩn A4 • 210 × 297 mm"
   meta={[{ label: 'Đối tượng', value: 'Người mới bắt đầu' }]}
   stats={[
-    { num: 4, label: 'Buổi học' },
-    { num: 12, label: 'Tiết giáo án' },
+    { num: 6, label: 'Buổi học' },
+    { num: 18, label: 'Tiết giáo án' },
     { num: "60'", label: 'Mỗi tiết' },
   ]}
   sessions={[{ n: 1, title: 'Làm quen, luyện nét – khối đầu nhân vật', accent: '#FF8A65', lessons },
     { n: 2, title: 'Khuôn mặt, biểu cảm, tóc', accent: '#3B82A6', lessons: lessons2 },
     { n: 3, title: 'Khung xương, tỉ lệ, khối cơ thể, đắp thịt', accent: '#7C6BC4', lessons: lessons3 },
-    { n: 4, title: 'Trang phục, ký họa dáng, động tác - tư thế nâng cao', accent: '#F06292', lessons: lessons4 }]}
+    { n: 4, title: 'Trang phục, ký họa dáng, động tác - tư thế nâng cao', accent: '#F06292', lessons: lessons4 },
+    { n: 5, title: 'Phối cảnh 1 điểm tụ', accent: '#FFB74D', lessons: lessons5 },
+    { n: 6, title: 'Nhân vật trong phối cảnh', accent: '#9575CD', lessons: lessons6 }]}
   footer="Giáo trình Chibi Drawing Level 1"
 />

@@ -1,0 +1,32 @@
+---
+import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard } from '../../components/lesson';
+---
+
+<ChibiLessonLayout session={5} n={1} title="Làm quen phối cảnh 1 điểm tụ" goal="Hiểu đường tầm mắt và điểm tụ; vẽ được 9 khối hộp ở 9 vị trí quanh đường tầm mắt." sessionTitle="Phối cảnh 1 điểm tụ">
+  <Fragment slot="visual"><div class="header-visual"><svg width="120" height="90" viewBox="0 0 120 90" fill="none" stroke="#C97010" stroke-width="1.6"><line x1="0" y1="45" x2="120" y2="45" stroke-dasharray="4 3"/><circle cx="60" cy="45" r="3" fill="#C97010"/><rect x="38" y="30" width="44" height="30"/><path d="M38 30L8 6M82 30L112 6M38 60L8 84M82 60L112 84" stroke-width="1"/></svg></div></Fragment>
+
+    <SubBlock title="Kiến thức cơ bản">
+      <BulletList>
+        <li><strong>Đường tầm mắt</strong> (đường chân trời): đường ngang <strong>ngang tầm mắt người nhìn</strong>. Vật nằm trên đường này ta thấy mặt dưới, nằm dưới đường này ta thấy mặt trên.</li>
+        <li><strong>Điểm tụ</strong>: điểm <strong>nằm trên đường tầm mắt</strong> mà mọi đường song song đi xa người xem đều <strong>chụm về</strong>. Phối cảnh 1 điểm tụ chỉ có <strong>1 điểm</strong> này.</li>
+        <li>Trong 1 điểm tụ: đường <strong>ngang</strong> và <strong>dọc</strong> luôn giữ nguyên; chỉ các đường <strong>đi sâu vào trong</strong> mới hướng về điểm tụ.</li>
+      </BulletList>
+    </SubBlock>
+    <SubBlock title="Thực hành: 9 khối hộp ở 9 vị trí">
+      <ol class="steps">
+        <li>Đặt <strong>đường tầm mắt nằm ngang giữa tờ giấy</strong>.</li>
+        <li>Chấm <strong>điểm tụ ở giữa đường tầm mắt</strong>.</li>
+        <li>Chia tờ giấy thành lưới <strong>3 × 3</strong>, mỗi ô vẽ một hộp: trên-trái, trên-giữa, trên-phải; giữa-trái, giữa-giữa, giữa-phải; dưới-trái, dưới-giữa, dưới-phải.</li>
+        <li>Mỗi hộp: vẽ <strong>mặt trước là hình chữ nhật</strong> → nối <strong>4 góc về điểm tụ</strong> → chốt độ sâu bằng 1 đường ngang + 1 đường dọc.</li>
+        <li>Quan sát: hộp <strong>trên đường tầm mắt thấy mặt dưới</strong>, hộp <strong>dưới thấy mặt trên</strong>, hộp <strong>trúng đường tầm mắt</strong> chỉ thấy mặt trước (và mặt bên).</li>
+      </ol>
+    </SubBlock>
+    <CompareGrid>
+      <CompareCard kind="do"><Fragment slot="desc">Mọi đường sâu <strong>đều đi về cùng 1 điểm tụ</strong>, ngang/dọc giữ thẳng.</Fragment></CompareCard>
+      <CompareCard kind="dont"><Fragment slot="desc">Đường sâu <strong>chĩa lệch</strong> mỗi hộp một hướng → khối bị vênh, không cùng không gian.</Fragment></CompareCard>
+    </CompareGrid>
+
+  <Fragment slot="in-class">Vẽ <strong>9 khối hộp ở 9 vị trí</strong> quanh đường tầm mắt và điểm tụ.</Fragment>
+  <Fragment slot="homework">Vẽ lại bộ <strong>9 hộp</strong> với đường tầm mắt đặt <strong>cao</strong> và <strong>thấp</strong> hơn, so sánh các mặt nhìn thấy.</Fragment>
+</ChibiLessonLayout>

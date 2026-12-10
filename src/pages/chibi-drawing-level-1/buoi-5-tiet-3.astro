@@ -1,0 +1,35 @@
+---
+import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard } from '../../components/lesson';
+---
+
+<ChibiLessonLayout session={5} n={3} title="Vẽ nội thất căn phòng 1 điểm tụ" goal="Vẽ hoàn chỉnh căn phòng 4 m × 3 m có sàn lát gạch và nội thất cơ bản trong phối cảnh 1 điểm tụ." sessionTitle="Phối cảnh 1 điểm tụ">
+  <Fragment slot="visual"><div class="header-visual"><img src="/assets/1vp-dividing-2.png" alt="" style="height:90px;width:auto" /></div></Fragment>
+
+    <SubBlock title="Yêu cầu bản vẽ">
+      <BulletList>
+        <li><strong>Tường đối diện ngang</strong> 4 m, cao 3 m.</li>
+        <li><strong>Mặt sàn</strong> chia ô gạch vuông <strong>0,5 × 0,5 m</strong>.</li>
+        <li><strong>Nội thất</strong>: 1 giường, 1 tủ quần áo, 1 bàn học, cửa ra vào, cửa sổ.</li>
+        <li>Nội thất khác nếu thích.</li>
+      </BulletList>
+    </SubBlock>
+    <SubBlock title="Các bước vẽ">
+      <ol class="steps">
+        <li>Vẽ <strong>tường đối diện</strong> (hình chữ nhật tỉ lệ 4 : 3), đặt <strong>đường tầm mắt</strong> ở khoảng <strong>1,5 m</strong> và <strong>điểm tụ</strong> ở giữa.</li>
+        <li>Nối <strong>4 góc tường</strong> về điểm tụ rồi chốt khung ngoài → ra <strong>trần, sàn, 2 tường bên</strong>.</li>
+        <li>Chia <strong>cạnh dưới tường thành 8 phần</strong> (4 m ÷ 0,5 m), nối từng điểm chia về điểm tụ.</li>
+        <li>Chia <strong>độ sâu sàn thành các hàng gạch</strong> bằng đường chéo / điểm đo (xem Tiết 2) → hoàn thành <strong>lưới gạch</strong>.</li>
+        <li>Dùng lưới gạch làm thước dựng <strong>khối nội thất</strong>: giường, tủ, bàn học nằm trên số ô tương ứng; chiều cao lấy bằng <strong>đường giống</strong>.</li>
+        <li>Đặt <strong>cửa ra vào, cửa sổ</strong> lên tường (cửa tường bên: các cạnh đi về điểm tụ).</li>
+        <li>Xóa nét phụ, <strong>chốt nét</strong> chính, thêm chi tiết nhỏ.</li>
+      </ol>
+    </SubBlock>
+    <CompareGrid>
+      <CompareCard kind="do"><Fragment slot="desc">Dựng nội thất <strong>trên lưới gạch</strong> → kích thước và vị trí đúng phối cảnh.</Fragment></CompareCard>
+      <CompareCard kind="dont"><Fragment slot="desc">Vẽ đồ <strong>tùy hứng</strong> từng món → món lệch điểm tụ, căn phòng <strong>méo</strong>.</Fragment></CompareCard>
+    </CompareGrid>
+
+  <Fragment slot="in-class">Vẽ <strong>khung phòng, lưới gạch</strong> và các nội thất chính.</Fragment>
+  <Fragment slot="homework">Hoàn thiện <strong>căn phòng</strong> với đủ nội thất yêu cầu, có thể thêm nội thất khác tùy thích.</Fragment>
+</ChibiLessonLayout>

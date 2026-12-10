@@ -1,0 +1,49 @@
+---
+import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard } from '../../components/lesson';
+---
+
+<ChibiLessonLayout session={5} n={2} title="Đường giống, mượn điểm tụ & chia khoảng cách" goal="Đo chiều cao nhân vật ở nhiều vị trí bằng đường giống; chia khoảng cách đều trong không gian bằng đường chéo." sessionTitle="Phối cảnh 1 điểm tụ">
+  <Fragment slot="visual"><div class="header-visual"><img src="/assets/1vp-dividing-1.png" alt="" style="height:90px;width:auto" /></div></Fragment>
+
+    <SubBlock title="Tiết 2a: Đường giống & mượn điểm tụ để đo chiều cao">
+      <ol class="steps">
+        <li>Vẽ <strong>1 nhân vật mẫu</strong> đứng ở một vị trí, <strong>đầu đúng đường tầm mắt</strong> (mắt người nhìn = tầm mắt).</li>
+        <li>Từ <strong>đỉnh đầu</strong> và <strong>gót chân</strong> nhân vật, kẻ 2 đường <strong>về điểm tụ</strong> (đây là <strong>đường giống</strong>).</li>
+        <li>Nhân vật khác đứng ở bất kỳ vị trí nào: <strong>đầu và chân nằm trong 2 đường này</strong> → cùng chiều cao.</li>
+        <li><strong>Mượn điểm tụ</strong>: muốn nhân vật cao hơn/thấp hơn, lấy tỉ lệ theo nhân vật mẫu (vd. cao 1,5 lần) rồi kẻ về điểm tụ.</li>
+        <li>Người <strong>xa</strong> thì nhỏ dần nhưng <strong>đầu luôn chạm đường tầm mắt</strong> (nếu cùng chiều cao với người nhìn).</li>
+      </ol>
+    </SubBlock>
+    <SubBlock title="Tiết 2b: Đường chéo chia khoảng cách đều trong không gian">
+      <p style="font-size:11.8px;line-height:1.48;margin-bottom:6px">Vật càng xa càng bị <strong>co lại</strong>, nên không thể chia bằng thước. Ta dùng <strong>đường chéo</strong> để chia.</p>
+      <VisualBox label="Chia 2 phần và chia 3 phần"><img src="/assets/1vp-dividing-1.png" style="max-width: 100%; height: auto;" /></VisualBox>
+      <p class="steps" style="font-weight:700;margin:6px 0 2px">Trường hợp 1: Chia đôi</p>
+      <ol class="steps">
+        <li>Vẽ mặt phẳng là hình thang giữa <strong>2 đường tụ</strong>.</li>
+        <li>Kẻ <strong>2 đường chéo</strong>, giao điểm <strong>A</strong> là <strong>tâm</strong> mặt phẳng.</li>
+        <li>Kẻ <strong>đường dọc qua A</strong> → chia mặt phẳng thành 2 phần đều nhau. Phần gần người xem trông <strong>lớn hơn</strong>.</li>
+      </ol>
+      <p class="steps" style="font-weight:700;margin:6px 0 2px">Trường hợp 2: Chia ba</p>
+      <ol class="steps">
+        <li>Làm như chia đôi: có 2 đường chéo, tâm <strong>A</strong>, đường dọc qua A cắt cạnh trên tại <strong>B</strong>.</li>
+        <li>Nối <strong>B với 2 góc dưới C và C'</strong>. Các đường này cắt đường chéo tại <strong>D</strong> và <strong>D'</strong>.</li>
+        <li>Kẻ <strong>đường dọc qua D và D'</strong> → mặt phẳng chia thành <strong>3 phần đều</strong>.</li>
+      </ol>
+      <VisualBox label="Chia nhiều phần (n phần) bằng điểm đo"><img src="/assets/1vp-dividing-2.png" style="max-width: 100%; height: auto;" /></VisualBox>
+      <p class="steps" style="font-weight:700;margin:6px 0 2px">Trường hợp 3: Chia nhiều phần (4, 6, 8…)</p>
+      <ol class="steps">
+        <li>Kẻ <strong>đường tầm mắt</strong> qua điểm tụ <strong>F</strong>; lấy <strong>E</strong> là điểm trên đường tầm mắt, nằm ở <strong>cạnh gần F</strong> của mặt phẳng.</li>
+        <li>Từ góc dưới gần người xem, kẻ <strong>1 đường song song đường tầm mắt</strong> rồi <strong>chia đều</strong> thành n phần bằng thước.</li>
+        <li>Nối <strong>E tới từng điểm chia</strong>, kéo dài cho cắt đường tụ phía dưới.</li>
+        <li>Từ mỗi giao điểm, kẻ <strong>đường dọc</strong> (nét đỏ) lên → mặt phẳng chia thành n phần, <strong>thu nhỏ dần</strong> về điểm tụ.</li>
+      </ol>
+    </SubBlock>
+    <CompareGrid>
+      <CompareCard kind="do"><Fragment slot="desc">Chia theo <strong>đường chéo / điểm đo</strong> → khoảng cách <strong>nhỏ dần đúng phối cảnh</strong>.</Fragment></CompareCard>
+      <CompareCard kind="dont"><Fragment slot="desc">Chia <strong>đều bằng mắt</strong> các phần xa gần bằng nhau → sàn, hàng rào trông <strong>phẳng, sai chiều sâu</strong>.</Fragment></CompareCard>
+    </CompareGrid>
+
+  <Fragment slot="in-class">Đặt nhiều nhân vật cùng chiều cao bằng <strong>đường giống</strong>; chia mặt phẳng thành <strong>2, 3 và 6 phần</strong>.</Fragment>
+  <Fragment slot="homework">Vẽ <strong>hành lang có 8 ô gạch sàn</strong> bằng kỹ thuật chia khoảng cách, đặt thêm <strong>3 nhân vật</strong> bằng đường giống.</Fragment>
+</ChibiLessonLayout>

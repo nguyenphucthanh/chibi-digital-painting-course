@@ -1,0 +1,32 @@
+---
+import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard } from '../../components/lesson';
+---
+
+<ChibiLessonLayout session={6} n={1} title="Ôn phối cảnh 1 điểm tụ & đo chiều cao hai nhân vật" goal="Ôn lại phối cảnh 1 điểm tụ; đặt 2 nhân vật đúng tỉ lệ chiều cao ở các vị trí xa gần khác nhau." sessionTitle="Nhân vật trong phối cảnh">
+  <Fragment slot="visual"><div class="header-visual"><svg width="120" height="90" viewBox="0 0 120 90" fill="none" stroke="#6E4EB0" stroke-width="1.6"><line x1="0" y1="40" x2="120" y2="40" stroke-dasharray="4 3"/><circle cx="108" cy="40" r="3" fill="#6E4EB0"/><path d="M10 20L108 40M10 84L108 40" stroke-width="1"/><line x1="22" y1="22" x2="22" y2="82"/><line x1="64" y1="30" x2="64" y2="62"/></svg></div></Fragment>
+
+    <SubBlock title="Ôn nhanh">
+      <BulletList>
+        <li><strong>Đường tầm mắt</strong> và <strong>điểm tụ</strong>; các đường đi sâu đều <strong>chụm về điểm tụ</strong>.</li>
+        <li>Chia khoảng cách bằng <strong>đường chéo</strong> (Buổi 5, Tiết 2) để lát sàn, đặt vật theo ô.</li>
+      </BulletList>
+    </SubBlock>
+    <SubBlock title="Kỹ thuật đo chiều cao hai nhân vật">
+      <ol class="steps">
+        <li>Đặt <strong>đường tầm mắt</strong> và <strong>điểm tụ</strong>. Vẽ <strong>nhân vật A</strong> ở gần, chốt chiều cao.</li>
+        <li>Từ <strong>đỉnh đầu và gót chân A</strong>, kẻ 2 đường <strong>về điểm tụ</strong> (đường giống).</li>
+        <li>Chọn vị trí đứng của <strong>nhân vật B</strong> ở xa hơn. Kẻ <strong>đường dọc</strong> tại đó, cắt 2 đường giống → đoạn cắt là <strong>chiều cao B</strong> (cùng chiều cao với A).</li>
+        <li>B <strong>thấp hơn / cao hơn A</strong>: lấy tỉ lệ trên đoạn đó (vd. B bằng 3/4 A) rồi vẽ theo.</li>
+        <li><strong>Mẹo tầm mắt</strong>: nếu A và B cao bằng người nhìn thì <strong>đầu cả hai chạm đường tầm mắt</strong>; người thấp hơn (trẻ em) <strong>đầu nằm dưới</strong> đường này.</li>
+        <li>Vẽ <strong>chibi lên trên khung đo</strong>: đầu, thân, chân đúng chiều cao đã đo, chân đứng trên <strong>lưới sàn</strong>.</li>
+      </ol>
+    </SubBlock>
+    <CompareGrid>
+      <CompareCard kind="do"><Fragment slot="desc">Mọi nhân vật đo bằng <strong>cùng 2 đường giống</strong> → tỉ lệ nhất quán.</Fragment></CompareCard>
+      <CompareCard kind="dont"><Fragment slot="desc">Vẽ nhân vật xa <strong>nhỏ theo cảm giác</strong> → hai người cao lệch, như đứng <strong>không cùng mặt sàn</strong>.</Fragment></CompareCard>
+    </CompareGrid>
+
+  <Fragment slot="in-class">Đặt <strong>2 nhân vật</strong> ở 2 độ xa khác nhau trên lưới sàn, đo chiều cao bằng đường giống.</Fragment>
+  <Fragment slot="homework">Luyện đặt <strong>3 nhân vật</strong> có chiều cao khác nhau trong 1 căn phòng; <strong>phác ý tưởng</strong> cho bài kiểm tra (2 nhân vật tương tác).</Fragment>
+</ChibiLessonLayout>

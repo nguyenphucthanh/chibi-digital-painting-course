@@ -1,0 +1,28 @@
+---
+import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard } from '../../components/lesson';
+---
+
+<ChibiLessonLayout session={6} n={2} title="Kiểm tra: tranh 2 nhân vật tương tác (phần 1)" goal="Vận dụng toàn bộ kiến thức đã học để vẽ tranh có 2 nhân vật tương tác và background đơn giản." sessionTitle="Nhân vật trong phối cảnh">
+  <Fragment slot="visual"><div class="header-visual"><svg width="120" height="90" viewBox="0 0 120 90" fill="none" stroke="#6E4EB0" stroke-width="1.6"><rect x="10" y="12" width="100" height="66" rx="4"/><circle cx="42" cy="38" r="9"/><circle cx="78" cy="42" r="9"/><path d="M42 47v22M78 51v18M20 69H100" stroke-width="1.2"/></svg></div></Fragment>
+
+    <SubBlock title="Đề bài kiểm tra">
+      <BulletList>
+        <li>Vẽ <strong>1 bức tranh hoàn chỉnh</strong>: <strong>2 nhân vật</strong> đang <strong>tương tác</strong> với nhau (trò chuyện, trao đồ, ngồi cùng bàn…) và <strong>1 background đơn giản</strong>.</li>
+        <li>Vận dụng <strong>toàn bộ kiến thức đã học</strong>: khối đầu, biểu cảm, khung xương, tay/chân, trang phục, phối cảnh.</li>
+        <li>Yêu cầu: <strong>phối cảnh đơn giản, hài hòa</strong>, có cảm nhận không gian, <strong>tỉ lệ giữa các đối tượng đúng</strong>.</li>
+      </BulletList>
+    </SubBlock>
+    <SubBlock title="Các bước thực hiện">
+      <ol class="steps">
+        <li><strong>Phác bố cục</strong> (thumbnail) 2-3 phương án; chọn 1 phương án rõ nhân vật chính.</li>
+        <li>Dựng <strong>đường tầm mắt, điểm tụ, mặt sàn</strong> và background (phòng, hành lang, lớp học…).</li>
+        <li>Đặt <strong>2 nhân vật</strong> bằng đường giống; vẽ <strong>khung xương</strong> thể hiện động tác tương tác.</li>
+        <li><strong>Đắp thịt</strong>, vẽ đầu, biểu cảm, tóc, trang phục, tay chân.</li>
+        <li>Thêm <strong>đồ vật</strong> nhỏ của background dựa trên lưới sàn.</li>
+        <li>Chốt nét, xóa nét phụ.</li>
+      </ol>
+    </SubBlock>
+  <Fragment slot="in-class">Phác bố cục, dựng <strong>phối cảnh</strong> và đặt <strong>2 nhân vật</strong> trong bài kiểm tra.</Fragment>
+  <Fragment slot="homework">Tiếp tục hoàn thiện <strong>bức tranh</strong> ở nhà nếu chưa xong.</Fragment>
+</ChibiLessonLayout>
