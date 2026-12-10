@@ -1,0 +1,33 @@
+---
+import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, SkeletonGuide } from '../../components/lesson';
+---
+
+<ChibiLessonLayout session={3} n={3} title="Đắp thịt" goal="Chuyển từ khung xương thành cơ thể chibi hoàn chỉnh: tay chân có khối thay vì là đường thẳng." sessionTitle="Khung xương, tỉ lệ, khối cơ thể, đắp thịt">
+  <Fragment slot="visual"><div class="header-visual"><SkeletonGuide view="front" flesh size={90} /></div></Fragment>
+
+    <SubBlock title="Từ khung xương đến cơ thể">
+      <VisualBox label="Trước và sau khi đắp thịt">
+        <div style="display:flex;justify-content:space-around;align-items:flex-end"><SkeletonGuide view="front" size={120} /><SkeletonGuide view="front" flesh size={120} /></div>
+        <Fragment slot="caption">Khung xương • Đã đắp thịt</Fragment>
+      </VisualBox>
+      <BulletList>
+        <li>Tay, chân <strong>thay vì là đường thẳng như cây que</strong> thì giờ có <strong>khối</strong>.</li>
+        <li>Vẽ khối <strong>bao quanh</strong> đường xương, khớp là chỗ thắt lại.</li>
+        <li>Thân là hình thang + bán nguyệt đã có, chỉ <strong>bo nét</strong> thành hình thể.</li>
+      </BulletList>
+    </SubBlock>
+    <SubBlock title="Đắp thịt ở 3 góc">
+      <VisualBox label="Ba góc đã đắp thịt">
+        <div style="display:flex;justify-content:space-around;align-items:flex-end"><SkeletonGuide view="front" flesh size={100} /><SkeletonGuide view="three-quarter" flesh size={100} /><SkeletonGuide view="half" flesh size={100} /></div>
+        <Fragment slot="caption">Góc thẳng • Góc 3/4 • Góc 1/2</Fragment>
+      </VisualBox>
+    </SubBlock>
+    <CompareGrid>
+      <CompareCard kind="do"><Fragment slot="desc">Khối tay chân <strong>bám theo đường xương</strong>.</Fragment></CompareCard>
+      <CompareCard kind="dont"><Fragment slot="desc">Vẽ khối <strong>lệch khỏi xương</strong> → tỉ lệ sai, tay chân méo.</Fragment></CompareCard>
+    </CompareGrid>
+
+  <Fragment slot="in-class">Đắp thịt lên khung xương ở <strong>3 góc</strong>.</Fragment>
+  <Fragment slot="homework">Vẽ <strong>3 cơ thể chibi hoàn chỉnh ở 3 góc khác nhau</strong> (đã đắp thịt).</Fragment>
+</ChibiLessonLayout>

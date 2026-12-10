@@ -13,6 +13,12 @@ const lessons2 = [
   { n: 2, title: 'Vẽ cảm xúc trên khuôn mặt', tags: ['Biểu cảm'] },
   { n: 3, title: 'Vẽ tóc', tags: ['Tóc nam/nữ'] },
 ].map((l) => ({ ...l, href: `/chibi-drawing-level-1/buoi-2-tiet-${l.n}`, goal: goal2, duration: '60 phút' }));
+const goal3 = 'Nắm tỉ lệ khung xương chibi 2-3-4 đầu ở 3 góc; đắp thịt thành cơ thể hoàn chỉnh.';
+const lessons3 = [
+  { n: 1, title: 'Nắm vững tỉ lệ khung xương', tags: ['Tỉ lệ'] },
+  { n: 2, title: 'Khung xương xoay góc 1/2 và 3/4', tags: ['Xoay góc'] },
+  { n: 3, title: 'Đắp thịt', tags: ['Khối cơ thể'] },
+].map((l) => ({ ...l, href: `/chibi-drawing-level-1/buoi-3-tiet-${l.n}`, goal: goal3, duration: '60 phút' }));
 ---
 
 <CourseIndex
@@ -21,11 +27,12 @@ const lessons2 = [
   badge="Giáo án chuẩn A4 • 210 × 297 mm"
   meta={[{ label: 'Đối tượng', value: 'Người mới bắt đầu' }]}
   stats={[
-    { num: 2, label: 'Buổi học' },
-    { num: 6, label: 'Tiết giáo án' },
+    { num: 3, label: 'Buổi học' },
+    { num: 9, label: 'Tiết giáo án' },
     { num: "60'", label: 'Mỗi tiết' },
   ]}
   sessions={[{ n: 1, title: 'Làm quen, luyện nét – khối đầu nhân vật', accent: '#FF8A65', lessons },
-    { n: 2, title: 'Khuôn mặt, biểu cảm, tóc', accent: '#3B82A6', lessons: lessons2 }]}
+    { n: 2, title: 'Khuôn mặt, biểu cảm, tóc', accent: '#3B82A6', lessons: lessons2 },
+    { n: 3, title: 'Khung xương, tỉ lệ, khối cơ thể, đắp thịt', accent: '#7C6BC4', lessons: lessons3 }]}
   footer="Giáo trình Chibi Drawing Level 1"
 />

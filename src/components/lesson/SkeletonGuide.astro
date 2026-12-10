@@ -1,0 +1,39 @@
+---
+// Chibi skeleton guide (2-3-4 heads). Body yaws around a fixed centre axis: x = 60 + offset * cos(angle).
+// front = 0°, three-quarter = slight turn, half = 90° (side view: only the near arm and leg show).
+interface Props { view: 'front' | 'half' | 'three-quarter'; flesh?: boolean; size?: number }
+const { view, flesh = false, size = 150 } = Astro.props;
+const half = view === 'half';
+const k = { front: 1, 'three-quarter': 0.8, half: 0 }[view]; // cos of yaw: scales lateral joint offsets
+const X = (x: number) => 60 + (x - 60) * k;
+const ink = '#2B2D42', bone = '#3B82A6', joint = '#D85C37', skin = '#FFF3EE';
+// torso half-width factor: never zero in side view (torso has depth)
+const t = half ? 0.4 : k;
+const T = (x: number) => 60 + (x - 60) * t;
+const L = (a: number[][]) => a.map(([x, y]) => [X(x), y]);
+const left = [[[46, 47], [39, 72], [37, 96]], [[51, 92], [49, 122], [49, 148]]];
+const right = [[[74, 47], [81, 72], [83, 96]], [[69, 92], [71, 122], [71, 148]]];
+const limbs = (half ? [left[0], left[1]] : [...left, ...right]).map(L);
+const pts = (l: number[][]) => l.map((p) => p.join(',')).join(' ');
+const hands = limbs.filter((_, i) => i % (half ? 2 : 2) === 0).map((l) => l[2]); // arms
+const feet = limbs.filter((_, i) => i % 2 === 1).map((l) => l[2]);
+const joints = [...(half ? [] : [[X(46), 47], [X(74), 47], [X(51), 92], [X(69), 92]]), ...limbs.map((l) => l[1])];
+const sj = half ? [[60, 47], [60, 92]] : [];
+const bulge = view === 'three-quarter' ? 7 : 0; // 3/4: head axis is a meridian bulging toward the turned side
+---
+<svg viewBox="0 0 120 160" width={size} height={size * 160 / 120} fill="none" role="img" aria-label={`Khung xương góc ${view}`}>
+  <path d={`M${T(48)} 42 L${T(72)} 42 L${T(77)} 78 L${T(43)} 78 Z`} fill={flesh ? skin : 'none'} stroke={ink} stroke-width="2" stroke-linejoin="round" />
+  <path d={`M${T(43)} 78 A${17 * t} 17 0 0 0 ${T(77)} 78`} fill={flesh ? skin : 'none'} stroke={ink} stroke-width="2" />
+  {flesh && limbs.map((l) => <polyline points={pts(l)} stroke={ink} stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />)}
+  {flesh && limbs.map((l) => <polyline points={pts(l)} stroke={skin} stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />)}
+  {!flesh && limbs.map((l) => <polyline points={pts(l)} stroke={bone} stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />)}
+  <line x1="60" y1="38" x2="60" y2="42" stroke={ink} stroke-width="2" />
+  {hands.map(([x, y]) => <ellipse cx={x} cy={y + 7} rx="4" ry="6" fill={skin} stroke={ink} stroke-width="2" />)}
+  {feet.map(([x, y]) => <path d={`M${x - 6 + (half ? 3 : 0)} ${y + 4} L${x + 6 + (half ? 3 : 0)} ${y + 4} L${x + (half ? 3 : 0)} ${y - 4} Z`} fill={skin} stroke={ink} stroke-width="2" stroke-linejoin="round" />)}
+  {[...joints, ...sj].map(([x, y]) => <circle cx={x} cy={y} r="2.4" fill={joint} />)}
+  <circle cx="60" cy="22" r="16" fill={skin} stroke={ink} stroke-width="2" />
+  {bulge
+    ? <path d={`M60 6 A${bulge} 16 0 0 1 60 38`} stroke={bone} stroke-width="1.4" stroke-dasharray="4 3" />
+    : <line x1="60" y1="6" x2="60" y2="38" stroke={bone} stroke-width="1.4" stroke-dasharray="4 3" />}
+  {half && <circle cx="76" cy="24" r="2.2" fill="#FF8A65" />}
+</svg>

@@ -1,0 +1,28 @@
+---
+import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, SkeletonGuide } from '../../components/lesson';
+---
+
+<ChibiLessonLayout session={3} n={2} title="Khung xương xoay góc 1/2 và 3/4" goal="Vẽ khung xương người xoay ở góc 1/2 và 3/4 mà vẫn giữ đúng tỉ lệ." sessionTitle="Khung xương, tỉ lệ, khối cơ thể, đắp thịt">
+  <Fragment slot="visual"><div class="header-visual"><SkeletonGuide view="three-quarter" size={90} /></div></Fragment>
+
+    <SubBlock title="Xoay khung xương">
+      <VisualBox label="Ba góc nhìn">
+        <div style="display:flex;justify-content:space-around;align-items:flex-end"><SkeletonGuide view="front" size={110} /><SkeletonGuide view="three-quarter" size={110} /><SkeletonGuide view="half" size={110} /></div>
+        <Fragment slot="caption">Góc thẳng • Góc 3/4 • Góc 1/2</Fragment>
+      </VisualBox>
+      <BulletList>
+        <li>Giữ <strong>nguyên tỉ lệ</strong>: cổ xuống chân chia 2, hình thang + bán nguyệt.</li>
+        <li><strong>Góc 3/4</strong>: chỉ xoay <strong>một chút</strong>; thân hẹp lại nhẹ, đầu vẫn <strong>nằm trên trục thân</strong>, không lệch ra ngoài.</li>
+        <li><strong>Góc 1/2</strong>: thấy đúng <strong>một nửa bên phải / trái</strong> của cơ thể, nên chỉ thấy <strong>1 tay và 1 chân</strong>; thân là mặt nghiêng, vẫn có độ dày.</li>
+        <li>Chiều cao không đổi khi xoay; đầu xoay cùng hướng với thân.</li>
+      </BulletList>
+    </SubBlock>
+    <CompareGrid>
+      <CompareCard kind="do"><Fragment slot="desc">Góc 1/2 chỉ thấy <strong>1 tay, 1 chân</strong>; chiều cao giữ nguyên.</Fragment></CompareCard>
+      <CompareCard kind="dont"><Fragment slot="desc"><strong>Ép dọc thân</strong> hoặc vẽ đủ 2 tay 2 chân ở góc 1/2 → sai góc nhìn.</Fragment></CompareCard>
+    </CompareGrid>
+
+  <Fragment slot="in-class">Vẽ khung xương ở góc <strong>1/2</strong> và <strong>3/4</strong>.</Fragment>
+  <Fragment slot="homework">Vẽ lại <strong>3 khung xương ở 3 góc khác nhau</strong>.</Fragment>
+</ChibiLessonLayout>
