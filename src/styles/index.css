@@ -384,3 +384,16 @@ body {
   }
 }
 
+
+.back-home {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 12px;
+  padding: 7px 14px 7px 8px;
+  border-radius: 999px;
+  color: var(--text-main);
+  font: 600 13.5px var(--font-body);
+  text-decoration: none;
+}
+.back-home:hover { background: rgba(43, 45, 66, 0.07); }
