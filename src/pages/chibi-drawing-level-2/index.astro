@@ -1,7 +1,7 @@
 ---
 import CourseIndex from '../../components/CourseIndex.astro';
 
-const sessionTitle = 'Ôn tập vẽ nhân vật chibi 3 đầu. Tư thế phức tạp và chuyển động';
+const sessionTitle1 = 'Ôn tập vẽ nhân vật chibi 3 đầu. Tư thế phức tạp và chuyển động';
 const lessons1 = [
   {
     n: 1,
@@ -22,6 +22,50 @@ const lessons1 = [
     tags: ['Foreshortening', 'Overlap'],
   },
 ].map((l) => ({ ...l, href: `/chibi-drawing-level-2/buoi-1-tiet-${l.n}`, duration: '60 phút' }));
+
+const sessionTitle2 = 'Phối cảnh 2 điểm tụ (2VP)';
+const lessons2 = [
+  {
+    n: 1,
+    title: 'Ôn tập 1VP & Làm quen phối cảnh 2 điểm tụ (2VP)',
+    goal: 'Ôn lại các điểm chính của 1VP, nhận diện sự khác biệt với 2VP và thực hành vẽ các khối hộp trong không gian 2 điểm tụ.',
+    tags: ['Ôn 1VP', '2VP', 'Khối hộp'],
+  },
+  {
+    n: 2,
+    title: 'Độ cao đường tầm mắt & Khoảng cách giữa 2 điểm tụ',
+    goal: 'Phân biệt khung cảnh khi đưa đường tầm mắt lên cao/xuống thấp và tác động khi thay đổi khoảng cách giữa 2 điểm tụ rộng/gần.',
+    tags: ['Đường tầm mắt', 'Khoảng cách VP'],
+  },
+  {
+    n: 3,
+    title: 'Nâng cao: Vẽ góc phố ngã tư bằng khối hộp 2VP',
+    goal: 'Dựng góc phố ở ngã tư gồm các tòa nhà khối hộp đơn giản nằm cạnh nhau bằng phối cảnh 2 điểm tụ và đặt nhân vật chibi đúng tỉ lệ.',
+    tags: ['Ngã tư 2VP', 'Khối hộp', 'Nhân vật'],
+  },
+].map((l) => ({ ...l, href: `/chibi-drawing-level-2/buoi-2-tiet-${l.n}`, duration: '60 phút' }));
+
+const sessionTitle3 = 'Phối cảnh 3 điểm tụ (3VP)';
+const lessons3 = [
+  {
+    n: 1,
+    title: 'Ôn tập 2VP & Làm quen phối cảnh 3 điểm tụ (3VP)',
+    goal: 'Ôn nhanh 2VP, hiểu sự xuất hiện của đường tầm mắt chiều dọc chứa điểm tụ thứ 3 (VP3) và thực hành vẽ các khối hộp trong không gian 3VP.',
+    tags: ['Ôn 2VP', '3VP', 'Khối hộp'],
+  },
+  {
+    n: 2,
+    title: 'Vẽ góc phố ngã tư bằng phối cảnh 3VP (Góc nhìn thấp)',
+    goal: 'Vẽ bài góc phố ngã tư bằng phối cảnh 3 điểm tụ ở góc nhìn thấp (ngước nhìn lên), các tòa nhà khối hộp hội tụ lên VP3 đầy hùng vĩ.',
+    tags: ['Ngã tư 3VP', 'Góc nhìn thấp'],
+  },
+  {
+    n: 3,
+    title: 'Ứng dụng 3VP vào Foreshortening cho nhân vật Chibi',
+    goal: 'Ứng dụng khối hộp 3VP vào foreshortening cho nhân vật chibi ở góc nhìn từ trên xuống (quỳ cầu nguyện) và góc nhìn từ dưới lên (nhân vật dũng mãnh).',
+    tags: ['3VP + Foreshortening', 'Góc cao & thấp'],
+  },
+].map((l) => ({ ...l, href: `/chibi-drawing-level-2/buoi-3-tiet-${l.n}`, duration: '60 phút' }));
 ---
 
 <CourseIndex
@@ -30,12 +74,14 @@ const lessons1 = [
   badge="Giáo án chuẩn A4 • 210 × 297 mm"
   meta={[{ label: 'Đối tượng', value: 'Đã hoàn thành Level 1' }]}
   stats={[
-    { num: 1, label: 'Buổi học' },
-    { num: 3, label: 'Tiết giáo án' },
+    { num: 3, label: 'Buổi học' },
+    { num: 9, label: 'Tiết giáo án' },
     { num: "60'", label: 'Mỗi tiết' },
   ]}
   sessions={[
-    { n: 1, title: sessionTitle, accent: '#FF8A65', lessons: lessons1 },
+    { n: 1, title: sessionTitle1, accent: '#FF8A65', lessons: lessons1 },
+    { n: 2, title: sessionTitle2, accent: '#4DB6AC', lessons: lessons2 },
+    { n: 3, title: sessionTitle3, accent: '#7986CB', lessons: lessons3 },
   ]}
   footer="Giáo trình Chibi Drawing Level 2"
 />

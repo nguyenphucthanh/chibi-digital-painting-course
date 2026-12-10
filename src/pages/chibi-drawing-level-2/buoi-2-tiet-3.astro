@@ -1,0 +1,134 @@
+---
+import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, Steps } from '../../components/lesson';
+
+const l2 = {
+  course: 'Chibi Drawing Level 2',
+  back: '/chibi-drawing-level-2',
+  backLabel: 'Level 2',
+  level: 'Nâng cao',
+  sessionTitle: 'Phối cảnh 2 điểm tụ (2VP)',
+};
+---
+
+<ChibiLessonLayout
+  {...l2}
+  session={2}
+  n={3}
+  title="Nâng cao: Vẽ góc phố ngã tư bằng khối hộp 2VP"
+  goal="Dựng được tĩnh cảnh góc phố ở ngã tư với các tòa nhà dạng khối hộp đơn giản nằm cạnh nhau đúng phối cảnh 2 điểm tụ, và biết đặt nhân vật chibi vào không gian 2VP."
+>
+  <Fragment slot="visual">
+    <svg viewBox="0 0 120 90" width="114" height="86" fill="none" role="img" aria-label="Phác thảo góc phố ngã tư 2 điểm tụ">
+      <line x1="2" y1="62" x2="118" y2="62" stroke="#F4A261" stroke-width="1.2" stroke-dasharray="4 3" />
+      <!-- Sidewalk curb -->
+      <polyline points="4,62 60,84 116,62" stroke="#B2DFDB" stroke-width="1.3" />
+      <!-- Adjacent boxes -->
+      <polygon points="22,44 40,26 40,69.7 22,65.8" fill="#E9F7F6" stroke="#2B2D42" stroke-width="1.4" stroke-linejoin="round" />
+      <polygon points="80,40 98,51 98,65.8 80,69.7" fill="#D5F0ED" stroke="#2B2D42" stroke-width="1.4" stroke-linejoin="round" />
+      <!-- Center corner box -->
+      <polygon points="40,33.7 60,18 60,74 40,69.7" fill="#FFF3E8" stroke="#2B2D42" stroke-width="1.7" stroke-linejoin="round" />
+      <polygon points="60,18 80,33.7 80,69.7 60,74" fill="#FCEAD8" stroke="#2B2D42" stroke-width="1.7" stroke-linejoin="round" />
+      <line x1="60" y1="18" x2="60" y2="74" stroke="#2B8A80" stroke-width="2.2" />
+      <circle cx="4" cy="62" r="2.6" fill="#D97736" /><circle cx="116" cy="62" r="2.6" fill="#D97736" />
+    </svg>
+  </Fragment>
+
+  <SubBlock title="Cấu trúc góc phố ngã tư 2VP (chỉ biểu diễn bằng khối hộp đơn giản)">
+    <VisualBox label="Minh họa ngã tư 2VP: Tòa nhà góc • Hai dãy nhà cạnh nhau • Vỉa hè &amp; Nhân vật">
+      <svg viewBox="0 0 440 162" width="100%" height="148" fill="none" role="img" aria-label="Sơ đồ góc phố ngã tư phối cảnh 2 điểm tụ gồm các tòa nhà khối hộp và nhân vật chibi trên vỉa hè">
+        <!-- Sidewalk & Road -->
+        <polygon points="10,112 220,132 430,112 430,158 10,158" fill="#F6FBFB" />
+        <polygon points="10,112 220,132 430,112 220,148" fill="#FFF3E8" />
+        <polyline points="10,112 220,148 430,112" stroke="#F4A261" stroke-width="1.4" />
+        <polyline points="10,112 220,132 430,112" stroke="#B2DFDB" stroke-width="1.1" />
+
+        <!-- Horizon line -->
+        <line x1="4" y1="112" x2="436" y2="112" stroke="#F4A261" stroke-width="1.3" stroke-dasharray="5 3" />
+
+        <!-- Perspective guide rays -->
+        <g stroke="#B2DFDB" stroke-width="0.85" stroke-dasharray="2.5 2">
+          <line x1="10" y1="112" x2="220" y2="34" /><line x1="430" y1="112" x2="220" y2="34" />
+          <line x1="10" y1="112" x2="166" y2="30" /><line x1="430" y1="112" x2="324" y2="48" />
+        </g>
+
+        <!-- Building 3: Far left (short) -->
+        <polygon points="76,88.8 118,74 118,122.3 76,118.3" fill="#E9F7F6" stroke="#2B2D42" stroke-width="1.5" stroke-linejoin="round" />
+
+        <!-- Building 2: Left adjacent (tall) -->
+        <polygon points="166,30 196,39.3 196,55 166,55" fill="#C7EAE6" stroke="#2B2D42" stroke-width="1.4" stroke-linejoin="round" />
+        <polygon points="118,55.2 166,30 166,126.9 118,122.3" fill="#DFF4F2" stroke="#2B2D42" stroke-width="1.6" stroke-linejoin="round" />
+
+        <!-- Building 5: Far right (tall) -->
+        <polygon points="296,53.7 324,48 324,86 296,86" fill="#E9F7F6" stroke="#2B2D42" stroke-width="1.4" stroke-linejoin="round" />
+        <polygon points="324,48 368,74.6 368,117.9 324,122.1" fill="#C7EAE6" stroke="#2B2D42" stroke-width="1.6" stroke-linejoin="round" />
+
+        <!-- Building 4: Right adjacent (short) -->
+        <polygon points="274,72 324,84.8 324,122.1 274,126.9" fill="#D5F0ED" stroke="#2B2D42" stroke-width="1.6" stroke-linejoin="round" />
+
+        <!-- Building 1: Center corner building (closest) -->
+        <polygon points="166,54.1 220,34 220,132 166,126.9" fill="#FFF3E8" stroke="#2B2D42" stroke-width="1.9" stroke-linejoin="round" />
+        <polygon points="220,34 274,54.1 274,126.9 220,132" fill="#FCEAD8" stroke="#2B2D42" stroke-width="1.9" stroke-linejoin="round" />
+        <line x1="220" y1="34" x2="220" y2="132" stroke="#2B8A80" stroke-width="2.6" stroke-linecap="round" />
+
+        <!-- Character scale guide lines to VP2 -->
+        <g stroke="#D97736" stroke-width="0.9" stroke-dasharray="3 2">
+          <line x1="250" y1="109" x2="430" y2="112" />
+          <line x1="250" y1="136" x2="430" y2="112" />
+        </g>
+
+        <!-- Chibi 1 (near on right sidewalk) -->
+        <circle cx="250" cy="113.5" r="4.5" fill="#FFFDF9" stroke="#D97736" stroke-width="1.6" />
+        <path d="M246.5 119 L253.5 119 L254.5 128 L245.5 128 Z" fill="#F4A261" stroke="#D97736" stroke-width="1.2" stroke-linejoin="round" />
+        <path d="M248 128 V136 M252 128 V136" stroke="#D97736" stroke-width="1.5" stroke-linecap="round" />
+
+        <!-- Chibi 2 (farther on right sidewalk) -->
+        <circle cx="335" cy="112.9" r="2.5" fill="#FFFDF9" stroke="#D97736" stroke-width="1.3" />
+        <path d="M333 116 L337 116 L337.5 120.5 L332.5 120.5 Z" fill="#F4A261" stroke="#D97736" stroke-width="1" stroke-linejoin="round" />
+        <path d="M334 120.5 V124.7 M336 120.5 V124.7" stroke="#D97736" stroke-width="1.2" stroke-linecap="round" />
+
+        <!-- VPs -->
+        <circle cx="10" cy="112" r="3.4" fill="#D97736" /><circle cx="430" cy="112" r="3.4" fill="#D97736" />
+
+        <!-- Labels -->
+        <g font-family="Be Vietnam Pro, sans-serif" font-weight="700">
+          <text x="10" y="104" text-anchor="middle" fill="#D97736" font-size="8">VP1</text>
+          <text x="430" y="104" text-anchor="middle" fill="#D97736" font-size="8">VP2</text>
+          <text x="220" y="24" text-anchor="middle" fill="#2B8A80" font-size="8.2">Tòa nhà góc (gần nhất)</text>
+          <text x="116" y="45" text-anchor="middle" fill="#2B8A80" font-size="7.5">Dãy nhà trái → VP1</text>
+          <text x="336" y="40" text-anchor="middle" fill="#2B8A80" font-size="7.5">Dãy nhà phải → VP2</text>
+          <text x="128" y="148" text-anchor="middle" fill="#5C6274" font-size="7.5">Mặt đường &amp; vỉa hè ngã tư</text>
+          <text x="310" y="153" text-anchor="middle" fill="#D97736" font-size="7.5">Nhân vật chibi (đầu chạm HL, thu nhỏ về VP2)</text>
+        </g>
+      </svg>
+    </VisualBox>
+    <BulletList>
+      <li><strong>Chỉ dùng khối hộp đơn giản</strong>: chưa cần vẽ cửa sổ, biển hiệu hay mái ngói phức tạp — tập trung dựng vững <strong>cấu trúc khối, chiều cao và khoảng cách</strong> các tòa nhà nằm sát nhau.</li>
+      <li><strong>Nhịp điệu dãy phố</strong>: đặt <strong>tòa nhà góc ngã tư</strong> nổi bật ở gần nhất; các tòa nhà liền kề hai bên phố cho <strong>cao – thấp, rộng – hẹp xen kẽ</strong> (tòa sau cao hơn sẽ lộ thêm 1 phần mặt bên trên mái tòa trước).</li>
+      <li><strong>Đưa nhân vật chibi vào 2VP</strong>: người cùng chiều cao đứng trên vỉa hè đều có <strong>mắt ngang đường tầm mắt (HL)</strong>; kẻ 2 đường gióng từ đầu &amp; chân nhân vật gần về <strong>VP1 hoặc VP2</strong> để đo chiều cao nhân vật ở xa.</li>
+    </BulletList>
+  </SubBlock>
+
+  <SubBlock title="Các bước dựng bài ngã tư góc phố">
+    <Steps>
+      <li>Kẻ <strong>đường tầm mắt (HL)</strong> (thử đặt ngang hoặc hơi thấp) và chấm <strong>VP1, VP2 đủ rộng</strong> ở hai mép ngoài để góc phố không bị méo nhọn.</li>
+      <li>Phác <strong>góc vỉa hè &amp; 2 con đường ngã tư</strong>: từ điểm góc vỉa hè gần nhất kéo 2 cạnh mép vỉa hè và 2 đường chân nhà về <strong>VP1 và VP2</strong>.</li>
+      <li>Dựng <strong>tòa nhà ngay góc phố</strong>: vẽ cạnh dọc chính trước, kéo mái và đáy về VP1 – VP2 rồi chốt độ rộng hai mặt tiền.</li>
+      <li>Dựng tiếp <strong>3–4 tòa nhà nằm cạnh nhau</strong> dọc hai bên đường: dùng chung đường chân nhà, thay đổi <strong>chiều cao</strong> từng khối; thêm khe hẻm nhỏ giữa 2 tòa nhà nếu muốn không gian thoáng hơn.</li>
+      <li>Đặt <strong>1–2 nhân vật chibi</strong> đứng trên vỉa hè bằng <strong>đường gióng về điểm tụ</strong>; xóa nét thừa và nhấn <strong>nét đậm</strong> cho tòa nhà góc gần nhất.</li>
+      <li><em>Mở rộng (kết nối Buổi 3)</em>: Khi cần góc nhìn <strong>nhiều cảm xúc, kịch tính hơn</strong> (ngước thật sâu lên nhà cao tầng hoặc nhìn từ trên đỉnh cao xuống) → ta sẽ học <strong>phối cảnh 3 điểm tụ (3VP)</strong>.</li>
+    </Steps>
+  </SubBlock>
+
+  <CompareGrid>
+    <CompareCard kind="do">
+      <Fragment slot="desc">Dựng toàn bộ dãy nhà bằng <strong>khối hộp rõ ràng</strong>, xen kẽ <strong>cao – thấp</strong>, mọi đường mái &amp; vỉa hè cùng tụ về <strong>VP1 – VP2</strong>.</Fragment>
+    </CompareCard>
+    <CompareCard kind="dont">
+      <Fragment slot="desc">Vội vẽ <strong>nhiều chi tiết nhỏ</strong> khi khối nhà còn lệch điểm tụ, hoặc vẽ các tòa nhà <strong>cao bằng nhau tăm tắp</strong> làm dãy phố cứng đơ.</Fragment>
+    </CompareCard>
+  </CompareGrid>
+
+  <Fragment slot="in-class">Dựng bài <strong>góc phố ngã tư 2VP</strong> với tối thiểu <strong>4–5 tòa nhà khối hộp đơn giản</strong> nằm cạnh nhau, có vỉa hè và <strong>1–2 nhân vật chibi</strong> đúng tỉ lệ tầm mắt.</Fragment>
+  <Fragment slot="homework"><strong>Hoàn thiện bài góc phố ngã tư</strong> và <strong>vẽ lại một lần nữa</strong> cùng góc phố đó nhưng <strong>thay đổi độ cao của đường tầm mắt</strong> (vd: đổi từ tầm mắt ngang sang tầm mắt cao hoặc thấp).</Fragment>
+</ChibiLessonLayout>

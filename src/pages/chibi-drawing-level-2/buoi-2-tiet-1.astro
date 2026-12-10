@@ -1,0 +1,158 @@
+---
+import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, Steps } from '../../components/lesson';
+
+const l2 = {
+  course: 'Chibi Drawing Level 2',
+  back: '/chibi-drawing-level-2',
+  backLabel: 'Level 2',
+  level: 'Nâng cao',
+  sessionTitle: 'Phối cảnh 2 điểm tụ (2VP)',
+};
+---
+
+<ChibiLessonLayout
+  {...l2}
+  session={2}
+  n={1}
+  title="Ôn tập 1VP & Làm quen phối cảnh 2 điểm tụ (2VP)"
+  goal="Ôn vững kiến thức cốt lõi của phối cảnh 1 điểm tụ (1VP), hiểu rõ sự khác biệt khi chuyển sang 2 điểm tụ (2VP) và vẽ được các khối hộp ở nhiều vị trí quanh đường tầm mắt."
+>
+  <Fragment slot="visual">
+    <svg viewBox="0 0 120 90" width="114" height="86" fill="none" role="img" aria-label="Khối hộp phối cảnh 2 điểm tụ">
+      <line x1="2" y1="28" x2="118" y2="28" stroke="#F4A261" stroke-width="1.3" stroke-dasharray="4 3" />
+      <g stroke="#B2DFDB" stroke-width="1" stroke-dasharray="2.5 2">
+        <line x1="6" y1="28" x2="60" y2="46" /><line x1="6" y1="28" x2="60" y2="78" />
+        <line x1="114" y1="28" x2="60" y2="46" /><line x1="114" y1="28" x2="60" y2="78" />
+        <line x1="6" y1="28" x2="88" y2="36.7" /><line x1="114" y1="28" x2="32" y2="36.7" />
+      </g>
+      <polygon points="60,46 32,36.7 60,33.7 88,36.7" fill="#FFF3E8" stroke="#2B2D42" stroke-width="1.6" stroke-linejoin="round" />
+      <polygon points="32,36.7 60,46 60,78 32,52.1" fill="#E9F7F6" stroke="#2B2D42" stroke-width="1.8" stroke-linejoin="round" />
+      <polygon points="60,46 88,36.7 88,52.1 60,78" fill="#D5F0ED" stroke="#2B2D42" stroke-width="1.8" stroke-linejoin="round" />
+      <line x1="60" y1="46" x2="60" y2="78" stroke="#2B8A80" stroke-width="2.4" stroke-linecap="round" />
+      <circle cx="6" cy="28" r="2.8" fill="#D97736" /><circle cx="114" cy="28" r="2.8" fill="#D97736" />
+      <g fill="#D97736" font-family="Be Vietnam Pro, sans-serif" font-size="7.5" font-weight="700">
+        <text x="4" y="21">VP1</text><text x="100" y="21">VP2</text>
+      </g>
+    </svg>
+  </Fragment>
+
+  <SubBlock title="Ôn tập 1VP &amp; Sự khác biệt khi chuyển sang 2VP">
+    <VisualBox label="So sánh trực quan: Phối cảnh 1 điểm tụ (1VP) vs 2 điểm tụ (2VP)">
+      <svg viewBox="0 0 420 112" width="100%" height="104" fill="none" role="img" aria-label="So sánh khối hộp 1 điểm tụ và 2 điểm tụ">
+        <!-- Left: 1VP -->
+        <line x1="8" y1="26" x2="198" y2="26" stroke="#F4A261" stroke-width="1.3" stroke-dasharray="4 3" />
+        <g stroke="#B2DFDB" stroke-width="1" stroke-dasharray="3 2">
+          <line x1="38" y1="48" x2="148" y2="26" />
+          <line x1="94" y1="48" x2="148" y2="26" />
+          <line x1="94" y1="90" x2="148" y2="26" />
+        </g>
+        <polygon points="38,48 73.2,41 111.3,41 94,48" fill="#FFF3E8" stroke="#2B2D42" stroke-width="1.6" stroke-linejoin="round" />
+        <polygon points="94,48 111.3,41 111.3,69.5 94,90" fill="#D5F0ED" stroke="#2B2D42" stroke-width="1.6" stroke-linejoin="round" />
+        <rect x="38" y="48" width="56" height="42" fill="#E9F7F6" stroke="#2B8A80" stroke-width="2.2" />
+        <circle cx="148" cy="26" r="3.2" fill="#D97736" />
+        <text x="148" y="18" text-anchor="middle" fill="#D97736" font-family="Be Vietnam Pro, sans-serif" font-size="8" font-weight="700">1 VP</text>
+        <text x="103" y="106" text-anchor="middle" fill="#2B8A80" font-family="Be Vietnam Pro, sans-serif" font-size="8.5" font-weight="700">1VP • Nhìn thẳng mặt (ngang &amp; dọc giữ nguyên)</text>
+
+        <line x1="210" y1="8" x2="210" y2="106" stroke="#FAD4B4" stroke-width="1.4" stroke-dasharray="4 3" />
+
+        <!-- Right: 2VP -->
+        <line x1="222" y1="26" x2="412" y2="26" stroke="#F4A261" stroke-width="1.3" stroke-dasharray="4 3" />
+        <g stroke="#B2DFDB" stroke-width="1" stroke-dasharray="3 2">
+          <line x1="230" y1="26" x2="317" y2="52" /><line x1="230" y1="26" x2="317" y2="92" />
+          <line x1="404" y1="26" x2="317" y2="52" /><line x1="404" y1="26" x2="317" y2="92" />
+          <line x1="230" y1="26" x2="357" y2="40" /><line x1="404" y1="26" x2="277" y2="40" />
+        </g>
+        <polygon points="317,52 277,40 317,35.6 357,40" fill="#FFF3E8" stroke="#2B2D42" stroke-width="1.6" stroke-linejoin="round" />
+        <polygon points="277,40 317,52 317,92 277,61.7" fill="#E9F7F6" stroke="#2B2D42" stroke-width="1.8" stroke-linejoin="round" />
+        <polygon points="317,52 357,40 357,61.7 317,92" fill="#D5F0ED" stroke="#2B2D42" stroke-width="1.8" stroke-linejoin="round" />
+        <g stroke="#2B8A80" stroke-width="2.2" stroke-linecap="round">
+          <line x1="277" y1="40" x2="277" y2="61.7" />
+          <line x1="317" y1="52" x2="317" y2="92" />
+          <line x1="357" y1="40" x2="357" y2="61.7" />
+        </g>
+        <circle cx="230" cy="26" r="3.2" fill="#D97736" /><circle cx="404" cy="26" r="3.2" fill="#D97736" />
+        <g fill="#D97736" font-family="Be Vietnam Pro, sans-serif" font-size="8" font-weight="700">
+          <text x="230" y="18" text-anchor="middle">VP1</text>
+          <text x="404" y="18" text-anchor="middle">VP2</text>
+        </g>
+        <text x="317" y="106" text-anchor="middle" fill="#D97736" font-family="Be Vietnam Pro, sans-serif" font-size="8.5" font-weight="700">2VP • Nhìn vào góc (chỉ đường dọc thẳng đứng)</text>
+      </svg>
+    </VisualBox>
+    <BulletList>
+      <li><strong>Ôn 1VP (Level 1)</strong>: có <strong>1 đường tầm mắt</strong> và <strong>1 điểm tụ</strong>; ta nhìn thẳng vào mặt trước của vật nên các cạnh <strong>ngang &amp; dọc giữ thẳng</strong>, chỉ cạnh đi sâu mới tụ về điểm tụ.</li>
+      <li><strong>Chuyển sang 2VP</strong>: khi xoay góc nhìn để <strong>nhìn vào cạnh góc</strong> của khối hộp, cả hai mặt bên đều lùi vào chiều sâu → sinh ra <strong>2 điểm tụ (VP1 trái, VP2 phải)</strong> nằm cùng trên đường tầm mắt.</li>
+      <li><strong>Quy tắc vàng 2VP</strong>: chỉ còn các đường <strong>dọc song song thẳng đứng (90°)</strong>; không còn cạnh ngang nào song song mép giấy — mọi cạnh bên đều tụ về <strong>VP1</strong> hoặc <strong>VP2</strong>.</li>
+    </BulletList>
+  </SubBlock>
+
+  <SubBlock title="Thực hành: Vẽ các khối hộp trong không gian 2 điểm tụ">
+    <VisualBox label="Khối hộp trên – ngang – dưới đường tầm mắt">
+      <svg viewBox="0 0 420 132" width="100%" height="122" fill="none" role="img" aria-label="Ba khối hộp 2 điểm tụ ở trên, ngang và dưới đường tầm mắt">
+        <!-- Horizon line -->
+        <line x1="6" y1="66" x2="414" y2="66" stroke="#F4A261" stroke-width="1.5" stroke-dasharray="5 3" />
+        <text x="44" y="61" fill="#D97736" font-family="Be Vietnam Pro, sans-serif" font-size="7.5" font-weight="700">Đường tầm mắt</text>
+
+        <!-- Guide lines -->
+        <g stroke="#B2DFDB" stroke-width="0.9" stroke-dasharray="2.5 2">
+          <!-- Box A guides -->
+          <line x1="14" y1="66" x2="140" y2="12" /><line x1="14" y1="66" x2="140" y2="42" />
+          <line x1="406" y1="66" x2="140" y2="12" /><line x1="406" y1="66" x2="140" y2="42" />
+          <line x1="14" y1="66" x2="186" y2="46.1" /><line x1="406" y1="66" x2="104" y2="48.9" />
+          <!-- Box B guides -->
+          <line x1="14" y1="66" x2="300" y2="42" /><line x1="14" y1="66" x2="300" y2="88" />
+          <line x1="406" y1="66" x2="300" y2="42" /><line x1="406" y1="66" x2="300" y2="88" />
+          <!-- Box C guides -->
+          <line x1="14" y1="66" x2="205" y2="92" /><line x1="14" y1="66" x2="205" y2="122" />
+          <line x1="406" y1="66" x2="205" y2="92" /><line x1="406" y1="66" x2="205" y2="122" />
+          <line x1="14" y1="66" x2="250" y2="86.2" /><line x1="406" y1="66" x2="160" y2="85.9" />
+        </g>
+
+        <!-- Box A: Above horizon (sees bottom face) -->
+        <polygon points="140,42 104,48.9 142.8,51.1 186,46.1" fill="#FFE0C2" stroke="#2B2D42" stroke-width="1.5" stroke-linejoin="round" />
+        <polygon points="104,27.4 140,12 140,42 104,48.9" fill="#E9F7F6" stroke="#2B2D42" stroke-width="1.7" stroke-linejoin="round" />
+        <polygon points="140,12 186,21.3 186,46.1 140,42" fill="#D5F0ED" stroke="#2B2D42" stroke-width="1.7" stroke-linejoin="round" />
+        <line x1="140" y1="12" x2="140" y2="42" stroke="#2B8A80" stroke-width="2.2" />
+        <text x="142" y="9" text-anchor="middle" fill="#2B8A80" font-family="Be Vietnam Pro, sans-serif" font-size="7.5" font-weight="700">Trên tầm mắt (thấy đáy)</text>
+
+        <!-- Box B: Crossing horizon (2 side faces only) -->
+        <polygon points="260,45.4 300,42 300,88 260,84.9" fill="#E9F7F6" stroke="#2B2D42" stroke-width="1.7" stroke-linejoin="round" />
+        <polygon points="300,42 336,50.2 336,80.5 300,88" fill="#D5F0ED" stroke="#2B2D42" stroke-width="1.7" stroke-linejoin="round" />
+        <line x1="300" y1="42" x2="300" y2="88" stroke="#2B8A80" stroke-width="2.2" />
+        <text x="300" y="36" text-anchor="middle" fill="#2B8A80" font-family="Be Vietnam Pro, sans-serif" font-size="7.5" font-weight="700">Ngang tầm mắt (2 mặt bên)</text>
+
+        <!-- Box C: Below horizon (sees top face) -->
+        <polygon points="205,92 160,85.9 204.5,82.3 250,86.2" fill="#FFF3E8" stroke="#2B2D42" stroke-width="1.5" stroke-linejoin="round" />
+        <polygon points="160,85.9 205,92 205,122 160,108.8" fill="#E9F7F6" stroke="#2B2D42" stroke-width="1.7" stroke-linejoin="round" />
+        <polygon points="205,92 250,86.2 250,109.5 205,122" fill="#D5F0ED" stroke="#2B2D42" stroke-width="1.7" stroke-linejoin="round" />
+        <line x1="205" y1="92" x2="205" y2="122" stroke="#2B8A80" stroke-width="2.2" />
+        <text x="205" y="130" text-anchor="middle" fill="#2B8A80" font-family="Be Vietnam Pro, sans-serif" font-size="7.5" font-weight="700">Dưới tầm mắt (thấy mặt trên)</text>
+
+        <!-- VPs -->
+        <circle cx="14" cy="66" r="3.4" fill="#D97736" /><circle cx="406" cy="66" r="3.4" fill="#D97736" />
+        <g fill="#D97736" font-family="Be Vietnam Pro, sans-serif" font-size="8" font-weight="700">
+          <text x="14" y="79" text-anchor="middle">VP1</text>
+          <text x="406" y="79" text-anchor="middle">VP2</text>
+        </g>
+      </svg>
+    </VisualBox>
+    <Steps>
+      <li>Kẻ <strong>đường tầm mắt</strong> nằm ngang giữa giấy; chấm <strong>VP1 (trái)</strong> và <strong>VP2 (phải)</strong> sát hai mép giấy.</li>
+      <li>Dựng <strong>cạnh dọc gần nhất</strong> (góc khối hộp) ở vị trí trên, ngang hoặc dưới đường tầm mắt.</li>
+      <li>Từ <strong>đỉnh và đáy cạnh dọc</strong>, kéo 4 tia tụ về <strong>VP1 và VP2</strong> → chốt độ rộng 2 mặt bên bằng 2 đường dọc song song.</li>
+      <li>Khép kín mặt đáy/trên: từ <strong>góc ngoài bên trái kéo về VP2</strong>, từ <strong>góc ngoài bên phải kéo về VP1</strong> — giao điểm chính là góc sau của hộp.</li>
+    </Steps>
+  </SubBlock>
+
+  <CompareGrid>
+    <CompareCard kind="do">
+      <Fragment slot="desc">Giữ mọi <strong>cạnh dọc thẳng đứng 90°</strong>; mọi cạnh bên và cạnh khép mặt đều kéo chuẩn về <strong>VP1 &amp; VP2</strong>.</Fragment>
+    </CompareCard>
+    <CompareCard kind="dont">
+      <Fragment slot="desc">Vẽ <strong>cạnh ngang song song mép giấy</strong> như 1VP, hoặc để cạnh dọc bị <strong>nghiêng</strong> → khối hộp bị vênh, sai góc nhìn.</Fragment>
+    </CompareCard>
+  </CompareGrid>
+
+  <Fragment slot="in-class">Vẽ ít nhất <strong>5–6 khối hộp 2VP</strong> đặt rải rác ở cả 3 vị trí: <strong>trên, ngang và dưới đường tầm mắt</strong> (thay đổi cao – thấp, dài – ngắn).</Fragment>
+  <Fragment slot="homework">Luyện vẽ thêm <strong>1 trang khối hộp 2VP</strong> xếp cạnh nhau và chồng lên nhau, dựng mờ nét gióng rồi chốt đậm các cạnh nhìn thấy.</Fragment>
+</ChibiLessonLayout>

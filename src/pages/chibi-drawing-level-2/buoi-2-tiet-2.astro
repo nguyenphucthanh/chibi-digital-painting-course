@@ -1,0 +1,177 @@
+---
+import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard } from '../../components/lesson';
+
+const l2 = {
+  course: 'Chibi Drawing Level 2',
+  back: '/chibi-drawing-level-2',
+  backLabel: 'Level 2',
+  level: 'Nâng cao',
+  sessionTitle: 'Phối cảnh 2 điểm tụ (2VP)',
+};
+---
+
+<ChibiLessonLayout
+  {...l2}
+  session={2}
+  n={2}
+  title="Độ cao đường tầm mắt & Khoảng cách giữa 2 điểm tụ"
+  goal="Hiểu rõ sự thay đổi của khung cảnh và cảm xúc khi nâng/hạ đường tầm mắt và khi đặt 2 điểm tụ rộng hay gần nhau để chủ động dàn góc máy."
+>
+  <Fragment slot="visual">
+    <svg viewBox="0 0 118 90" width="112" height="86" fill="none" role="img" aria-label="Thay đổi độ cao đường tầm mắt và khoảng cách 2 điểm tụ">
+      <!-- Vertical eye-level shift arrow -->
+      <path d="M12 16 V68 M8 21 L12 16 L16 21 M8 63 L12 68 L16 63" stroke="#D97736" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+      <!-- Horizon + VPs -->
+      <line x1="22" y1="42" x2="114" y2="42" stroke="#F4A261" stroke-width="1.4" stroke-dasharray="4 3" />
+      <g stroke="#B2DFDB" stroke-width="1" stroke-dasharray="2.5 2">
+        <line x1="26" y1="42" x2="69" y2="20" /><line x1="26" y1="42" x2="69" y2="68" />
+        <line x1="112" y1="42" x2="69" y2="20" /><line x1="112" y1="42" x2="69" y2="68" />
+      </g>
+      <polygon points="46,31.8 69,20 69,68 46,54.1" fill="#E9F7F6" stroke="#2B2D42" stroke-width="1.7" stroke-linejoin="round" />
+      <polygon points="69,20 92,31.8 92,54.1 69,68" fill="#D5F0ED" stroke="#2B2D42" stroke-width="1.7" stroke-linejoin="round" />
+      <line x1="69" y1="20" x2="69" y2="68" stroke="#2B8A80" stroke-width="2.2" />
+      <circle cx="26" cy="42" r="2.8" fill="#D97736" /><circle cx="112" cy="42" r="2.8" fill="#D97736" />
+      <!-- Horizontal VP distance arrow -->
+      <path d="M28 79 H110 M32 76 L28 79 L32 82 M106 76 L110 79 L106 82" stroke="#2B8A80" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="69" y="88" text-anchor="middle" fill="#2B8A80" font-family="Be Vietnam Pro, sans-serif" font-size="7.5" font-weight="700">VP1 ↔ VP2</text>
+    </svg>
+  </Fragment>
+
+  <SubBlock title="Tiết 2a: Đưa đường tầm mắt lên cao / xuống thấp làm đổi khung cảnh ra sao?">
+    <VisualBox label="Cùng 1 khối nhà nhưng thay đổi độ cao đường tầm mắt (HL)">
+      <svg viewBox="0 0 420 108" width="100%" height="100" fill="none" role="img" aria-label="So sánh tầm mắt thấp, tầm mắt ngang và tầm mắt cao">
+        <defs>
+          <clipPath id="hl-low"><rect x="6" y="6" width="128" height="84" rx="5" /></clipPath>
+          <clipPath id="hl-mid"><rect x="146" y="6" width="128" height="84" rx="5" /></clipPath>
+          <clipPath id="hl-high"><rect x="286" y="6" width="128" height="84" rx="5" /></clipPath>
+        </defs>
+
+        <!-- Panel 1: Low Eye Level -->
+        <g clip-path="url(#hl-low)">
+          <rect x="6" y="6" width="128" height="72" fill="#F6FBFB" />
+          <rect x="6" y="78" width="128" height="12" fill="#FCEAD8" />
+          <line x1="6" y1="78" x2="134" y2="78" stroke="#D97736" stroke-width="1.4" stroke-dasharray="4 3" />
+          <g stroke="#B2DFDB" stroke-width="0.9" stroke-dasharray="2.5 2">
+            <line x1="-14" y1="78" x2="70" y2="18" /><line x1="154" y1="78" x2="70" y2="18" />
+            <line x1="-14" y1="78" x2="70" y2="82" /><line x1="154" y1="78" x2="70" y2="82" />
+          </g>
+          <polygon points="36,42.3 70,18 70,82 36,80.4" fill="#E9F7F6" stroke="#2B2D42" stroke-width="1.6" stroke-linejoin="round" />
+          <polygon points="70,18 104,42.3 104,80.4 70,82" fill="#D5F0ED" stroke="#2B2D42" stroke-width="1.6" stroke-linejoin="round" />
+          <line x1="70" y1="18" x2="70" y2="82" stroke="#2B8A80" stroke-width="2" />
+          <text x="12" y="74" fill="#D97736" font-family="Be Vietnam Pro, sans-serif" font-size="7.5" font-weight="700">HL thấp</text>
+        </g>
+        <rect x="6" y="6" width="128" height="84" rx="5" stroke="#B2DFDB" stroke-width="1.3" />
+        <text x="70" y="103" text-anchor="middle" fill="#D97736" font-family="Be Vietnam Pro, sans-serif" font-size="8.2" font-weight="700">Tầm mắt thấp • Hùng vĩ, ngước nhìn</text>
+
+        <!-- Panel 2: Mid Eye Level -->
+        <g clip-path="url(#hl-mid)">
+          <rect x="146" y="6" width="128" height="46" fill="#F6FBFB" />
+          <rect x="146" y="52" width="128" height="38" fill="#FCEAD8" />
+          <line x1="146" y1="52" x2="274" y2="52" stroke="#D97736" stroke-width="1.4" stroke-dasharray="4 3" />
+          <g stroke="#B2DFDB" stroke-width="0.9" stroke-dasharray="2.5 2">
+            <line x1="126" y1="52" x2="210" y2="24" /><line x1="294" y1="52" x2="210" y2="24" />
+            <line x1="126" y1="52" x2="210" y2="76" /><line x1="294" y1="52" x2="210" y2="76" />
+          </g>
+          <polygon points="176,35.3 210,24 210,76 176,66.3" fill="#E9F7F6" stroke="#2B2D42" stroke-width="1.6" stroke-linejoin="round" />
+          <polygon points="210,24 244,35.3 244,66.3 210,76" fill="#D5F0ED" stroke="#2B2D42" stroke-width="1.6" stroke-linejoin="round" />
+          <line x1="210" y1="24" x2="210" y2="76" stroke="#2B8A80" stroke-width="2" />
+          <text x="152" y="48" fill="#D97736" font-family="Be Vietnam Pro, sans-serif" font-size="7.5" font-weight="700">HL ngang</text>
+        </g>
+        <rect x="146" y="6" width="128" height="84" rx="5" stroke="#B2DFDB" stroke-width="1.3" />
+        <text x="210" y="103" text-anchor="middle" fill="#2B8A80" font-family="Be Vietnam Pro, sans-serif" font-size="8.2" font-weight="700">Tầm mắt ngang • Tự nhiên, gần gũi</text>
+
+        <!-- Panel 3: High Eye Level -->
+        <g clip-path="url(#hl-high)">
+          <rect x="286" y="6" width="128" height="12" fill="#F6FBFB" />
+          <rect x="286" y="18" width="128" height="72" fill="#FCEAD8" />
+          <line x1="286" y1="18" x2="414" y2="18" stroke="#D97736" stroke-width="1.4" stroke-dasharray="4 3" />
+          <g stroke="#B2DFDB" stroke-width="0.9" stroke-dasharray="2.5 2">
+            <line x1="266" y1="18" x2="350" y2="46" /><line x1="434" y1="18" x2="350" y2="46" />
+            <line x1="266" y1="18" x2="350" y2="82" /><line x1="434" y1="18" x2="350" y2="82" />
+          </g>
+          <polygon points="350,46 316,34.7 350,29.9 384,34.7" fill="#FFF3E8" stroke="#2B2D42" stroke-width="1.5" stroke-linejoin="round" />
+          <polygon points="316,34.7 350,46 350,82 316,56.1" fill="#E9F7F6" stroke="#2B2D42" stroke-width="1.6" stroke-linejoin="round" />
+          <polygon points="350,46 384,34.7 384,56.1 350,82" fill="#D5F0ED" stroke="#2B2D42" stroke-width="1.6" stroke-linejoin="round" />
+          <line x1="350" y1="46" x2="350" y2="82" stroke="#2B8A80" stroke-width="2" />
+          <text x="292" y="15" fill="#D97736" font-family="Be Vietnam Pro, sans-serif" font-size="7.5" font-weight="700">HL cao</text>
+        </g>
+        <rect x="286" y="6" width="128" height="84" rx="5" stroke="#B2DFDB" stroke-width="1.3" />
+        <text x="350" y="103" text-anchor="middle" fill="#2B8A80" font-family="Be Vietnam Pro, sans-serif" font-size="8.2" font-weight="700">Tầm mắt cao • Bao quát, thấy mái &amp; sân</text>
+      </svg>
+    </VisualBox>
+    <BulletList>
+      <li><strong>Đường tầm mắt xuống thấp (ngước nhìn)</strong>: phần <strong>bầu trời rộng</strong>, mặt đất hẹp; công trình vươn cao lên phía trên, thấy nhiều mặt gầm/mái hiên → cảm giác <strong>to lớn, hùng vĩ, uy nghiêm</strong>.</li>
+      <li><strong>Đường tầm mắt ngang giữa</strong>: tỉ lệ trời và đất cân bằng, tương đương mắt người đứng nhìn thẳng → cảm giác <strong>tự nhiên, gần gũi, đời thường</strong>.</li>
+      <li><strong>Đường tầm mắt lên cao (nhìn từ trên xuống)</strong>: phần <strong>mặt đất mở rộng</strong>, thấy rõ mặt trên (mái nhà, mặt đường, bố cục toàn cảnh) → tạo cảm giác <strong>bao quát không gian</strong>, nhân vật trông nhỏ nhắn, đáng yêu.</li>
+    </BulletList>
+  </SubBlock>
+
+  <SubBlock title="Tiết 2b: Khoảng cách giữa 2 điểm tụ (Gần nhau vs Rộng ra)">
+    <VisualBox label="Tác động của khoảng cách VP1 – VP2 lên độ méo khối">
+      <svg viewBox="0 0 420 110" width="100%" height="102" fill="none" role="img" aria-label="So sánh 2 điểm tụ đặt gần nhau gây méo và đặt rộng ra ngoài khung tạo góc nhìn tự nhiên">
+        <!-- Left: Close VPs -->
+        <rect x="14" y="8" width="174" height="82" rx="5" fill="#FFFDF9" stroke="#F6C5B8" stroke-width="1.4" />
+        <line x1="14" y1="32" x2="188" y2="32" stroke="#F4A261" stroke-width="1.3" stroke-dasharray="4 3" />
+        <g stroke="#FAD4B4" stroke-width="0.9" stroke-dasharray="2.5 2">
+          <line x1="38" y1="32" x2="101" y2="56" /><line x1="38" y1="32" x2="101" y2="86" />
+          <line x1="164" y1="32" x2="101" y2="56" /><line x1="164" y1="32" x2="101" y2="86" />
+          <line x1="38" y1="32" x2="134" y2="43.4" /><line x1="164" y1="32" x2="68" y2="43.4" />
+        </g>
+        <polygon points="101,56 68,43.4 101,39.5 134,43.4" fill="#FFF3E8" stroke="#2B2D42" stroke-width="1.5" stroke-linejoin="round" />
+        <polygon points="68,43.4 101,56 101,86 68,57.7" fill="#FDEDE9" stroke="#2B2D42" stroke-width="1.7" stroke-linejoin="round" />
+        <polygon points="101,56 134,43.4 134,57.7 101,86" fill="#FADAD2" stroke="#2B2D42" stroke-width="1.7" stroke-linejoin="round" />
+        <line x1="101" y1="56" x2="101" y2="86" stroke="#E76F51" stroke-width="2.2" />
+        <!-- Sharp angle arc -->
+        <path d="M90 76.5 A14 14 0 0 1 112 76.5" stroke="#E76F51" stroke-width="1.8" />
+        <circle cx="38" cy="32" r="3.2" fill="#E76F51" /><circle cx="164" cy="32" r="3.2" fill="#E76F51" />
+        <g fill="#E76F51" font-family="Be Vietnam Pro, sans-serif" font-size="7.5" font-weight="700">
+          <text x="38" y="24" text-anchor="middle">VP1</text>
+          <text x="164" y="24" text-anchor="middle">VP2</text>
+          <text x="101" y="104" text-anchor="middle" font-size="8.2">2 điểm tụ GẦN • Góc nhọn gắt, dễ méo (góc rộng)</text>
+        </g>
+
+        <line x1="204" y1="8" x2="204" y2="104" stroke="#FAD4B4" stroke-width="1.4" stroke-dasharray="4 3" />
+
+        <!-- Right: Wide VPs (outside picture frame) -->
+        <rect x="250" y="8" width="128" height="82" rx="5" fill="#FFFDF9" stroke="#2A9D8F" stroke-width="1.5" />
+        <text x="314" y="19" text-anchor="middle" fill="#2B8A80" font-family="Be Vietnam Pro, sans-serif" font-size="7" font-weight="700">Khung tranh</text>
+        <line x1="212" y1="32" x2="416" y2="32" stroke="#F4A261" stroke-width="1.3" stroke-dasharray="4 3" />
+        <g stroke="#B2DFDB" stroke-width="0.9" stroke-dasharray="2.5 2">
+          <line x1="218" y1="32" x2="314" y2="52" /><line x1="218" y1="32" x2="314" y2="82" />
+          <line x1="410" y1="32" x2="314" y2="52" /><line x1="410" y1="32" x2="314" y2="82" />
+          <line x1="218" y1="32" x2="347" y2="45.1" /><line x1="410" y1="32" x2="281" y2="45.1" />
+        </g>
+        <polygon points="314,52 281,45.1 314,41.7 347,45.1" fill="#FFF3E8" stroke="#2B2D42" stroke-width="1.5" stroke-linejoin="round" />
+        <polygon points="281,45.1 314,52 314,82 281,64.8" fill="#E9F7F6" stroke="#2B2D42" stroke-width="1.7" stroke-linejoin="round" />
+        <polygon points="314,52 347,45.1 347,64.8 314,82" fill="#D5F0ED" stroke="#2B2D42" stroke-width="1.7" stroke-linejoin="round" />
+        <line x1="314" y1="52" x2="314" y2="82" stroke="#2B8A80" stroke-width="2.2" />
+        <!-- Open natural angle arc -->
+        <path d="M300 74.7 A16 16 0 0 1 328 74.7" stroke="#2A9D8F" stroke-width="1.8" />
+        <circle cx="218" cy="32" r="3.2" fill="#2A9D8F" /><circle cx="410" cy="32" r="3.2" fill="#2A9D8F" />
+        <g fill="#2A9D8F" font-family="Be Vietnam Pro, sans-serif" font-size="7.5" font-weight="700">
+          <text x="220" y="24" text-anchor="middle">VP1</text>
+          <text x="408" y="24" text-anchor="middle">VP2</text>
+          <text x="314" y="104" text-anchor="middle" font-size="8.2">2 điểm tụ RỘNG (ngoài khung) • Tự nhiên, êm mắt</text>
+        </g>
+      </svg>
+    </VisualBox>
+    <BulletList>
+      <li><strong>2 điểm tụ đặt GẦN nhau</strong> (cùng lọt gọn trong khung tranh): góc trước của khối hộp bị <strong>nhọn gắt</strong>, tường xiên dốc mạnh → hiệu ứng <strong>ống kính góc rộng (biến dạng / distortion)</strong>, kịch tính nhưng dễ gây méo khó chịu.</li>
+      <li><strong>2 điểm tụ đặt RỘNG (xa nhau)</strong> (thường đặt sát mép hoặc <strong>ra ngoài khung vẽ</strong>): góc khối mở rộng tự nhiên, độ dốc êm mắt → chuẩn cho <strong>tĩnh cảnh nhà phố</strong> và dễ đưa nhân vật chibi vào không bị biến dạng.</li>
+      <li><strong>Mở rộng sang 3VP</strong>: Khi muốn góc ngước cực mạnh hoặc nhìn từ rất cao khiến cả <strong>đường dọc cũng hội tụ</strong> để đẩy cảm xúc mạnh hơn → ta dùng <strong>phối cảnh 3 điểm tụ (3VP)</strong> ở Buổi 3.</li>
+    </BulletList>
+  </SubBlock>
+
+  <CompareGrid>
+    <CompareCard kind="do">
+      <Fragment slot="desc">Đặt <strong>VP1 – VP2 đủ rộng</strong> (sát mép hoặc ngoài khung) để khối tự nhiên; chủ động chọn <strong>độ cao đường tầm mắt</strong> theo cảm xúc cảnh.</Fragment>
+    </CompareCard>
+    <CompareCard kind="dont">
+      <Fragment slot="desc">Chấm <strong>2 điểm tụ quá sát nhau</strong> giữa tờ giấy khi vẽ nhà phố → góc tường bị <strong>nhọn hoắt, biến dạng</strong> như nhà sắp đổ.</Fragment>
+    </CompareCard>
+  </CompareGrid>
+
+  <Fragment slot="in-class">Vẽ <strong>cùng 1 cụm 2 khối hộp</strong> trong 2 bài thử: (1) so sánh <strong>đường tầm mắt cao vs thấp</strong>; (2) so sánh <strong>2 điểm tụ đặt gần vs đặt rộng</strong>.</Fragment>
+  <Fragment slot="homework">Phác nhanh <strong>2 khung cảnh mini</strong> cho cùng một góc nhà: 1 khung đặt <strong>tầm mắt thấp</strong> (cảm giác hùng vĩ) và 1 khung đặt <strong>tầm mắt cao</strong> (bao quát), giữ 2 điểm tụ đủ rộng.</Fragment>
+</ChibiLessonLayout>
