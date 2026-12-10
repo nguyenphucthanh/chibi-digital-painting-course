@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Giáo án Chibi Digital • Buổi 1 - Tiết 1</title>
+
+  <!-- Google Fonts hỗ trợ tiếng Việt hoàn hảo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Quicksand:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    /* =========================================================
+       CSS VARIABLES — Đồng bộ theo accent_color Buổi 1 (#FF8A65)
+       ========================================================= */
+    :root {
+      --bg-screen: #E9ECEF;
+      --paper-bg: #FFFDF9;
+      --text-main: #2B2D42;
+      --text-muted: #5C6274;
+
+      /* Màu nhấn chủ đạo Buổi 1 từ JSON */
+      --accent: #FF8A65;
+
+      /* Tông màu chủ đạo Buổi 1 (Teal & Cam san hô Pastel) */
+      --primary: #3B82A6;
+      --primary-light: #EBF5FA;
+      --primary-border: #BDE0EE;
+
+      --accent-peach: var(--accent);
+      --accent-peach-dark: #D85C37;
+      --accent-peach-light: #FFF3EE;
+      --accent-peach-border: #FFCAB8;
+
+      --accent-green: #2A9D8F;
+      --accent-green-light: #E8F7F5;
+      --accent-green-border: #B5E4DD;
+
+      --accent-cream: #FFF7DE;
+      --accent-cream-border: #F5DF9D;
+      --accent-cream-dark: #B58105;
+
+      --danger: #E76F51;
+      --danger-light: #FDEDE9;
+
+      --radius-lg: 16px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+
+      --font-heading: 'Quicksand', sans-serif;
+      --font-body: 'Be Vietnam Pro', sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--text-main);
+      background-color: var(--bg-screen);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 24px 16px 48px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* =========================================================
+       NÚT IN / XUẤT PDF NỔI (Tự ẩn khi in)
+       ========================================================= */
+    .floating-toolbar {
+      position: fixed;
+      top: 18px;
+      right: 24px;
+      z-index: 100;
+      display: flex;
+      gap: 10px;
+    }
+
+    .btn-print {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 14px;
+      color: #FFFFFF;
+      background: linear-gradient(135deg, var(--accent), var(--accent-peach-dark));
+      border: none;
+      border-radius: 999px;
+      padding: 10px 20px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 6px 18px rgba(255, 138, 101, 0.35);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .btn-print:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 22px rgba(255, 138, 101, 0.45);
+    }
+
+    .btn-print:active {
+      transform: translateY(0);
+    }
+
+    /* =========================================================
+       KHUNG GIẤY A4 CHUẨN (210mm x 297mm)
+       ========================================================= */
+    .a4-page {
+      width: 210mm;
+      height: 297mm;
+      background-color: var(--paper-bg);
+      box-shadow: 0 14px 40px rgba(43, 45, 66, 0.14);
+      border-radius: 6px;
+      padding: 11mm 12mm 9mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 5.5mm;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* =========================================================
+       KHỐI 1: HEADER
+       ========================================================= */
+    .header-card {
+      background: linear-gradient(135deg, var(--accent-peach-light) 0%, #FFFDFB 100%);
+      border: 1.5px solid var(--accent-peach-border);
+      border-radius: var(--radius-lg);
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .header-left {
+      flex: 1;
+    }
+
+    .badge-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .badge-course {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: var(--accent-peach-dark);
+      background-color: #FFFFFF;
+      border: 1px solid var(--accent-peach-border);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .badge-lesson {
+      font-family: var(--font-heading);
+      font-size: 11px;
+      font-weight: 700;
+      color: #FFFFFF;
+      background-color: var(--accent);
+      padding: 3px 11px;
+      border-radius: 999px;
+    }
+
+    .lesson-title {
+      font-family: var(--font-heading);
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--text-main);
+      line-height: 1.2;
+      margin-bottom: 6px;
+    }
+
+    .meta-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-bottom: 9px;
+    }
+
+    .meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .objective-box {
+      background-color: #FFFFFF;
+      border-left: 4px solid var(--accent);
+      border-radius: 6px 10px 10px 6px;
+      padding: 7px 12px;
+      font-size: 11.5px;
+      line-height: 1.45;
+      color: var(--text-main);
+      box-shadow: 0 2px 6px rgba(43, 45, 66, 0.04);
+    }
+
+    .objective-box strong {
+      color: var(--accent-peach-dark);
+      font-weight: 700;
+    }
+
+    .header-visual {
+      width: 116px;
+      height: 116px;
+      flex-shrink: 0;
+      background-color: #FFFFFF;
+      border: 1.5px dashed var(--accent-peach-border);
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 6px;
+    }
+
+    /* =========================================================
+       KHỐI 2 & 3: PHẦN GIỮA 2 CỘT (48% - 52%)
+       ========================================================= */
+    .main-grid {
+      display: grid;
+      grid-template-columns: 48fr 52fr;
+      gap: 5mm;
+      flex: 1;
+      min-height: 0;
+    }
+
+    .panel {
+      border-radius: var(--radius-lg);
+      padding: 14px 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      background-color: #FFFFFF;
+    }
+
+    .panel-art {
+      border: 1.5px solid var(--accent-peach-border);
+      box-shadow: 0 4px 12px rgba(255, 138, 101, 0.1);
+    }
+
+    .panel-tool {
+      border: 1.5px solid var(--primary-border);
+      box-shadow: 0 4px 12px rgba(59, 130, 166, 0.08);
+    }
+
+    .panel-header {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding-bottom: 8px;
+      border-bottom: 1.5px dashed;
+    }
+
+    .panel-art .panel-header {
+      border-color: var(--accent-peach-border);
+    }
+
+    .panel-tool .panel-header {
+      border-color: var(--primary-border);
+    }
+
+    .panel-icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .panel-art .panel-icon {
+      background-color: var(--accent-peach-light);
+      color: var(--accent-peach-dark);
+    }
+
+    .panel-tool .panel-icon {
+      background-color: var(--primary-light);
+      color: var(--primary);
+    }
+
+    .panel-title {
+      font-family: var(--font-heading);
+      font-size: 14.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
+    .panel-art .panel-title {
+      color: var(--accent-peach-dark);
+    }
+
+    .panel-tool .panel-title {
+      color: var(--primary);
+    }
+
+    /* Danh sách gạch đầu dòng Lý thuyết */
+    .bullet-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .bullet-list li {
+      position: relative;
+      padding-left: 18px;
+      font-size: 11.8px;
+      line-height: 1.48;
+      color: var(--text-main);
+    }
+
+    .bullet-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 6px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--accent-peach);
+    }
+
+    /* Hộp minh họa trực quan SVG */
+    .visual-box {
+      background-color: var(--accent-peach-light);
+      border: 1px solid var(--accent-peach-border);
+      border-radius: var(--radius-md);
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .visual-box-label {
+      font-family: var(--font-heading);
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--accent-peach-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+
+    .example-row {
+      background-color: #FFFFFF;
+      border-radius: var(--radius-sm);
+      padding: 8px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      border: 1px solid rgba(255, 138, 101, 0.28);
+    }
+
+    .example-caption {
+      font-size: 10.5px;
+      color: var(--text-muted);
+      text-align: center;
+      margin-top: 2px;
+      font-weight: 500;
+    }
+
+    /* So sánh Đúng / Sai */
+    .compare-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+      margin-top: auto;
+    }
+
+    .compare-card {
+      border-radius: var(--radius-md);
+      padding: 9px 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 5px;
+    }
+
+    .compare-do {
+      background-color: var(--accent-green-light);
+      border: 1.2px solid var(--accent-green-border);
+    }
+
+    .compare-dont {
+      background-color: var(--danger-light);
+      border: 1.2px solid #F6C5B8;
+    }
+
+    .compare-tag {
+      font-family: var(--font-heading);
+      font-size: 11px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .compare-do .compare-tag { color: var(--accent-green); }
+    .compare-dont .compare-tag { color: var(--danger); }
+
+    .compare-desc {
+      font-size: 10.5px;
+      line-height: 1.35;
+      color: var(--text-main);
+    }
+
+    /* =========================================================
+       CỘT PHẢI: CÔNG CỤ PROCREATE
+       ========================================================= */
+    .sub-block {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .sub-title {
+      font-family: var(--font-heading);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .canvas-pill {
+      background-color: var(--primary-light);
+      border: 1px solid var(--primary-border);
+      border-radius: var(--radius-sm);
+      padding: 8px 11px;
+      font-size: 11.5px;
+      line-height: 1.45;
+    }
+
+    .kbd {
+      display: inline-block;
+      background-color: #FFFFFF;
+      border: 1px solid var(--primary-border);
+      border-radius: 5px;
+      padding: 0 6px;
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 11px;
+    }
+
+    /* Lưới 2x2 thao tác tay */
+    .gesture-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px;
+    }
+
+    .gesture-card {
+      background-color: #F8FBFD;
+      border: 1px solid var(--primary-border);
+      border-radius: var(--radius-sm);
+      padding: 7px 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .gesture-icon {
+      width: 30px;
+      height: 30px;
+      flex-shrink: 0;
+      background-color: #FFFFFF;
+      border-radius: 7px;
+      border: 1px solid var(--primary-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .gesture-text {
+      font-size: 10.5px;
+      line-height: 1.3;
+    }
+
+    .gesture-text strong {
+      display: block;
+      font-size: 11px;
+      color: var(--text-main);
+    }
+
+    /* Danh sách 5 cọ mặc định */
+    .brush-box {
+      background-color: #FAFCFD;
+      border: 1px solid var(--primary-border);
+      border-radius: var(--radius-md);
+      padding: 9px 11px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .brush-note {
+      font-size: 10.8px;
+      color: var(--text-muted);
+      line-height: 1.35;
+    }
+
+    .brush-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4.5px;
+    }
+
+    .brush-list li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11px;
+      padding: 4px 8px;
+      background-color: #FFFFFF;
+      border-radius: 6px;
+      border: 1px solid #E5F0F5;
+    }
+
+    .brush-name {
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .brush-role {
+      color: var(--text-muted);
+      font-size: 10.5px;
+    }
+
+    /* Badge cọ dùng hôm nay */
+    .today-brush-badge {
+      margin-top: auto;
+      background: linear-gradient(135deg, var(--primary), #2D6A8A);
+      color: #FFFFFF;
+      border-radius: var(--radius-md);
+      padding: 9px 13px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 11.8px;
+    }
+
+    .today-brush-badge strong {
+      font-family: var(--font-heading);
+      font-size: 13px;
+      background-color: rgba(255, 255, 255, 0.2);
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+
+    /* =========================================================
+       KHỐI 4: FOOTER — THỰC HÀNH & BÀI TẬP
+       ========================================================= */
+    .footer-section {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5mm;
+    }
+
+    .task-card {
+      border-radius: var(--radius-lg);
+      padding: 12px 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .task-class {
+      background-color: var(--accent-green-light);
+      border: 1.5px solid var(--accent-green-border);
+    }
+
+    .task-home {
+      background-color: var(--accent-cream);
+      border: 1.5px solid var(--accent-cream-border);
+    }
+
+    .task-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .task-title {
+      font-family: var(--font-heading);
+      font-size: 13.5px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .task-class .task-title { color: var(--accent-green); }
+    .task-home .task-title { color: var(--accent-cream-dark); }
+
+    .task-time {
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background-color: #FFFFFF;
+    }
+
+    .task-class .task-time { color: var(--accent-green); }
+    .task-home .task-time { color: var(--accent-cream-dark); }
+
+    .task-desc {
+      font-size: 11.5px;
+      line-height: 1.48;
+      color: var(--text-main);
+    }
+
+    /* Dòng chân trang cực mảnh */
+    .page-footnote {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 9.8px;
+      color: #8D94A5;
+      padding-top: 2px;
+      border-top: 1px solid #ECEFF4;
+    }
+
+    /* =========================================================
+       RESPONSIVE XEM TRÊN MÀN HÌNH NHỎ
+       ========================================================= */
+    @media screen and (max-width: 840px) {
+      body {
+        padding: 64px 8px 24px;
+        align-items: flex-start;
+        overflow-x: auto;
+      }
+      .floating-toolbar {
+        top: 12px;
+        right: 12px;
+      }
+    }
+
+    /* =========================================================
+       CHUẨN IN ẤN / XUẤT PDF KHỔ A4 DỌC
+       ========================================================= */
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    @media print {
+      body {
+        background: none;
+        padding: 0;
+        margin: 0;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .floating-toolbar {
+        display: none !important;
+      }
+
+      .a4-page {
+        width: 210mm;
+        height: 297mm;
+        box-shadow: none;
+        border-radius: 0;
+        margin: 0;
+        page-break-after: always;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Nút nổi in / xuất PDF (tự động ẩn khi in) -->
+  <div class="floating-toolbar">
+    <button type="button" class="btn-print" onclick="window.print()">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="6 9 6 2 18 2 18 9"></polyline>
+        <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+        <rect x="6" y="14" width="12" height="8"></rect>
+      </svg>
+      In / Xuất PDF (A4)
+    </button>
+  </div>
+
+  <!-- TRANG INFOGRAPHIC A4 CHUẨN -->
+  <main class="a4-page" id="lesson-sheet">
+
+    <!-- ===================================================
+         KHỐI 1: HEADER
+         =================================================== -->
+    <header class="header-card">
+      <div class="header-left">
+        <div class="badge-row">
+          <span class="badge-course">Vẽ Chibi Digital Cơ Bản trên iPad &amp; Procreate</span>
+          <span class="badge-lesson">BUỔI 1 • TIẾT 1</span>
+        </div>
+
+        <h1 class="lesson-title">Giao diện, Bộ cọ &amp; Tư duy hình khối</h1>
+
+        <div class="meta-row">
+          <span class="meta-item">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            Thời lượng: <strong>60 phút</strong>
+          </span>
+          <span class="meta-item">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            Cấp độ: <strong>12+ (Người mới bắt đầu)</strong>
+          </span>
+        </div>
+
+        <div class="objective-box">
+          <strong>Mục tiêu cốt lõi:</strong> Tạo được Canvas, gom xong bộ 5 cọ lớp học và vẽ được 3 vật thể từ hình học cơ bản.
+        </div>
+      </div>
+
+      <!-- Minh họa góc phải Header: Apple Pencil + Tròn/Vuông/Tam giác -->
+      <div class="header-visual" aria-label="Minh họa Apple Pencil và hình khối cơ bản">
+        <svg viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="30" cy="34" r="18" fill="#FFF3EE" stroke="#FF8A65" stroke-width="2.5" />
+          <rect x="60" y="20" width="28" height="28" rx="6" fill="#E8F7F5" stroke="#2A9D8F" stroke-width="2.5" />
+          <path d="M36 62 L56 94 L16 94 Z" fill="#EBF5FA" stroke="#3B82A6" stroke-width="2.5" stroke-linejoin="round" />
+          <g transform="rotate(-38 68 70)">
+            <rect x="44" y="64" width="46" height="11" rx="5.5" fill="#FFFFFF" stroke="#2B2D42" stroke-width="2.2" />
+            <path d="M44 64 L33 69.5 L44 75 Z" fill="#FFF7DE" stroke="#2B2D42" stroke-width="2.2" stroke-linejoin="round" />
+            <path d="M36 68 L33 69.5 L36 71 Z" fill="#2B2D42" />
+            <line x1="82" y1="64" x2="82" y2="75" stroke="#FF8A65" stroke-width="2.2" />
+          </g>
+          <path d="M94 64 L96 68 L100 70 L96 72 L94 76 L92 72 L88 70 L92 68 Z" fill="#FF8A65" />
+        </svg>
+      </div>
+    </header>
+
+    <!-- ===================================================
+         KHỐI 2 & 3: PHẦN GIỮA CHIA 2 CỘT
+         =================================================== -->
+    <section class="main-grid">
+
+      <!-- CỘT TRÁI: LÝ THUYẾT MỸ THUẬT -->
+      <article class="panel panel-art">
+        <div class="panel-header">
+          <div class="panel-icon">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle>
+              <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle>
+              <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle>
+              <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle>
+              <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path>
+            </svg>
+          </div>
+          <h2 class="panel-title">Lý thuyết Mỹ thuật</h2>
+        </div>
+
+        <ul class="bullet-list">
+          <li><strong>Mọi vật đều quy về 3 hình cơ bản:</strong> Tròn – Vuông – Tam giác.</li>
+          <li><strong>Phác khung lớn trước, thêm chi tiết nhỏ sau</strong> để giữ đúng dáng và tỷ lệ.</li>
+        </ul>
+
+        <!-- Hộp minh họa trực quan SVG theo visual_spec -->
+        <div class="visual-box">
+          <div class="visual-box-label">Minh họa ghép hình khối</div>
+
+          <!-- Ví dụ 1: Hình tròn + Tam giác ngược = Cây kem -->
+          <div class="example-row">
+            <svg viewBox="0 0 270 72" width="100%" height="66" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Hình tròn -->
+              <circle cx="34" cy="34" r="18" fill="#FFF3EE" stroke="#FF8A65" stroke-width="2.4" />
+              <!-- Dấu + -->
+              <path d="M67 34 H79 M73 28 V40" stroke="#5C6274" stroke-width="2.4" stroke-linecap="round" />
+              <!-- Hình tam giác ngược -->
+              <path d="M92 20 H128 L110 54 Z" fill="#FFF7DE" stroke="#D85C37" stroke-width="2.4" stroke-linejoin="round" />
+              <!-- Mũi tên -->
+              <path d="M144 34 H168 M162 28 L168 34 L162 40" stroke="#3B82A6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+              <!-- Kết quả: Cây kem ốc quế -->
+              <path d="M196 34 H228 L212 64 Z" fill="#FDE6B5" stroke="#2B2D42" stroke-width="2.2" stroke-linejoin="round" />
+              <circle cx="212" cy="24" r="16" fill="#FFCCB8" stroke="#2B2D42" stroke-width="2.2" />
+              <circle cx="200" cy="34" r="5" fill="#FFCCB8" stroke="#2B2D42" stroke-width="2" />
+              <circle cx="212" cy="35" r="5" fill="#FFCCB8" stroke="#2B2D42" stroke-width="2" />
+              <circle cx="224" cy="34" r="5" fill="#FFCCB8" stroke="#2B2D42" stroke-width="2" />
+              <circle cx="212" cy="8" r="4" fill="#FF8A65" stroke="#2B2D42" stroke-width="1.8" />
+            </svg>
+          </div>
+
+          <!-- Ví dụ 2: Hình vuông + Bo góc = Con capybara -->
+          <div class="example-row">
+            <svg viewBox="0 0 270 72" width="100%" height="66" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Hình vuông -->
+              <rect x="17" y="18" width="36" height="36" fill="#E8F7F5" stroke="#2A9D8F" stroke-width="2.4" />
+              <!-- Dấu + -->
+              <path d="M67 36 H79 M73 30 V42" stroke="#5C6274" stroke-width="2.4" stroke-linecap="round" />
+              <!-- Ký hiệu bo góc -->
+              <rect x="92" y="18" width="36" height="36" rx="11" fill="#EBF5FA" stroke="#3B82A6" stroke-width="2.4" stroke-dasharray="4 3" />
+              <path d="M97 24 C97 20 100 18 104 18" stroke="#FF8A65" stroke-width="2.6" stroke-linecap="round" />
+              <path d="M123 24 C123 20 120 18 116 18" stroke="#FF8A65" stroke-width="2.6" stroke-linecap="round" />
+              <!-- Mũi tên -->
+              <path d="M144 36 H168 M162 30 L168 36 L162 42" stroke="#3B82A6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+              <!-- Kết quả: Con capybara chibi từ hình vuông bo góc -->
+              <!-- Tai nhỏ -->
+              <ellipse cx="194" cy="21" rx="6" ry="5" transform="rotate(-28 194 21)" fill="#C68B59" stroke="#2B2D42" stroke-width="2.1" />
+              <ellipse cx="230" cy="21" rx="6" ry="5" transform="rotate(28 230 21)" fill="#C68B59" stroke="#2B2D42" stroke-width="2.1" />
+              <!-- Chân nhỏ -->
+              <rect x="196" y="55" width="9" height="8" rx="4" fill="#C68B59" stroke="#2B2D42" stroke-width="2" />
+              <rect x="219" y="55" width="9" height="8" rx="4" fill="#C68B59" stroke="#2B2D42" stroke-width="2" />
+              <!-- Thân/đầu hình vuông bo góc -->
+              <rect x="188" y="19" width="48" height="41" rx="14" fill="#DDA97E" stroke="#2B2D42" stroke-width="2.2" />
+              <!-- Quả quýt trên đầu -->
+              <ellipse cx="212" cy="14" rx="6.5" ry="5.2" fill="#FF8A65" stroke="#2B2D42" stroke-width="1.9" />
+              <path d="M212 9 C213.2 5.5 217 5 218.5 7.4 C216.5 9 214 9.2 212 9 Z" fill="#2A9D8F" stroke="#2B2D42" stroke-width="1.5" stroke-linejoin="round" />
+              <!-- Mắt thư giãn đặc trưng -->
+              <path d="M197.5 34.5 H203.5" stroke="#2B2D42" stroke-width="2.2" stroke-linecap="round" />
+              <path d="M220.5 34.5 H226.5" stroke="#2B2D42" stroke-width="2.2" stroke-linecap="round" />
+              <!-- Má hồng -->
+              <ellipse cx="196.5" cy="40.5" rx="3.8" ry="2.2" fill="#FF9E80" opacity="0.75" />
+              <ellipse cx="227.5" cy="40.5" rx="3.8" ry="2.2" fill="#FF9E80" opacity="0.75" />
+              <!-- Mõm, mũi & miệng -->
+              <ellipse cx="212" cy="42.5" rx="9" ry="6.5" fill="#C68B59" />
+              <ellipse cx="212" cy="39.5" rx="3.2" ry="2" fill="#2B2D42" />
+              <path d="M212 41.5 V44.2 M208.5 45.6 Q210.5 45.6 212 44.2 Q213.5 45.6 215.5 45.6" stroke="#2B2D42" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div class="example-caption">Tròn + Tam giác ngược → Cây kem &nbsp;|&nbsp; Vuông + Bo góc → Con capybara</div>
+        </div>
+
+        <!-- Ô so sánh Đúng / Sai -->
+        <div class="compare-grid">
+          <div class="compare-card compare-do">
+            <div class="compare-tag">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              NÊN LÀM
+            </div>
+            <svg viewBox="0 0 90 54" width="84" height="50" fill="none">
+              <circle cx="45" cy="24" r="14" stroke="#2A9D8F" stroke-width="2" stroke-dasharray="3 2" fill="#FFFFFF" />
+              <ellipse cx="45" cy="43" rx="18" ry="8" stroke="#2A9D8F" stroke-width="2" stroke-dasharray="3 2" fill="#FFFFFF" />
+              <circle cx="40" cy="24" r="1.8" fill="#2B2D42" />
+              <circle cx="50" cy="24" r="1.8" fill="#2B2D42" />
+              <path d="M43 28 Q45 30 47 28" stroke="#2B2D42" stroke-width="1.6" stroke-linecap="round" />
+            </svg>
+            <div class="compare-desc"><strong>Phác khung lớn trước</strong> để giữ đúng tỷ lệ cân đối.</div>
+          </div>
+
+          <div class="compare-card compare-dont">
+            <div class="compare-tag">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+              </svg>
+              TRÁNH
+            </div>
+            <svg viewBox="0 0 90 54" width="84" height="50" fill="none">
+              <path d="M26 16 C28 11 33 15 35 12 C39 16 44 10 49 14 C54 11 58 17 62 15" stroke="#E76F51" stroke-width="1.8" stroke-linecap="round" />
+              <path d="M25 22 L30 27 L24 34 L34 39" stroke="#E76F51" stroke-width="1.8" stroke-linecap="round" />
+              <path d="M58 24 L64 31 L55 38 L61 45" stroke="#E76F51" stroke-width="1.8" stroke-linecap="round" />
+              <circle cx="38" cy="25" r="2.2" fill="#E76F51" />
+              <circle cx="53" cy="28" r="1.4" fill="#E76F51" />
+            </svg>
+            <div class="compare-desc"><strong>Vẽ tỉa chi tiết ngay</strong> dễ bị méo, lệch hình.</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- CỘT PHẢI: CÔNG CỤ PROCREATE -->
+      <article class="panel panel-tool">
+        <div class="panel-header">
+          <div class="panel-icon">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+              <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+              <path d="M2 2l7.586 7.586"></path>
+              <circle cx="11" cy="11" r="2"></circle>
+            </svg>
+          </div>
+          <h2 class="panel-title">Công cụ Procreate</h2>
+        </div>
+
+        <!-- 1. Tạo Canvas -->
+        <div class="sub-block">
+          <div class="sub-title">1. Tạo Canvas</div>
+          <div class="canvas-pill">
+            Bấm <span class="kbd">+</span> → chọn <strong>Square (2048×2048px)</strong>.
+          </div>
+        </div>
+
+        <!-- 2. Thao tác tay & QuickShape -->
+        <div class="sub-block">
+          <div class="sub-title">2. Thao tác tay &amp; QuickShape</div>
+          <div class="gesture-grid">
+            <div class="gesture-card">
+              <div class="gesture-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3B82A6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 14L4 9l5-5"></path>
+                  <path d="M20 20v-7a4 4 0 0 0-4-4H4"></path>
+                </svg>
+              </div>
+              <div class="gesture-text">
+                <strong>Chạm 2 ngón</strong>
+                Undo (Quay lại)
+              </div>
+            </div>
+
+            <div class="gesture-card">
+              <div class="gesture-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3B82A6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M15 14l5-5-5-5"></path>
+                  <path d="M4 20v-7a4 4 0 0 1 4-4h12"></path>
+                </svg>
+              </div>
+              <div class="gesture-text">
+                <strong>Chạm 3 ngón</strong>
+                Redo (Làm lại)
+              </div>
+            </div>
+
+            <div class="gesture-card">
+              <div class="gesture-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3B82A6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <polyline points="9 21 3 21 3 15"></polyline>
+                  <line x1="21" y1="3" x2="14" y2="10"></line>
+                  <line x1="3" y1="21" x2="10" y2="14"></line>
+                </svg>
+              </div>
+              <div class="gesture-text">
+                <strong>Chụm / Mở</strong>
+                Zoom / Xoay trang
+              </div>
+            </div>
+
+            <div class="gesture-card">
+              <div class="gesture-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3B82A6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="8"></circle>
+                  <circle cx="12" cy="12" r="2.2" fill="#FF8A65" stroke="none"></circle>
+                </svg>
+              </div>
+              <div class="gesture-text">
+                <strong>QuickShape</strong>
+                Vẽ &amp; giữ bút 1 giây
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Gom bộ 5 cọ lớp học -->
+        <div class="sub-block">
+          <div class="sub-title">3. Tạo thư mục cọ ‘Lớp Chibi’</div>
+          <div class="brush-box">
+            <div class="brush-note">
+              Tạo thư mục <span class="kbd">Lớp Chibi</span> và gom 5 cọ mặc định vào:
+            </div>
+            <ul class="brush-list">
+              <li><span class="brush-name">6B Pencil</span><span class="brush-role">Sketching (Phác thảo)</span></li>
+              <li><span class="brush-name">Monoline</span><span class="brush-role">Calligraphy (Đi nét đều)</span></li>
+              <li><span class="brush-name">Technical Pen</span><span class="brush-role">Inking (Nét thanh đậm)</span></li>
+              <li><span class="brush-name">Studio Pen</span><span class="brush-role">Inking (Tô &amp; Cel Shading)</span></li>
+              <li><span class="brush-name">Soft Brush</span><span class="brush-role">Airbrushing (Má hồng &amp; Sáng)</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Badge cọ dùng hôm nay -->
+        <div class="today-brush-badge">
+          <span>Cọ dùng trong tiết:</span>
+          <strong>Monoline</strong>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===================================================
+         KHỐI 4: FOOTER — THỰC HÀNH & BÀI TẬP
+         =================================================== -->
+    <footer class="footer-section">
+      <!-- Thẻ Tại lớp -->
+      <div class="task-card task-class">
+        <div class="task-header">
+          <div class="task-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 20h9"></path>
+              <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+            </svg>
+            Thực hành tại lớp
+          </div>
+          <span class="task-time">Tại lớp</span>
+        </div>
+        <p class="task-desc">
+          Dùng <strong>QuickShape + Monoline</strong> vẽ <strong>3 vật thể đơn giản</strong> (đám mây, ngôi sao, thánh giá cách điệu hoặc cái bánh).
+        </p>
+      </div>
+
+      <!-- Thẻ Về nhà -->
+      <div class="task-card task-home">
+        <div class="task-header">
+          <div class="task-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+              <polyline points="9 22 9 12 15 12 15 22"></polyline>
+            </svg>
+            Bài tập về nhà
+          </div>
+          <span class="task-time">Tự luyện</span>
+        </div>
+        <p class="task-desc">
+          Quan sát xung quanh phòng, vẽ lại <strong>5 đồ vật</strong> bằng cách ghép các hình <strong>tròn / vuông / tam giác</strong>.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Chân trang cực mảnh -->
+    <div class="page-footnote">
+      <span>Vẽ Chibi Digital Cơ Bản trên iPad &amp; Procreate • Buổi 1: Làm quen Procreate &amp; Tư duy hình khối</span>
+      <span>Trang 01/24</span>
+    </div>
+
+  </main>
+</body>
+</html>

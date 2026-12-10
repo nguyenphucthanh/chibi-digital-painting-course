@@ -1,0 +1,732 @@
+{
+  "course_title": "Vẽ Chibi Digital Cơ Bản trên iPad & Procreate",
+  "target_audience": "12+ (Người mới bắt đầu)",
+  "style": "Chibi 2.5 - 3 đầu, nét đơn giản, Cel Shading",
+  "brush_kit": [
+    "6B Pencil (Sketching)",
+    "Monoline (Calligraphy)",
+    "Technical Pen (Inking)",
+    "Studio Pen (Inking)",
+    "Soft Brush (Airbrushing)"
+  ],
+  "lessons": [
+    {
+      "session": 1,
+      "session_title": "Làm quen Procreate & Tư duy hình khối",
+      "accent_color": "#FF8A65",
+      "lesson": 1,
+      "title": "Giao diện, Bộ cọ & Tư duy hình khối",
+      "duration": "60 phút",
+      "goal": "Tạo được Canvas, gom xong bộ 5 cọ lớp học và vẽ được 3 vật thể từ hình học cơ bản.",
+      "art_theory": {
+        "points": [
+          "Mọi vật đều quy về 3 hình cơ bản: Tròn – Vuông – Tam giác.",
+          "Phác khung lớn trước, thêm chi tiết nhỏ sau."
+        ],
+        "visual_spec": "SVG minh họa ghép hình: Hình tròn + tam giác ngược = Cây kem/Quả chuông; Hình chữ nhật + bo góc = Cuốn sách."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Tạo Canvas: Bấm '+' → chọn Square (2048×2048px).",
+          "Thao tác tay: Chạm 2 ngón (Undo), 3 ngón (Redo), chụm/mở (Zoom/Xoay).",
+          "QuickShape: Vẽ hình tròn/đường thẳng rồi giữ yên bút 1 giây để máy tự nắn.",
+          "Tạo thư mục cọ 'Lớp Chibi' và gom 5 cọ mặc định vào."
+        ],
+        "brushes_used": [
+          "Monoline"
+        ]
+      },
+      "exercises": {
+        "in_class": "Dùng QuickShape + Monoline vẽ 3 vật thể đơn giản (đám mây, ngôi sao, thánh giá cách điệu hoặc cái bánh).",
+        "homework": "Quan sát xung quanh phòng, vẽ lại 5 đồ vật bằng cách ghép các hình tròn/vuông/tam giác."
+      }
+    },
+    {
+      "session": 1,
+      "session_title": "Làm quen Procreate & Tư duy hình khối",
+      "accent_color": "#FF8A65",
+      "lesson": 2,
+      "title": "Tư duy Layer & Tô màu cơ bản",
+      "duration": "60 phút",
+      "goal": "Hiểu cách tách lớp (Layer) và tô màu phẳng gọn gàng không lem nét.",
+      "art_theory": {
+        "points": [
+          "Tách lớp theo thứ tự: Nét ở trên, Màu ở dưới; Vật trước che vật sau.",
+          "Khép kín mọi đường nét để mảng màu không bị tràn."
+        ],
+        "visual_spec": "SVG minh họa 3 tấm kính trong suốt xếp chồng theo góc nghiêng 3D: Trên cùng là Nét, ở giữa là Màu, dưới cùng là Nền."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Quản lý Layer: Tạo (+), Xóa (vuốt trái), Ẩn (ô tích), Đổi tên Layer.",
+          "ColorDrop: Kéo thả chấm màu góc phải vào vùng kín.",
+          "Giữ bút kéo trái/phải ngay khi đổ màu để chỉnh ngưỡng (Threshold)."
+        ],
+        "brushes_used": [
+          "Monoline",
+          "Tẩy (Monoline)"
+        ]
+      },
+      "exercises": {
+        "in_class": "Tô màu phẳng cho 3 vật thể của Tiết 1 (tách riêng Layer Nét và Layer Màu).",
+        "homework": "Vẽ và tô màu 1 bộ 3 icon đơn giản (chén thánh, cuốn sách, bông hoa hoặc ly trà sữa)."
+      }
+    },
+    {
+      "session": 1,
+      "session_title": "Làm quen Procreate & Tư duy hình khối",
+      "accent_color": "#FF8A65",
+      "lesson": 3,
+      "title": "Cắt ghép, Biến đổi & Vật thể đối xứng",
+      "duration": "60 phút",
+      "goal": "Biết căn chỉnh tỷ lệ và nhân bản nhanh để tạo 1 sticker hoàn chỉnh.",
+      "art_theory": {
+        "points": [
+          "Giữ tỷ lệ tương đối hài hòa giữa các bộ phận của vật thể.",
+          "Sắp xếp vật thể nằm gọn, cân đối giữa trang giấy.",
+          "Tận dụng tính đối xứng để vẽ nhanh và đều."
+        ],
+        "visual_spec": "SVG so sánh Đúng/Sai: Vật thể quá nhỏ nằm lệch góc (X đỏ) vs Vật thể cân đối giữa khung (Tích xanh)."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Selection (biểu tượng chữ S): Khoanh vùng bằng Freehand / Automatic.",
+          "Transform (Mũi tên): Uniform (phóng đều), Freeform (kéo tự do), Warp (uốn cong).",
+          "Nhân đôi (Duplicate) và Lật ngang (Flip Horizontal) để tạo phần đối xứng."
+        ],
+        "brushes_used": [
+          "Monoline"
+        ]
+      },
+      "exercises": {
+        "in_class": "Vẽ 1 vật thể có tính đối xứng/lặp lại (chú cừu chibi đơn giản hoặc bông hoa nhiều cánh).",
+        "homework": "Hoàn thiện 1 sticker động vật hoặc đồ vật chibi (đủ nét + màu phẳng)."
+      }
+    },
+    {
+      "session": 2,
+      "session_title": "Giải phẫu Chibi (2.5–3 đầu) & Gương mặt",
+      "accent_color": "#4DB6AC",
+      "lesson": 4,
+      "title": "Công thức tỷ lệ Chibi 2.5 – 3 đầu",
+      "duration": "60 phút",
+      "goal": "Dựng được khung cơ thể Chibi cân đối ở góc chính diện và góc 3/4.",
+      "art_theory": {
+        "points": [
+          "Tổng chiều cao = 2.5 đến 3 cái đầu (1 đầu + 1 thân + 0.5–1 chân).",
+          "Đầu to, vai xuôi nhỏ, tay chân mũm mĩm, lược bỏ khớp xương phức tạp."
+        ],
+        "visual_spec": "SVG thước đo 3 hình tròn bằng nhau xếp dọc cạnh hình khung búp bê chibi tỷ lệ 3 đầu."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Bật lưới căn tỷ lệ: Actions (Cờ lê) → Canvas → Drawing Guide (2D Grid).",
+          "Chạm chữ 'N' trên Layer để giảm Opacity (độ mờ) khung phác thảo xuống 30%."
+        ],
+        "brushes_used": [
+          "6B Pencil"
+        ]
+      },
+      "exercises": {
+        "in_class": "Dựng khung búp bê hình khối chibi đứng thẳng ở 2 góc: Chính diện và 3/4.",
+        "homework": "Dựng 3 khung tỷ lệ chibi tương ứng 3 độ tuổi (em bé, thiếu niên, người lớn)."
+      }
+    },
+    {
+      "session": 2,
+      "session_title": "Giải phẫu Chibi (2.5–3 đầu) & Gương mặt",
+      "accent_color": "#4DB6AC",
+      "lesson": 5,
+      "title": "Gương mặt & 4 Biểu cảm Chibi",
+      "duration": "60 phút",
+      "goal": "Đặt đúng vị trí ngũ quan và vẽ được 4 biểu cảm cảm xúc cơ bản.",
+      "art_theory": {
+        "points": [
+          "Trán cao, mắt to đặt ở nửa dưới khuôn mặt.",
+          "Mũi và miệng tối giản (dấu chấm hoặc nét cong nhỏ).",
+          "4 biểu cảm cốt lõi: Vui, Buồn, Ngạc nhiên, Bình an (nhắm mắt)."
+        ],
+        "visual_spec": "SVG khung mặt hình tròn có đường chữ thập xác định vị trí mắt ở nửa dưới + 4 biểu cảm mini."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Actions → Canvas → Drawing Guide → Edit Drawing Guide → Symmetry.",
+          "Chạm Layer → bật/tắt Drawing Assist để tự động vẽ đối xứng 2 bên mặt."
+        ],
+        "brushes_used": [
+          "6B Pencil"
+        ]
+      },
+      "exercises": {
+        "in_class": "Vẽ 4 khuôn mặt chibi với 4 biểu cảm khác nhau trên cùng 1 trang Canvas.",
+        "homework": "Vẽ chân dung chibi (từ vai trở lên) của bản thân hoặc 1 nhân vật yêu thích."
+      }
+    },
+    {
+      "session": 2,
+      "session_title": "Giải phẫu Chibi (2.5–3 đầu) & Gương mặt",
+      "accent_color": "#4DB6AC",
+      "lesson": 6,
+      "title": "Đơn giản hóa mái tóc thành khối lớn",
+      "duration": "60 phút",
+      "goal": "Vẽ mái tóc bồng bềnh, tự nhiên theo tư duy mảng khối thay vì vẽ từng sợi.",
+      "art_theory": {
+        "points": [
+          "Chia tóc thành 3 khối rõ ràng: Tóc mái – Tóc hai bên – Tóc sau.",
+          "Tóc luôn có độ phồng cách hộp sọ một khoảng nhỏ.",
+          "Xác định 1 điểm mọc tóc (xoáy tóc) làm gốc cho mọi lọn tóc."
+        ],
+        "visual_spec": "SVG so sánh Đúng/Sai: Tóc vẽ nhiều sợi rối (X đỏ) vs Tóc vẽ theo 3 mảng khối mượt (Tích xanh)."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Vuốt phải để chọn nhiều Layer cùng lúc → bấm Group để gom nhóm.",
+          "Đặt tên 2 nhóm rõ ràng: Group 'Mặt' và Group 'Tóc'."
+        ],
+        "brushes_used": [
+          "6B Pencil"
+        ]
+      },
+      "exercises": {
+        "in_class": "Thiết kế 3 kiểu tóc (ngắn, dài, búi hoặc đội khăn lúp) gắn lên khung mặt sẵn có.",
+        "homework": "Vẽ 2 nhân vật chibi (từ ngực trở lên) khác nhau về kiểu tóc và biểu cảm."
+      }
+    },
+    {
+      "session": 3,
+      "session_title": "Dáng người, Trang phục & Phụ kiện",
+      "accent_color": "#7986CB",
+      "lesson": 7,
+      "title": "Dáng động đơn giản & Bàn tay/Bàn chân",
+      "duration": "60 phút",
+      "goal": "Tạo dáng nhân vật mềm mại, có sức sống và tối giản được bàn tay/bàn chân chibi.",
+      "art_theory": {
+        "points": [
+          "Line of Action: Dùng 1 đường cong chữ C hoặc S làm trục xương sống giúp dáng bớt cứng.",
+          "Tối giản bàn tay dạng găng tay (mitten) hoặc 3–4 ngón mũm mĩm; bàn chân dạng giọt nước."
+        ],
+        "visual_spec": "SVG so sánh trục thẳng đơ (X đỏ) vs trục cong chữ C mềm mại (Tích xanh) + hình bàn tay găng tay."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Adjustments (Đũa thần) → Liquify → chế độ Push.",
+          "Chỉnh Size cọ lớn để nắn nhẹ dáng người phác thảo cho mềm mại hơn."
+        ],
+        "brushes_used": [
+          "6B Pencil"
+        ]
+      },
+      "exercises": {
+        "in_class": "Phác thảo 3 dáng chibi: Chắp tay cầu nguyện, Vẫy tay chào, Cầm 1 món đồ.",
+        "homework": "Phác thảo 2 dáng chibi đang ngồi hoặc đang bước đi."
+      }
+    },
+    {
+      "session": 3,
+      "session_title": "Dáng người, Trang phục & Phụ kiện",
+      "accent_color": "#7986CB",
+      "lesson": 8,
+      "title": "Trang phục & Nếp gấp tối giản",
+      "duration": "60 phút",
+      "goal": "Mặc quần áo ôm theo khối cơ thể và đặt nếp gấp đơn giản đúng vị trí.",
+      "art_theory": {
+        "points": [
+          "Vẽ quần áo rộng hơn khung cơ thể một chút để tạo độ dày vải.",
+          "Chỉ đặt nếp gấp chữ V hoặc chữ Y tại điểm gập (khuỷu tay, eo, chân váy, áo choàng/áo dòng)."
+        ],
+        "visual_spec": "SVG minh họa ống tay áo và chân váy có nét nếp gấp chữ V và chữ Y nổi bật."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Giảm Opacity Layer khung cơ thể xuống 20–30%.",
+          "Tạo Layer mới bên trên để thiết kế quần áo mà không làm hỏng khung người."
+        ],
+        "brushes_used": [
+          "6B Pencil"
+        ]
+      },
+      "exercises": {
+        "in_class": "Mặc trang phục cho 1 khung dáng Tiết 7 (đồ đời thường hoặc áo dòng/áo thiên thần).",
+        "homework": "Mặc trang phục hoàn chỉnh cho 2 khung dáng còn lại của Tiết 7."
+      }
+    },
+    {
+      "session": 3,
+      "session_title": "Dáng người, Trang phục & Phụ kiện",
+      "accent_color": "#7986CB",
+      "lesson": 9,
+      "title": "Phụ kiện & Phác thảo nhân vật hoàn chỉnh",
+      "duration": "60 phút",
+      "goal": "Hoàn thiện bản phác thảo 1 nhân vật toàn thân có trang phục và phụ kiện kể chuyện.",
+      "art_theory": {
+        "points": [
+          "Phụ kiện giúp kể câu chuyện của nhân vật (vòng hào quang, cánh, Kinh Thánh, ba lô, thú cưng).",
+          "Quy tắc tiết chế: Chỉ chọn 1–2 điểm nhấn, tránh nhồi nhét chi tiết li ti."
+        ],
+        "visual_spec": "SVG so sánh nhân vật quá nhiều phụ kiện rối mắt (X đỏ) vs nhân vật 1–2 phụ kiện rõ nét (Tích xanh)."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Actions (Cờ lê) → Canvas → bật Reference.",
+          "Chọn tab Image → Import Image để mở cửa sổ ảnh mẫu nhỏ ngay trên màn hình vẽ."
+        ],
+        "brushes_used": [
+          "6B Pencil"
+        ]
+      },
+      "exercises": {
+        "in_class": "Phác thảo hoàn chỉnh 1 nhân vật chibi toàn thân có trang phục + 1–2 phụ kiện đi kèm.",
+        "homework": "Tinh chỉnh lại bản phác thảo cho thật rõ nét để chuẩn bị đi nét ở Buổi 4."
+      }
+    },
+    {
+      "session": 4,
+      "session_title": "Nghệ thuật đi nét (Line Art)",
+      "accent_color": "#F06292",
+      "lesson": 10,
+      "title": "Làm chủ nét vẽ mượt & Không run tay",
+      "duration": "60 phút",
+      "goal": "Đi được nét cong/thẳng liền mạch, dứt khoát và khép kín mọi góc giao.",
+      "art_theory": {
+        "points": [
+          "Đi 1 nét dài dứt khoát thay vì chắp vá nhiều nét ngắn (nét lông gà).",
+          "Khép kín hoàn toàn các góc giao nhau để bước đổ màu không bị tràn."
+        ],
+        "visual_spec": "SVG so sánh nét chắp vá đứt đoạn (X đỏ) vs đường cong liền mạch khép kín (Tích xanh)."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Chạm vào cọ để mở Brush Studio → mục Stabilization.",
+          "Tăng StreamLine lên khoảng 30–50% để Procreate tự động làm mượt nét vẽ."
+        ],
+        "brushes_used": [
+          "Monoline",
+          "Technical Pen"
+        ]
+      },
+      "exercises": {
+        "in_class": "Luyện bài tập đồ nét cong/thẳng và đi nét lại 1 khuôn mặt chibi đơn giản.",
+        "homework": "Đi nét mượt cho 1 bản phác thảo cũ từ Buổi 2."
+      }
+    },
+    {
+      "session": 4,
+      "session_title": "Nghệ thuật đi nét (Line Art)",
+      "accent_color": "#F06292",
+      "lesson": 11,
+      "title": "Độ dày mỏng của nét (Line Weight)",
+      "duration": "60 phút",
+      "goal": "Tạo chiều sâu và điểm nhấn cho bản vẽ ngay từ công đoạn đi nét.",
+      "art_theory": {
+        "points": [
+          "Nét viền bao ngoài cùng dày hơn nét chi tiết bên trong.",
+          "Nhấn đậm ở các góc chữ T và vùng khuất sáng (dưới cằm, hốc nách, gấu váy)."
+        ],
+        "visual_spec": "SVG minh họa hình tròn/chữ T nét đều mỏng vs hình có nhấn đậm viền ngoài và góc giao."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Dùng Technical Pen điều chỉnh lực nhấn Apple Pencil (nhấn mạnh = nét dày).",
+          "Hoặc dùng Monoline tô đè thủ công vào các góc giao nếu không dùng Apple Pencil."
+        ],
+        "brushes_used": [
+          "Technical Pen",
+          "Monoline"
+        ]
+      },
+      "exercises": {
+        "in_class": "Đi nét (Line Art) hoàn chỉnh phần đầu và mái tóc cho nhân vật Buổi 3.",
+        "homework": "Đi nét nốt phần thân, trang phục và phụ kiện của nhân vật đó."
+      }
+    },
+    {
+      "session": 4,
+      "session_title": "Nghệ thuật đi nét (Line Art)",
+      "accent_color": "#F06292",
+      "lesson": 12,
+      "title": "Kiểm tra lỗi & Làm sạch Line Art",
+      "duration": "60 phút",
+      "goal": "Biết cách tự phát hiện lỗi lệch hình và làm sạch toàn bộ bản Line Art.",
+      "art_theory": {
+        "points": [
+          "Lật ngược tranh giúp mắt 'làm mới', phát hiện ngay lỗi lệch mặt/lệch dáng.",
+          "Dọn sạch các đầu nét thừa ở điểm giao nhau để tranh chuyên nghiệp."
+        ],
+        "visual_spec": "SVG minh họa biểu tượng lật gương trái-phải và hình phóng to tẩy đầu nét thừa."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Actions (Cờ lê) → Canvas → Flip Horizontally (Lật ngang toàn bộ tranh).",
+          "Chụm 2 ngón tay trên bảng Layer để gộp (Merge) các Layer nét thành 1 lớp sạch."
+        ],
+        "brushes_used": [
+          "Monoline",
+          "Tẩy (Monoline)"
+        ]
+      },
+      "exercises": {
+        "in_class": "Kiểm tra lỗi, sửa nét và hoàn thiện 100% bản Line Art nhân vật Buổi 3.",
+        "homework": "Đi nét thêm 1 nhân vật chibi bán thân khác để luyện độ mượt tay."
+      }
+    },
+    {
+      "session": 5,
+      "session_title": "Phối màu & Tô màu phẳng (Flat Color)",
+      "accent_color": "#FFB74D",
+      "lesson": 13,
+      "title": "Lý thuyết màu sắc ứng dụng (60 – 30 – 10)",
+      "duration": "60 phút",
+      "goal": "Tự phối được bảng màu hài hòa cho nhân vật, không bị chói hoặc xỉn.",
+      "art_theory": {
+        "points": [
+          "Quy tắc 60–30–10: 60% màu chủ đạo – 30% màu phụ – 10% màu nhấn.",
+          "Tránh chọn màu quá chói (góc trên bên phải) và tránh dùng đen tuyền / trắng tinh."
+        ],
+        "visual_spec": "SVG thanh tỷ lệ màu 60% / 30% / 10% hài hòa + ô chọn màu đánh dấu vùng an toàn."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Bảng Màu → Palettes → bấm '+' tạo bảng màu riêng cho nhân vật.",
+          "Dùng tab Harmony để máy tự gợi ý bộ màu tương đồng / bổ túc.",
+          "Giữ 1 ngón tay lên màn hình để hút màu (Eyedropper)."
+        ],
+        "brushes_used": [
+          "Studio Pen"
+        ]
+      },
+      "exercises": {
+        "in_class": "Tạo 1 Color Palette gồm 5–6 màu hài hòa cho nhân vật của Buổi 4.",
+        "homework": "Sưu tầm 2 tranh chibi đẹp, hút màu và lưu thành 2 bảng màu mới trong Procreate."
+      }
+    },
+    {
+      "session": 5,
+      "session_title": "Phối màu & Tô màu phẳng (Flat Color)",
+      "accent_color": "#FFB74D",
+      "lesson": 14,
+      "title": "Tô màu phẳng nhanh & Quản lý Layer màu",
+      "duration": "60 phút",
+      "goal": "Tô màu phẳng sạch sẽ, tách riêng từng vùng để sẵn sàng cho bước đổ bóng.",
+      "art_theory": {
+        "points": [
+          "Tách Layer màu theo từng vùng riêng biệt: Da, Tóc, Mắt, Áo, Quần/Váy, Phụ kiện.",
+          "Phóng to kiểm tra các góc nhọn để không bị sót khe trắng."
+        ],
+        "visual_spec": "SVG sơ đồ cây Layer: Line Art (Reference) ở trên cùng, bên dưới xếp gọn Da, Tóc, Áo, Phụ kiện."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Chạm vào Layer Line Art → chọn Reference.",
+          "Tạo các Layer mới bên dưới Line Art rồi dùng ColorDrop đổ màu tự động theo viền nét.",
+          "Dùng Studio Pen dặm lại các góc nhọn bị hở."
+        ],
+        "brushes_used": [
+          "Studio Pen"
+        ]
+      },
+      "exercises": {
+        "in_class": "Tô màu phẳng hoàn chỉnh toàn bộ nhân vật Buổi 4 (tách đúng từng Layer).",
+        "homework": "Tô màu phẳng cho nhân vật bán thân đã đi nét ở Tiết 12."
+      }
+    },
+    {
+      "session": 5,
+      "session_title": "Phối màu & Tô màu phẳng (Flat Color)",
+      "accent_color": "#FFB74D",
+      "lesson": 15,
+      "title": "Họa tiết trang phục & Chi tiết mắt",
+      "duration": "60 phút",
+      "goal": "Thêm họa tiết trang phục và tô chi tiết mắt gọn gàng bên trong mảng màu.",
+      "art_theory": {
+        "points": [
+          "Họa tiết (sọc, chấm bi, viền áo, chữ thập) cần uốn nhẹ theo độ cong quần áo.",
+          "Màu mắt đơn giản gồm 2–3 sắc độ: nền mắt sáng + con ngươi/viền trên đậm hơn."
+        ],
+        "visual_spec": "SVG so sánh họa tiết sọc thẳng đơ (X đỏ) vs sọc cong theo nếp áo (Tích xanh)."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Tạo Layer mới phía trên Layer màu → chạm chọn Clipping Mask (vẽ không lem ra ngoài).",
+          "Hoặc vuốt 2 ngón sang phải trên Layer màu để bật Alpha Lock."
+        ],
+        "brushes_used": [
+          "Studio Pen",
+          "Monoline"
+        ]
+      },
+      "exercises": {
+        "in_class": "Thêm họa tiết, viền áo và tô màu chi tiết cho đôi mắt của nhân vật.",
+        "homework": "Rà soát toàn bộ phần màu phẳng, đảm bảo không còn khe trắng hay màu lem."
+      }
+    },
+    {
+      "session": 6,
+      "session_title": "Cel Shading & Hoàn thiện nhân vật",
+      "accent_color": "#9575CD",
+      "lesson": 16,
+      "title": "Nguyên lý nguồn sáng & Cel Shading",
+      "duration": "60 phút",
+      "goal": "Đổ bóng khối sắc nét (Cel Shading) đúng hướng sáng với màu bóng trong trẻo.",
+      "art_theory": {
+        "points": [
+          "Chốt duy nhất 1 hướng nguồn sáng (ví dụ: từ trên-trái chiếu xuống).",
+          "Mảng bóng Cel Shading có đường viền sắc nét, rõ ràng.",
+          "Chọn màu bóng hơi lạnh (tím/xanh nhạt), tuyệt đối không dùng màu xám hay đen."
+        ],
+        "visual_spec": "SVG quả cầu có mũi tên hướng sáng từ góc trên-trái và mảng bóng màu tím nhạt viền sắc nét."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Tạo Layer mới phía trên Layer màu → bật Clipping Mask.",
+          "Chạm chữ 'N' → đổi chế độ hòa trộn sang Multiply (Opacity 30–50%)."
+        ],
+        "brushes_used": [
+          "Studio Pen"
+        ]
+      },
+      "exercises": {
+        "in_class": "Tập đổ bóng Cel Shading lên 1 khối cầu, sau đó đổ bóng cho phần Da và Tóc nhân vật.",
+        "homework": "Đổ bóng Cel Shading hoàn chỉnh cho phần Quần áo và Phụ kiện của nhân vật."
+      }
+    },
+    {
+      "session": 6,
+      "session_title": "Cel Shading & Hoàn thiện nhân vật",
+      "accent_color": "#9575CD",
+      "lesson": 17,
+      "title": "Ánh sáng nhấn (Highlight) & Má hồng",
+      "duration": "60 phút",
+      "goal": "Tạo điểm sáng giúp mái tóc bóng mượt và gương mặt nhân vật có sức sống.",
+      "art_theory": {
+        "points": [
+          "Highlight tóc vẽ dạng vòng hoặc mảng nhỏ ở phía đón sáng.",
+          "Thêm 2 chấm trắng trong mắt (1 to, 1 nhỏ) giúp mắt long lanh.",
+          "Đặt má hồng nhẹ ngay sát dưới mắt để tăng độ dễ thương."
+        ],
+        "visual_spec": "SVG minh họa đôi mắt chibi trước và sau khi thêm 2 chấm trắng Highlight + má hồng."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Tạo Layer mới → đổi chế độ hòa trộn sang Add hoặc Screen (Opacity 40–60%).",
+          "Dùng Soft Brush với lực nhẹ duy nhất cho phần má hồng."
+        ],
+        "brushes_used": [
+          "Studio Pen",
+          "Soft Brush"
+        ]
+      },
+      "exercises": {
+        "in_class": "Vẽ Highlight tóc, ánh sáng mắt và má hồng cho nhân vật.",
+        "homework": "Áp dụng trọn bộ Cel Shading + Highlight cho nhân vật bán thân ở Buổi 5."
+      }
+    },
+    {
+      "session": 6,
+      "session_title": "Cel Shading & Hoàn thiện nhân vật",
+      "accent_color": "#9575CD",
+      "lesson": 18,
+      "title": "'Phép màu' hậu kỳ cho nhân vật",
+      "duration": "60 phút",
+      "goal": "Làm mềm nét vẽ bằng kỹ thuật đổi màu Line Art và tách khối bằng viền sáng.",
+      "art_theory": {
+        "points": [
+          "Đổi màu nét sang tông tối hơn màu vùng kế bên (ví dụ: nét vùng da dùng nâu đỏ) giúp tranh dịu mắt.",
+          "Rim Light: Đường sáng mảnh viền sát mép nhân vật phía đón sáng."
+        ],
+        "visual_spec": "SVG so sánh khuôn mặt có nét đen tuyền cứng vs nét đã đổi màu nâu ấm kèm đường viền sáng."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Bật Alpha Lock trên Layer Line Art → dùng cọ tô đè đổi màu nét theo từng vùng.",
+          "Tạo 1 Layer chế độ Add trên cùng để vẽ Rim Light."
+        ],
+        "brushes_used": [
+          "Studio Pen",
+          "Soft Brush"
+        ]
+      },
+      "exercises": {
+        "in_class": "Đổi màu nét, thêm Rim Light và hoàn thiện 100% nhân vật chibi đầu tiên.",
+        "homework": "Viết 3 dòng ý tưởng + tìm 2–3 ảnh mẫu chuẩn bị cho tranh cuối khóa."
+      }
+    },
+    {
+      "session": 7,
+      "session_title": "Ý tưởng, Bố cục & Phác thảo dự án cuối khóa",
+      "accent_color": "#4FC3F7",
+      "lesson": 19,
+      "title": "Lên ý tưởng & Bố cục (Composition)",
+      "duration": "60 phút",
+      "goal": "Chọn được bố cục vững vàng và phân tách rõ 3 lớp không gian cho tranh.",
+      "art_theory": {
+        "points": [
+          "2 bố cục dễ nhất: Bố cục Trung tâm và Quy tắc 1/3.",
+          "Phân 3 lớp không gian: Tiền cảnh (Foreground) – Trung cảnh (Nhân vật) – Hậu cảnh (Background)."
+        ],
+        "visual_spec": "SVG 2 khung hình chữ nhật: 1 khung bố cục Trung tâm (vòng tròn giữa), 1 khung lưới Quy tắc 1/3."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Kẻ 3 ô chữ nhật nhỏ trên 1 Canvas để vẽ nháp nhanh (Thumbnail).",
+          "Dùng nét lớn phác nhanh bố cục trong 3 phút/ô, chưa vẽ chi tiết."
+        ],
+        "brushes_used": [
+          "6B Pencil"
+        ]
+      },
+      "exercises": {
+        "in_class": "Vẽ 2–3 phương án Thumbnail bố cục cho ý tưởng tranh cuối khóa.",
+        "homework": "Chọn 1 phương án đẹp nhất và tìm thêm ảnh tham khảo cho các chi tiết cảnh nền."
+      }
+    },
+    {
+      "session": 7,
+      "session_title": "Ý tưởng, Bố cục & Phác thảo dự án cuối khóa",
+      "accent_color": "#4FC3F7",
+      "lesson": 20,
+      "title": "Phác thảo chi tiết Nhân vật & Cảnh nền",
+      "duration": "60 phút",
+      "goal": "Ghép nhân vật ăn nhập tỷ lệ với bối cảnh và tổ chức cây Layer khoa học.",
+      "art_theory": {
+        "points": [
+          "So sánh chiều cao nhân vật với vật thể xung quanh (cây, ghế, đám mây) để hợp lý.",
+          "Hình khối hóa cảnh nền, giữ độ chi tiết nền luôn thấp hơn nhân vật chính."
+        ],
+        "visual_spec": "SVG so sánh cảnh nền đơn giản giúp nhân vật nổi bật (Tích xanh) vs nền chi chít rối mắt (X đỏ)."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Tạo sẵn 3 thư mục (Group) chuẩn: '01_TienCanh', '02_NhanVat', '03_HauCanh'.",
+          "Đặt đúng Layer phác thảo vào từng Group để dễ quản lý."
+        ],
+        "brushes_used": [
+          "6B Pencil"
+        ]
+      },
+      "exercises": {
+        "in_class": "Phác thảo rõ ràng nhân vật chính và khung cảnh nền lên Canvas chính thức.",
+        "homework": "Hoàn thiện bản phác thảo thật rõ nét để sẵn sàng đi nét ở Tiết 21."
+      }
+    },
+    {
+      "session": 7,
+      "session_title": "Ý tưởng, Bố cục & Phác thảo dự án cuối khóa",
+      "accent_color": "#4FC3F7",
+      "lesson": 21,
+      "title": "Đi nét & Tô phẳng cho Nhân vật cuối khóa",
+      "duration": "60 phút",
+      "goal": "Áp dụng trơn tru quy trình Line Art + Flat Color vào tác phẩm lớn.",
+      "art_theory": {
+        "points": [
+          "Chọn bảng màu nhân vật có độ tương phản tốt với màu nền dự kiến (nền tối → nhân vật sáng).",
+          "Ôn tập quy tắc nhấn Line Weight và tách Layer màu gọn gàng."
+        ],
+        "visual_spec": "SVG sơ đồ quy trình 3 bước mũi tên nối tiếp: Line Art → Reference → Flat Color."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Tổng hợp công cụ đã học: StreamLine, Reference Layer, ColorDrop, Clipping Mask.",
+          "Làm việc gọn trong Group '02_NhanVat'."
+        ],
+        "brushes_used": [
+          "Monoline",
+          "Technical Pen",
+          "Studio Pen"
+        ]
+      },
+      "exercises": {
+        "in_class": "Đi nét và tô màu phẳng hoàn chỉnh cho nhân vật chính của tranh cuối khóa.",
+        "homework": "Hoàn thành nốt Cel Shading, Highlight và đổi màu nét cho nhân vật chính."
+      }
+    },
+    {
+      "session": 8,
+      "session_title": "Hoàn thiện Background–Foreground & Xuất bản",
+      "accent_color": "#81C784",
+      "lesson": 22,
+      "title": "Vẽ Hậu cảnh (Background) & Tạo chiều sâu",
+      "duration": "60 phút",
+      "goal": "Hoàn thiện cảnh nền có chiều sâu không gian mà không tranh chấp với nhân vật.",
+      "art_theory": {
+        "points": [
+          "Phối cảnh không khí: Vật càng xa màu càng nhạt và ít tương phản.",
+          "Không đi nét đen cho cảnh nền (chỉ dùng mảng màu + bóng nhẹ) để nhân vật tự động nổi bật."
+        ],
+        "visual_spec": "SVG khung cảnh đồi núi/mây chuyển từ màu đậm ở gần sang nhạt dần ở xa, không có viền đen."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Làm bầu trời chuyển sắc: Tô 2–3 dải màu → Adjustments → Gaussian Blur.",
+          "Tận dụng cọ thiên nhiên có sẵn (mục Organic / Elements) để vẽ mây, tán lá."
+        ],
+        "brushes_used": [
+          "Studio Pen",
+          "Soft Brush"
+        ]
+      },
+      "exercises": {
+        "in_class": "Hoàn thiện toàn bộ phần Hậu cảnh trong Group '03_HauCanh' (trời, đất, cây/kiến trúc).",
+        "homework": "Kiểm tra và chỉnh lại độ đậm/nhạt của nền nếu còn bị chọi màu với nhân vật."
+      }
+    },
+    {
+      "session": 8,
+      "session_title": "Hoàn thiện Background–Foreground & Xuất bản",
+      "accent_color": "#81C784",
+      "lesson": 23,
+      "title": "Vẽ Tiền cảnh (Foreground) & Đồng bộ ánh sáng",
+      "duration": "60 phút",
+      "goal": "Tạo hiệu ứng chiều sâu 'qua ống kính' và gắn kết nhân vật vào môi trường.",
+      "art_theory": {
+        "points": [
+          "Đặt 1–2 chi tiết nhỏ sát mép tranh (cành lá, bông hoa, đốm sáng) làm Tiền cảnh.",
+          "Phủ 1 lớp màu ánh sáng chung toàn tranh giúp nhân vật hòa quyện vào nền."
+        ],
+        "visual_spec": "SVG minh họa 3 lớp chiều sâu: Cành lá mờ ở góc (Tiền cảnh) – Nhân vật nét – Nền nhạt."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Dùng Gaussian Blur (5–10%) làm mờ nhẹ Group '01_TienCanh'.",
+          "Tạo 1 Layer trên cùng → tô màu ánh sáng (vàng ấm/xanh dịu) → chế độ Overlay hoặc Soft Light (Opacity 10–15%)."
+        ],
+        "brushes_used": [
+          "Studio Pen",
+          "Soft Brush"
+        ]
+      },
+      "exercises": {
+        "in_class": "Vẽ Tiền cảnh, thêm các hạt sáng bay lơ lửng và phủ lớp ánh sáng đồng bộ.",
+        "homework": "Rà soát lại tổng thể toàn bộ bức tranh lần cuối."
+      }
+    },
+    {
+      "session": 8,
+      "session_title": "Hoàn thiện Background–Foreground & Xuất bản",
+      "accent_color": "#81C784",
+      "lesson": 24,
+      "title": "Ký tên, Xuất file & Tổng kết chia sẻ",
+      "duration": "60 phút",
+      "goal": "Xuất được ảnh chất lượng cao, video Time-lapse và tự tin chia sẻ tác phẩm.",
+      "art_theory": {
+        "points": [
+          "Đặt chữ ký nhỏ gọn ở góc dưới, màu hài hòa với nền, không đè lên nhân vật.",
+          "Tự nhận xét tác phẩm theo 3 tiêu chí: Bố cục – Màu sắc – Ánh sáng."
+        ],
+        "visual_spec": "SVG bộ 3 icon xuất bản: File PNG, File JPEG và nút Play (Video Time-lapse)."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Actions → Share → chọn PNG (chất lượng cao / tắt Background để làm Sticker) hoặc JPEG.",
+          "Actions → Video → Export Time-lapse video (30 seconds) để đăng mạng xã hội."
+        ],
+        "brushes_used": [
+          "Monoline"
+        ]
+      },
+      "exercises": {
+        "in_class": "Ký tên, xuất ảnh + video Time-lapse; chia sẻ tác phẩm và nhận góp ý tích cực từ cả lớp.",
+        "homework": "Đăng tải tác phẩm đầu tay và tiếp tục luyện tập quy trình 6 bước đã học."
+      }
+    }
+  ]
+}

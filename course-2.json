@@ -1,0 +1,198 @@
+{
+  "course_title": "Chuyên đề Màu sắc & Blending Mode trên Procreate",
+  "target_audience": "12+ (Tiếp nối khóa Chibi Digital cơ bản)",
+  "style": "Chibi 2.5 - 3 đầu, Cel Shading & Ánh sáng cơ bản",
+  "brush_kit": [
+    "6B Pencil (Sketching)",
+    "Monoline (Calligraphy)",
+    "Technical Pen (Inking)",
+    "Studio Pen (Inking)",
+    "Soft Brush (Airbrushing)"
+  ],
+  "lessons": [
+    {
+      "session": 1,
+      "session_title": "Lý thuyết Màu sắc & Công thức phối màu",
+      "accent_color": "#E57373",
+      "lesson": 1,
+      "title": "3 Thuộc tính màu (H-S-V) & Nhiệt độ màu",
+      "duration": "60 phút",
+      "goal": "Hiểu bản chất màu sắc và biết kiểm tra độ sáng tối (Value) để tranh luôn rõ khối.",
+      "art_theory": {
+        "points": [
+          "3 yếu tố của màu: Hue (tên màu), Saturation (độ tươi/nhạt), Value (độ sáng/tối).",
+          "Value là quan trọng nhất: Nếu tranh chuyển sang trắng đen vẫn rõ nhân vật và nền là đạt.",
+          "Phân biệt màu Nóng (đỏ, cam, vàng) và màu Lạnh (xanh, tím) để tạo cảm giác không gian."
+        ],
+        "visual_spec": "SVG minh họa 3 thanh trượt H-S-V + 1 hình nhân vật chibi chia đôi: nửa trái có màu, nửa phải trắng đen thể hiện độ tương phản Value rõ ràng."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Mở Color Panel → chọn tab Classic để thấy rõ 3 thanh trượt Hue, Saturation, Brightness (Value).",
+          "Kiểm tra Value nhanh: Tạo Layer trên cùng → tô đen toàn bộ → đổi chế độ hòa trộn sang Color (hoặc Saturation)."
+        ],
+        "brushes_used": [
+          "Studio Pen"
+        ]
+      },
+      "exercises": {
+        "in_class": "Mở 1 tranh chibi cũ, bật lớp kiểm tra trắng đen để soi lỗi Value và chỉnh lại màu nếu nhân vật bị chìm vào nền.",
+        "homework": "Chọn 1 màu gốc bất kỳ, vẽ 3 dải 5 ô màu thay đổi lần lượt: Hue, Saturation và Value."
+      }
+    },
+    {
+      "session": 1,
+      "session_title": "Lý thuyết Màu sắc & Công thức phối màu",
+      "accent_color": "#E57373",
+      "lesson": 2,
+      "title": "4 Công thức phối màu kinh điển",
+      "duration": "60 phút",
+      "goal": "Áp dụng thành thạo 4 công thức phối màu trên bánh xe màu kết hợp tỷ lệ 60–30–10.",
+      "art_theory": {
+        "points": [
+          "Đơn sắc (Monochromatic): 1 màu gốc với nhiều sắc độ đậm nhạt → dễ dịu mắt.",
+          "Tương đồng (Analogous): 3 màu nằm cạnh nhau → hài hòa, êm dịu.",
+          "Bổ túc (Complementary): 2 màu đối diện nhau & Bộ ba (Triadic): hình tam giác đều → nổi bật, bắt mắt (nhớ giữ tỷ lệ 60–30–10)."
+        ],
+        "visual_spec": "SVG 4 vòng tròn bánh xe màu mini minh họa hình học cho: Đơn sắc, Tương đồng, Bổ túc (đường thẳng), Bộ ba (tam giác)."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Mở Color Panel → chọn tab Harmony.",
+          "Chạm vào tên chế độ (góc trái trên) để chuyển đổi: Complementary, Analogous, Triadic.",
+          "Chạm vào từng chấm màu gợi ý để lưu trực tiếp vào bảng màu (Palettes)."
+        ],
+        "brushes_used": [
+          "Studio Pen"
+        ]
+      },
+      "exercises": {
+        "in_class": "Sử dụng cùng 1 bản Line Art chibi, tô màu thành 2 phiên bản theo công thức Tương đồng và Bổ túc.",
+        "homework": "Tô thêm 2 phiên bản còn lại (Đơn sắc và Bộ ba) cho bản Line Art đó để so sánh hiệu quả thị giác."
+      }
+    },
+    {
+      "session": 1,
+      "session_title": "Lý thuyết Màu sắc & Công thức phối màu",
+      "accent_color": "#E57373",
+      "lesson": 3,
+      "title": "Tâm lý màu sắc & Kỹ thuật 'mượn' màu",
+      "duration": "60 phút",
+      "goal": "Chọn bảng màu đúng cảm xúc bối cảnh và biết cách trích xuất màu từ ảnh mẫu (Color Study).",
+      "art_theory": {
+        "points": [
+          "Màu sắc kể cảm xúc: Xanh/pastel (bình an), Cam vàng (ấm áp/hoàng hôn), Xanh đậm/tím (ban đêm/huyền bí).",
+          "Kỹ thuật Color Study: Quan sát và 'mượn' bảng màu + tỷ lệ màu từ ảnh chụp hoặc phim hoạt hình đẹp thay vì tự đoán."
+        ],
+        "visual_spec": "SVG 1 khung ảnh phong cảnh hoàng hôn nối mũi tên ra 5 ô tròn bảng màu (Palette) được trích xuất."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Mở Color Panel → Palettes → bấm dấu '+' → chọn New from Photos để Procreate tự động tạo bảng màu từ ảnh.",
+          "Mở ảnh mẫu trong Reference Window và dùng Eyedropper (chạm giữ 1 ngón) để hút màu chọn lọc."
+        ],
+        "brushes_used": [
+          "Studio Pen",
+          "Soft Brush"
+        ]
+      },
+      "exercises": {
+        "in_class": "Chọn 1 ảnh phong cảnh yêu thích, trích xuất 5 màu chủ đạo và áp dụng tô cho 1 nhân vật chibi + nền đơn giản.",
+        "homework": "Thực hiện 2 bài Color Study nhỏ với 2 tâm trạng đối lập (Vui tươi ban ngày vs Bình yên ban đêm)."
+      }
+    },
+    {
+      "session": 2,
+      "session_title": "Làm chủ Blending Mode trong Digital Painting",
+      "accent_color": "#5C6BC0",
+      "lesson": 4,
+      "title": "Nhóm Làm Tối (Darken) – Đổ bóng có chiều sâu",
+      "duration": "60 phút",
+      "goal": "Sử dụng thành thạo Multiply và Linear Burn để đổ bóng 2 lớp trong trẻo, không bị đục.",
+      "art_theory": {
+        "points": [
+          "Nhóm Làm Tối hòa màu lớp trên vào lớp dưới tạo sắc độ đậm hơn (màu trắng sẽ trở nên trong suốt).",
+          "Multiply: Dùng cho mảng bóng chính (Cel Shading). Linear Burn: Dùng nhấn bóng sâu ở góc khuất (dưới cằm, nếp gấp).",
+          "Mẹo: Chọn màu bóng sáng/nhạt (pastel tím hoặc xanh) để bóng trong trẻo, không bị xỉn đen."
+        ],
+        "visual_spec": "SVG quả cầu đổ bóng 2 tầng: Tầng 1 (Multiply - bóng chính rộng) và Tầng 2 (Linear Burn - bóng đậm sát mép khuất sáng)."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Tạo Layer mới phía trên màu phẳng → bật Clipping Mask.",
+          "Chạm chữ 'N' trên Layer → chọn Multiply (Opacity 35–50%) cho bóng 1.",
+          "Tạo thêm Layer Clipping Mask → chọn Linear Burn (Opacity 20–35%) cho bóng nhấn."
+        ],
+        "brushes_used": [
+          "Studio Pen"
+        ]
+      },
+      "exercises": {
+        "in_class": "Đổ bóng 2 lớp (Multiply + Linear Burn) cho 1 bản vẽ nhân vật chibi đã tô màu phẳng.",
+        "homework": "Thực hành đổ bóng 2 lớp lên 3 vật thể đơn giản (quả táo, đám mây, chiếc nón)."
+      }
+    },
+    {
+      "session": 2,
+      "session_title": "Làm chủ Blending Mode trong Digital Painting",
+      "accent_color": "#5C6BC0",
+      "lesson": 5,
+      "title": "Nhóm Làm Sáng (Lighten) – Hiệu ứng phát sáng",
+      "duration": "60 phút",
+      "goal": "Phân biệt và ứng dụng Screen, Add, Color Dodge để tạo ánh sáng tự nhiên không bị cháy.",
+      "art_theory": {
+        "points": [
+          "Nhóm Làm Sáng làm bật độ sáng lớp dưới (màu đen sẽ trở nên trong suốt).",
+          "Screen: Ánh sáng dịu nhẹ (sương mù, khói, ánh sáng khuếch tán).",
+          "Add & Color Dodge: Ánh sáng mạnh, rực rỡ (vòng hào quang, tia nắng, đốm sáng lấp lánh)."
+        ],
+        "visual_spec": "SVG minh họa 3 quầng sáng trên nền tối: Screen (mờ dịu), Color Dodge (rực màu), Add (chói sáng trắng ở tâm)."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Tạo Layer mới trên cùng → chạm chữ 'N' → chọn Screen, Add hoặc Color Dodge.",
+          "Dùng Soft Brush đi 1 nét lớn làm quầng sáng (Glow), dùng Studio Pen chấm tâm sáng sắc nét.",
+          "Giảm Opacity (30–70%) nếu ánh sáng bị chói gắt."
+        ],
+        "brushes_used": [
+          "Soft Brush",
+          "Studio Pen"
+        ]
+      },
+      "exercises": {
+        "in_class": "Thêm hiệu ứng phát sáng (vòng hào quang, tia nắng xiên hoặc đom đóm) lên tranh nhân vật có sẵn.",
+        "homework": "Vẽ 1 vật thể phát sáng trong bóng tối (cây nến, ngôi sao hoặc lọ đom đóm) kết hợp Screen và Add."
+      }
+    },
+    {
+      "session": 2,
+      "session_title": "Làm chủ Blending Mode trong Digital Painting",
+      "accent_color": "#5C6BC0",
+      "lesson": 6,
+      "title": "Nhóm Tương phản & Đổi màu – Đồng bộ ánh sáng",
+      "duration": "60 phút",
+      "goal": "Đồng bộ ánh sáng môi trường toàn tranh bằng Overlay/Soft Light và đổi màu nhanh bằng Hue/Color.",
+      "art_theory": {
+        "points": [
+          "Overlay / Soft Light: Tăng tương phản nhẹ và phủ 1 lớp màu môi trường (vàng nắng, xanh đêm) giúp nhân vật hòa vào nền.",
+          "Hue / Color: Đổi màu quần áo, mái tóc tức thì mà vẫn giữ nguyên hoàn toàn khối sáng tối đã vẽ."
+        ],
+        "visual_spec": "SVG minh họa 1 bức tranh ban ngày biến đổi thành Hoàng hôn (phủ cam Soft Light) và Ban đêm (phủ xanh Multiply + Add)."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Đồng bộ ánh sáng: Tạo Layer trên cùng → tô màu ánh sáng môi trường → chọn Soft Light hoặc Overlay (Opacity 15–25%).",
+          "Đổi màu nhanh: Tạo Layer Clipping Mask trên vùng màu → chọn chế độ Color hoặc Hue rồi tô màu mới đè lên."
+        ],
+        "brushes_used": [
+          "Soft Brush",
+          "Studio Pen"
+        ]
+      },
+      "exercises": {
+        "in_class": "Lấy 1 tranh chibi ban ngày, dùng trọn bộ 3 nhóm Blending Mode (Multiply + Add + Soft Light) để biến đổi sang khung cảnh Hoàng hôn hoặc Ban đêm.",
+        "homework": "Dùng chế độ Color/Hue để tạo 2 phiên bản màu trang phục khác nhau cho nhân vật và xuất ảnh so sánh Trước – Sau."
+      }
+    }
+  ]
+}
