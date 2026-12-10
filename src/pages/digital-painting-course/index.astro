@@ -1,6 +1,6 @@
 ---
-import '../styles/index.css';
-import { course, lessons, sessions } from '../data/lessons';
+import '../../styles/index.css';
+import { course, lessons, sessions } from '../../data/lessons';
 
 const pad = (n: number) => String(n).padStart(2, '0');
 const short = (b: string) => b.replace(/ \(.*\)/, ''); // "Tẩy (Monoline)" -> "Tẩy"
@@ -63,7 +63,7 @@ const minutes = parseInt(lessons[0].duration); // "60 phút" -> 60
             </div>
             <div class="lessons-grid">
               {s.lessons.map((l) => (
-                <a class="lesson-card" href={`${l.slug}.html`}>
+                <a class="lesson-card" href={`/digital-painting-course/${l.slug}`}>
                   <div class="lesson-card-top">
                     <span class="lesson-num">Tiết {pad(l.n)}</span>
                     <span class="lesson-duration">{l.duration}</span>

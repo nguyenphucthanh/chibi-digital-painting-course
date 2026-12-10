@@ -1,6 +1,6 @@
 ---
-import LessonLayout from '../layouts/LessonLayout.astro';
-import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem } from '../components/lesson';
+import LessonLayout from '../../layouts/LessonLayout.astro';
+import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem } from '../../components/lesson';
 ---
 
 <LessonLayout n={20}
@@ -48,7 +48,7 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
     
     <VisualBox label={"So sánh tỷ lệ Nhân vật & Bối cảnh"}>
       <ExampleRow>
-                    <img src="assets/tiet-20-spec-1.png" alt="Minh họa so sánh tỷ lệ nhân vật với bối cảnh" style="max-width: 100%; height: auto;">
+                    <img src="/assets/tiet-20-spec-1.png" alt="Minh họa so sánh tỷ lệ nhân vật với bối cảnh" style="max-width: 100%; height: auto;">
       </ExampleRow>
       <Fragment slot="caption">Quy mọi vật cảnh nền về hình khối lớn, mềm mại, không tỉa chi tiết vụn.</Fragment>
     </VisualBox>
