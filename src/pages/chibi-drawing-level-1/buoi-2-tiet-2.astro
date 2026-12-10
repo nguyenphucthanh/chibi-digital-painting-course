@@ -1,0 +1,37 @@
+---
+import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, HeadGuide } from '../../components/lesson';
+---
+
+<ChibiLessonLayout session={2} n={2} title="Vẽ cảm xúc trên khuôn mặt" goal="Thể hiện cảm xúc theo từng cấp độ, linh hoạt co giãn các trục ngũ quan để kịch tính hóa cảm xúc." sessionTitle="Khuôn mặt, biểu cảm, tóc">
+  <Fragment slot="visual"><div class="header-visual"><HeadGuide view="front" size={100} /></div></Fragment>
+
+    <SubBlock title="Ngũ quan tạo nên cảm xúc">
+      <BulletList>
+        <li>Thứ tự ảnh hưởng: <strong>mắt → miệng → mũi</strong>.</li>
+        <li>Cách kịch tính hóa: <strong>thay đổi kích thước / hình dạng</strong> của ngũ quan.</li>
+        <li>Ví dụ: <strong>trợn mắt</strong>; hoặc đổi miệng từ <strong>oval sang tam giác</strong> để thể hiện sự tức giận.</li>
+        <li><strong>Co giãn các trục</strong>: kéo mắt – miệng xa nhau (ngạc nhiên) hoặc dồn lại gần (khó chịu).</li>
+      </BulletList>
+    </SubBlock>
+    <SubBlock title="Cấp độ gia tăng dần (3–4 mức)">
+      <VisualBox label="Ví dụ: vui">
+        <svg viewBox="0 0 280 70" width="100%" height="64" fill="none" role="img" aria-label="Bốn mức độ vui">
+          <g stroke="#3B82A6" stroke-width="2.2" stroke-linecap="round">
+            <path d="M25 28 h8 M47 28 h8 M28 48 q12 4 24 0" />
+            <path d="M95 28 q4 -5 8 0 M117 28 q4 -5 8 0 M98 46 q12 10 24 0" />
+            <path d="M165 28 q4 -7 8 0 M187 28 q4 -7 8 0 M166 44 q16 16 32 0 z" />
+            <path d="M235 28 q4 -8 8 0 M257 28 q4 -8 8 0 M232 42 q20 24 40 0 z" />
+          </g>
+        </svg>
+        <Fragment slot="caption">Mỉm cười → cười → cười tươi → cười lớn</Fragment>
+      </VisualBox>
+      <BulletList>
+        <li>Mỗi cảm xúc vẽ <strong>3–4 mức</strong>, mức sau <strong>mạnh hơn</strong> mức trước rõ rệt.</li>
+        <li>Gợi ý 4 biểu cảm: <strong>vui, buồn, giận, ngạc nhiên</strong>.</li>
+      </BulletList>
+    </SubBlock>
+
+  <Fragment slot="in-class">Vẽ <strong>4 biểu cảm</strong>, mỗi biểu cảm <strong>3–4 mức độ</strong> tăng dần.</Fragment>
+  <Fragment slot="homework">Vẽ <strong>4 biểu cảm khác nhau</strong>, kết hợp <strong>xoay góc mặt</strong>.</Fragment>
+</ChibiLessonLayout>

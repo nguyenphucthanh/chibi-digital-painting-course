@@ -1,0 +1,33 @@
+---
+import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, HeadGuide } from '../../components/lesson';
+---
+
+<ChibiLessonLayout session={2} n={1} title="Xoay góc mặt kết hợp ngẩng / cúi đầu" goal="Linh hoạt xoay khối đầu giữa góc thẳng, 1/2, 3/4 và kết hợp ngẩng hoặc cúi đầu để chuẩn bị kịch tính hóa cảm xúc." sessionTitle="Khuôn mặt, biểu cảm, tóc">
+  <Fragment slot="visual"><div class="header-visual"><HeadGuide view="three-quarter" size={100} /></div></Fragment>
+
+    <SubBlock title="Xoay: thẳng ↔ 1/2 ↔ 3/4">
+      <VisualBox label="Ba góc nhìn">
+        <div style="display:flex;justify-content:space-around;align-items:center"><HeadGuide view="front" size={95} /><HeadGuide view="half" size={95} /><HeadGuide view="three-quarter" size={95} /></div>
+        <Fragment slot="caption">Góc thẳng • Góc 1/2 • Góc 3/4</Fragment>
+      </VisualBox>
+      <BulletList>
+        <li>Luyện xoay <strong>liên tục</strong>: thẳng → 3/4 → 1/2 rồi ngược lại, vẽ lại cùng một khối đầu.</li>
+        <li>Giữ <strong>kích thước đường tròn không đổi</strong>; chỉ trục dọc và ngũ quan dịch chuyển.</li>
+      </BulletList>
+    </SubBlock>
+    <SubBlock title="Ngẩng và cúi đầu">
+      <BulletList>
+        <li><strong>Ngẩng đầu</strong>: trục ngang cong lên (như nụ cười), ngũ quan đẩy lên cao, thấy rõ cằm.</li>
+        <li><strong>Cúi đầu</strong>: trục ngang cong xuống, ngũ quan dồn xuống thấp, thấy rõ đỉnh đầu.</li>
+        <li>Kết hợp: vẽ <strong>3/4 + ngẩng</strong>, <strong>1/2 + cúi</strong>… ở mỗi góc đều thử ngẩng và cúi.</li>
+      </BulletList>
+    </SubBlock>
+    <CompareGrid>
+      <CompareCard kind="do"><Fragment slot="desc"><strong>Trục ngang cong</strong> theo hướng ngẩng / cúi.</Fragment></CompareCard>
+      <CompareCard kind="dont"><Fragment slot="desc"><strong>Trục ngang vẫn thẳng</strong> → đầu nhìn như đang đứng yên.</Fragment></CompareCard>
+    </CompareGrid>
+
+  <Fragment slot="in-class">Xoay khối đầu qua <strong>3 góc</strong>, mỗi góc thử <strong>ngẩng và cúi</strong>.</Fragment>
+  <Fragment slot="homework">Vẽ <strong>4 biểu cảm</strong> (xem Tiết 2) bằng các góc mặt khác nhau; kết hợp xoay góc mặt.</Fragment>
+</ChibiLessonLayout>

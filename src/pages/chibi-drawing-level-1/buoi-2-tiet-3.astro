@@ -1,0 +1,33 @@
+---
+import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, HeadGuide } from '../../components/lesson';
+---
+
+<ChibiLessonLayout session={2} n={3} title="Vẽ tóc" goal="Nắm các bước vẽ tóc và kết hợp nhiều kiểu tóc nam / nữ với các khuôn mặt cảm xúc đã vẽ." sessionTitle="Khuôn mặt, biểu cảm, tóc">
+  <Fragment slot="visual"><div class="header-visual"><HeadGuide view="front" size={100} /></div></Fragment>
+
+    <SubBlock title="Các bước vẽ tóc">
+      <VisualBox label="Ba bước">
+        <img src="/assets/chibi-hair.png" style="max-width: 100%; height: auto;" />
+      </VisualBox>
+      <ol class="steps">
+        <li><strong>Phác hình dáng tổng thể</strong> của tóc: một khối ôm quanh đầu, lớn hơn đường tròn khối đầu.</li>
+        <li><strong>Chia lớp / múi</strong> cho tóc: xác định chân tóc, rẽ ngôi và các lọn lớn.</li>
+        <li><strong>Tỉa đơn giản</strong>, nhẹ nhàng: làm các đường nét <strong>mềm mại</strong> hơn, đuôi tóc nhọn dần.</li>
+      </ol>
+    </SubBlock>
+    <SubBlock title="Kiểu tóc nam / nữ">
+      <BulletList>
+        <li><strong>Nam</strong>: ngắn, gọn, mái cạnh sắc, ít lọn.</li>
+        <li><strong>Nữ</strong>: dài hoặc buộc, nhiều lọn cong, đuôi mềm.</li>
+        <li>Tóc cũng <strong>xoay theo góc mặt</strong>: chân tóc và ngôi tóc dịch theo trục dọc.</li>
+      </BulletList>
+    </SubBlock>
+    <CompareGrid>
+      <CompareCard kind="do"><Fragment slot="desc"><strong>Chia múi lớn</strong> trước, tỉa nhỏ sau.</Fragment></CompareCard>
+      <CompareCard kind="dont"><Fragment slot="desc"><strong>Vẽ từng sợi</strong> ngay từ đầu → rối, mất hình khối.</Fragment></CompareCard>
+    </CompareGrid>
+
+  <Fragment slot="in-class">Vẽ tóc theo <strong>3 bước</strong>, thử vài kiểu tóc nam / nữ.</Fragment>
+  <Fragment slot="homework">Kết hợp vẽ các <strong>kiểu tóc nam / nữ khác nhau</strong> trên các <strong>khuôn mặt cảm xúc đã vẽ</strong>.</Fragment>
+</ChibiLessonLayout>
