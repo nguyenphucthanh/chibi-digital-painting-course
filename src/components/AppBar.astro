@@ -1,4 +1,6 @@
 ---
+import BackLink from './BackLink.astro';
+
 interface Props {
   session: number;
   n: number;
@@ -9,103 +11,21 @@ const { session, n, back = '/digital-painting-course', backLabel = 'Giáo trình
 ---
 
 <!-- Screen-only app bar: back to index (left), print / PDF (right). Hidden when printing. -->
-<header class="app-bar">
-  <a class="app-bar-back" href={back} aria-label={`Về ${backLabel}`}>
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-      <polyline points="15 18 9 12 15 6"></polyline>
-    </svg>
-    <span>{backLabel}</span>
-  </a>
-  <span class="app-bar-title">Buổi {session} • Tiết {n}</span>
-  <button type="button" class="btn-print" onclick="window.print()">
+<header
+  class="sticky top-0 z-100 -mx-3 mb-4 flex items-center justify-between gap-3 border-b border-[#E3E6EC] bg-paper/88 px-4 py-2.5 backdrop-blur-[10px] mobile:px-3 mobile:py-2 print:hidden"
+>
+  <BackLink href={back} label={backLabel} class="mobile:mr-auto" />
+  <span class="flex-1 text-center font-heading text-[0.875rem] font-bold text-muted mobile:hidden">Buổi {session} • Tiết {n}</span>
+  <button
+    type="button"
+    class="ml-auto inline-flex cursor-pointer items-center gap-2 rounded-full border-none bg-[linear-gradient(135deg,var(--primary),var(--primary-dark))] px-4 py-2 font-heading text-[0.875rem] font-bold text-white shadow-none transition duration-150 hover:-translate-y-0.5 hover:shadow-[0_8px_22px_color-mix(in_srgb,var(--primary)_45%,transparent)] active:translate-y-0 mobile:px-3 mobile:py-[9px]"
+    onclick="window.print()"
+  >
     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
       <polyline points="6 9 6 2 18 2 18 9"></polyline>
       <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
       <rect x="6" y="14" width="12" height="8"></rect>
     </svg>
-    <span class="btn-print-label">In / Xuất PDF (A4)</span>
+    <span class="mobile:hidden">In / Xuất PDF (A4)</span>
   </button>
 </header>
-
-<style is:global>
-  .btn-print:active {
-    transform: translateY(0);
-  }
-
-  @media print {
-    .floating-toolbar {
-      display: none !important;
-    }
-  }
-
-  .btn-print {
-    font-family: var(--font-heading);
-    font-weight: 700;
-    font-size: 0.875rem;
-    color: #FFFFFF;
-    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
-    border: none;
-    border-radius: 999px;
-    padding: 10px 20px;
-    cursor: pointer;
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    box-shadow: 0 6px 18px color-mix(in srgb, var(--primary) 35%, transparent);
-    transition: transform 0.15s ease, box-shadow 0.15s ease;
-  }
-
-  .btn-print:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 8px 22px color-mix(in srgb, var(--primary) 45%, transparent);
-  }
-
-  /* Screen only */
-  @media screen {
-    .app-bar {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      margin: 0 -12px 16px;
-      padding: 10px 16px;
-      background: rgba(255, 253, 249, 0.88);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      border-bottom: 1px solid #E3E6EC;
-    }
-    .app-bar-back {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      padding: 7px 12px 7px 8px;
-      border-radius: 999px;
-      color: var(--text-main);
-      font: 600 0.8438rem var(--font-body);
-      text-decoration: none;
-    }
-    .app-bar-back:hover { background: rgba(43, 45, 66, 0.07); }
-    .app-bar-title {
-      flex: 1;
-      text-align: center;
-      font: 700 0.875rem var(--font-heading);
-      color: var(--text-muted);
-    }
-    .app-bar .btn-print { margin-left: auto; padding: 8px 16px; box-shadow: none; }
-  }
-
-  @media screen and (max-width: 720px) {
-    .app-bar { padding: 8px 12px; }
-    .app-bar-title { display: none; }
-    .app-bar-back { margin-right: auto; }
-    .btn-print-label { display: none; }
-    .app-bar .btn-print { padding: 9px 12px; }
-  }
-
-  @media print {
-    .app-bar { display: none !important; }
-  }
-</style>

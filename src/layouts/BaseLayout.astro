@@ -1,0 +1,31 @@
+---
+// Single HTML shell for every page: head, fonts, global Tailwind stylesheet, <body>.
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  /** Sets <html data-session> so themes.css can pick the session colour scheme. */
+  session?: number;
+  /** Extra classes for <body> (page background / padding). */
+  bodyClass?: string;
+}
+const { title, session, bodyClass } = Astro.props;
+---
+
+<!doctype html>
+<html lang="vi" data-session={session}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Quicksand:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class:list={['font-body text-ink antialiased', bodyClass]}>
+    <slot />
+  </body>
+</html>

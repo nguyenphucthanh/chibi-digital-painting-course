@@ -4,11 +4,11 @@ import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, SkeletonGuid
 ---
 
 <ChibiLessonLayout session={3} n={2} title="Khung xương xoay góc 1/2 và 3/4" goal="Vẽ khung xương người xoay ở góc 1/2 và 3/4 mà vẫn giữ đúng tỉ lệ." sessionTitle="Khung xương, tỉ lệ, khối cơ thể, đắp thịt">
-  <Fragment slot="visual"><div class="header-visual"><SkeletonGuide view="three-quarter" size={90} /></div></Fragment>
+  <Fragment slot="visual"><SkeletonGuide view="three-quarter" size={90} /></Fragment>
 
     <SubBlock title="Xoay khung xương">
       <VisualBox label="Ba góc nhìn">
-        <div style="display:flex;justify-content:space-around;align-items:flex-end"><SkeletonGuide view="front" size={110} /><SkeletonGuide view="three-quarter" size={110} /><SkeletonGuide view="half" size={110} /></div>
+        <div class="flex items-end justify-around"><SkeletonGuide view="front" size={110} /><SkeletonGuide view="three-quarter" size={110} /><SkeletonGuide view="half" size={110} /></div>
         <Fragment slot="caption">Góc thẳng • Góc 3/4 • Góc 1/2</Fragment>
       </VisualBox>
       <BulletList>

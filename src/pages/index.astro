@@ -1,5 +1,6 @@
 ---
-import '../styles/index.css';
+import IndexLayout from '../layouts/IndexLayout.astro';
+import IndexCard from '../components/IndexCard.astro';
 
 const courses = [
   { href: '/chibi-drawing-level-1', title: 'Chibi Drawing Level 1', desc: 'Nền tảng vẽ chibi cơ bản.' },
@@ -8,28 +9,9 @@ const courses = [
 ];
 ---
 
-<!doctype html>
-<html lang="vi">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Chibi Digital Course</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Quicksand:wght@600;700&display=swap" rel="stylesheet" />
-  </head>
-  <body class="index-page">
-    <div class="container">
-      <h1 style="font-family: var(--font-heading)">Chibi Digital Course</h1>
-      <div class="lessons-grid">
-        {courses.map((c) => (
-          <a class="lesson-card" href={c.href}>
-            <h3 class="lesson-name">{c.title}</h3>
-            <p class="lesson-goal">{c.desc}</p>
-            <span class="open-link">Xem khóa học →</span>
-          </a>
-        ))}
-      </div>
-    </div>
-  </body>
-</html>
+<IndexLayout title="Chibi Digital Course">
+  <h1 class="font-heading text-[clamp(1.5rem,3vw,2rem)] leading-[1.25] font-bold text-ink">Chibi Digital Course</h1>
+  <div class="grid grid-cols-3 gap-3.5 max-[900px]:grid-cols-2 max-[620px]:grid-cols-1">
+    {courses.map((c) => <IndexCard href={c.href} title={c.title} goal={c.desc} cta="Xem khóa học →" />)}
+  </div>
+</IndexLayout>

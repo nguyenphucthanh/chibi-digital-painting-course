@@ -1,10 +1,10 @@
 ---
 import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
-import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, SkeletonGuide } from '../../components/lesson';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, SkeletonGuide, Steps } from '../../components/lesson';
 ---
 
 <ChibiLessonLayout session={4} n={1} title="Ký họa nhanh" goal="Dùng ký họa nhanh để nắm bắt động tác, tư thế; chuyển từ ký họa sang dựng khung xương và đắp thịt." sessionTitle="Trang phục, ký họa dáng, một số động tác - tư thế nâng cao">
-  <Fragment slot="visual"><div class="header-visual"><SkeletonGuide view="front" size={90} /></div></Fragment>
+  <Fragment slot="visual"><SkeletonGuide view="front" size={90} /></Fragment>
 
     <SubBlock title="Ký họa nhanh là gì?">
       <BulletList>
@@ -15,14 +15,14 @@ import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, SkeletonGuid
     </SubBlock>
     <SubBlock title="Từ ký họa đến bản vẽ hoàn thiện">
       <VisualBox label="Ký họa → khung xương → đắp thịt">
-        <div style="display:flex;justify-content:space-around;align-items:flex-end"><SkeletonGuide view="front" size={110} /><SkeletonGuide view="front" flesh size={110} /></div>
+        <div class="flex items-end justify-around"><SkeletonGuide view="front" size={110} /><SkeletonGuide view="front" flesh size={110} /></div>
         <Fragment slot="caption">Khung xương • Đã đắp thịt</Fragment>
       </VisualBox>
-      <ol class="steps">
+      <Steps>
         <li><strong>Ký họa nhanh</strong> động tác bằng người que.</li>
         <li><strong>Dựng khung xương</strong> nhân vật bám theo ký họa.</li>
         <li><strong>Đắp thịt</strong>, đảm bảo bản vẽ hoàn thiện <strong>tương đồng</strong> với ký họa.</li>
-      </ol>
+      </Steps>
     </SubBlock>
     <CompareGrid>
       <CompareCard kind="do"><Fragment slot="desc">Ký họa <strong>nhanh, nét dứt khoát</strong>, chỉ lấy dáng.</Fragment></CompareCard>

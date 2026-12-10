@@ -1,29 +1,5 @@
-<ul class="bullet-list"><slot /></ul>
-
-<style is:global>
-  .bullet-list {
-    list-style: none;
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
-
-  .bullet-list li {
-    position: relative;
-    padding-left: 18px;
-    font-size: 0.7375rem;
-    line-height: 1.48;
-    color: var(--text-main);
-  }
-
-  .bullet-list li::before {
-    content: "";
-    position: absolute;
-    left: 0;
-    top: 6px;
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background-color: var(--accent-peach);
-  }
-</style>
+<ul
+  class="flex list-none flex-col gap-2 *:relative *:pl-[18px] *:text-[0.7375rem] *:leading-[1.48] *:text-ink *:before:absolute *:before:top-1.5 *:before:left-0 *:before:size-2 *:before:rounded-full *:before:bg-peach"
+>
+  <slot />
+</ul>

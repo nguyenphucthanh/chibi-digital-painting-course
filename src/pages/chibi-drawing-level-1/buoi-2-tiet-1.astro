@@ -4,11 +4,11 @@ import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, HeadGuide } 
 ---
 
 <ChibiLessonLayout session={2} n={1} title="Xoay góc mặt kết hợp ngẩng / cúi đầu" goal="Linh hoạt xoay khối đầu giữa góc thẳng, 1/2, 3/4 và kết hợp ngẩng hoặc cúi đầu để chuẩn bị kịch tính hóa cảm xúc." sessionTitle="Khuôn mặt, biểu cảm, tóc">
-  <Fragment slot="visual"><div class="header-visual"><HeadGuide view="three-quarter" size={100} /></div></Fragment>
+  <Fragment slot="visual"><HeadGuide view="three-quarter" size={100} /></Fragment>
 
     <SubBlock title="Xoay: thẳng ↔ 1/2 ↔ 3/4">
       <VisualBox label="Ba góc nhìn">
-        <div style="display:flex;justify-content:space-around;align-items:center"><HeadGuide view="front" size={95} /><HeadGuide view="half" size={95} /><HeadGuide view="three-quarter" size={95} /></div>
+        <div class="flex items-center justify-around"><HeadGuide view="front" size={95} /><HeadGuide view="half" size={95} /><HeadGuide view="three-quarter" size={95} /></div>
         <Fragment slot="caption">Góc thẳng • Góc 1/2 • Góc 3/4</Fragment>
       </VisualBox>
       <BulletList>

@@ -1,6 +1,6 @@
 ---
 import LessonLayout from '../../layouts/LessonLayout.astro';
-import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem } from '../../components/lesson';
+import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem, Kbd } from '../../components/lesson';
 ---
 
 <LessonLayout n={23}
@@ -8,8 +8,7 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
   brush={"Studio Pen & Soft Brush"}
 >
   <Fragment slot="visual">
-    <div class="header-visual" aria-label="Minh họa hiệu ứng tiền cảnh và ánh sáng đồng bộ">
-                <svg viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <svg role="img" aria-label="Minh họa hiệu ứng tiền cảnh và ánh sáng đồng bộ" viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <defs>
                     <filter id="hdrBlur23" x="-20%" y="-20%" width="140%" height="140%">
                       <feGaussianBlur stdDeviation="1.6" />
@@ -38,7 +37,6 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
                   <circle cx="76" cy="70" r="3" fill="#FFFFFF" opacity="0.9" />
                   <rect x="6" y="6" width="98" height="98" rx="14" stroke="#B9E1BB" stroke-width="2" />
                 </svg>
-              </div>
   </Fragment>
 
   <Fragment slot="art">
@@ -49,7 +47,7 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
     
     <VisualBox label={"Minh họa 3 lớp chiều sâu 'qua ống kính'"}>
       <ExampleRow>
-                    <img src="/assets/tiet-23-spec-1.png" alt="Minh họa 3 lớp chiều sâu 'qua ống kính'" style="max-width: 100%; height: auto;">
+                    <img src="/assets/tiet-23-spec-1.png" alt="Minh họa 3 lớp chiều sâu 'qua ống kính'" class="h-auto max-w-full">
       </ExampleRow>
       <Fragment slot="caption">Tiền cảnh mờ ở góc + Nhân vật sắc nét ở giữa + Nền nhạt tạo chiều sâu tức thì</Fragment>
     </VisualBox>
@@ -79,7 +77,7 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
 
   <Fragment slot="tool">
     <SubBlock title={"1. Tạo độ mờ ống kính cho Tiền cảnh"}>
-      <CanvasPill>            Chọn Layer trong Group <span class="kbd">01_TienCanh</span> → dùng <strong>Gaussian Blur (5–10%)</strong> để làm mờ nhẹ các chi tiết sát mép tranh.</CanvasPill>
+      <CanvasPill>            Chọn Layer trong Group <Kbd>01_TienCanh</Kbd> → dùng <strong>Gaussian Blur (5–10%)</strong> để làm mờ nhẹ các chi tiết sát mép tranh.</CanvasPill>
     </SubBlock>
     
     <SubBlock title={"2. Phủ lớp ánh sáng đồng bộ toàn tranh"}>

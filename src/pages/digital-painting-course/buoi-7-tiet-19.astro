@@ -1,6 +1,6 @@
 ---
 import LessonLayout from '../../layouts/LessonLayout.astro';
-import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem } from '../../components/lesson';
+import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem, Kbd } from '../../components/lesson';
 ---
 
 <LessonLayout n={19}
@@ -9,8 +9,7 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
   brush={"6B Pencil"}
 >
   <Fragment slot="visual">
-    <div class="header-visual" aria-label="Minh họa lên ý tưởng và lưới bố cục">
-                <svg viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <svg role="img" aria-label="Minh họa lên ý tưởng và lưới bố cục" viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <!-- Khung tranh chia lưới 1/3 -->
                   <rect x="14" y="24" width="76" height="60" rx="8" fill="#EAF7FE" stroke="#0288D1" stroke-width="2.4" />
                   <line x1="39" y1="24" x2="39" y2="84" stroke="#4FC3F7" stroke-width="1.5" stroke-dasharray="3 2" />
@@ -27,7 +26,6 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
                   <circle cx="88" cy="23" r="4" fill="#F4A261" />
                   <path d="M88 13 V15 M98 24 H96 M78 24 H80" stroke="#F4A261" stroke-width="1.8" stroke-linecap="round" />
                 </svg>
-              </div>
   </Fragment>
 
   <Fragment slot="art-icon">
@@ -115,12 +113,12 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
 
   <Fragment slot="tool">
     <SubBlock title={"1. Chia ô vẽ nháp nhanh (Thumbnail)"}>
-      <CanvasPill>            Kẻ <strong>3 ô chữ nhật nhỏ</strong> trên 1 Canvas bằng <span class="kbd">QuickShape</span> để vẽ nháp nhanh <strong>(Thumbnail)</strong> nhiều phương án bố cục khác nhau.</CanvasPill>
+      <CanvasPill>            Kẻ <strong>3 ô chữ nhật nhỏ</strong> trên 1 Canvas bằng <Kbd>QuickShape</Kbd> để vẽ nháp nhanh <strong>(Thumbnail)</strong> nhiều phương án bố cục khác nhau.</CanvasPill>
     </SubBlock>
     
     <SubBlock title={"2. Phác nhanh trong 3 phút / ô"}>
       <CanvasPill style={"background-color: #FFFFFF;"}>            Dùng <strong>nét lớn</strong> phác nhanh bố cục trong <strong>3 phút/ô</strong>, tuyệt đối <strong>chưa vẽ chi tiết</strong> (mắt, tóc, nếp áo).</CanvasPill>
-      <div class="example-row" style="border-color: var(--primary-border); padding: 7px 9px;">
+      <ExampleRow style="border-color: var(--primary-border); padding: 7px 9px;">
                   <svg viewBox="0 0 290 66" width="100%" height="62" fill="none" xmlns="http://www.w3.org/2000/svg">
                     
                     <rect x="6" y="6" width="82" height="50" rx="6" fill="#EAF7FE" stroke="#0288D1" stroke-width="1.8"></rect>
@@ -140,7 +138,7 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
                     <circle cx="222" cy="22" r="7" fill="#FFF7DE" stroke="#F4A261" stroke-width="1.4"></circle>
                     <text x="243" y="64" text-anchor="middle" font-size="9" font-weight="700" fill="#5C6274">Ô 3: Lệch phải 1/3</text>
                   </svg>
-                </div>
+                </ExampleRow>
     </SubBlock>
     
     <SubBlock title={"3. Tiêu chí chốt phương án đẹp nhất"}>

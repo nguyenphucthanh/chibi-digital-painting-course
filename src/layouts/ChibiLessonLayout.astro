@@ -1,11 +1,6 @@
 ---
 // Single-column lesson sheet for the hand-drawn Chibi course (no Procreate/art split).
-import '../styles/index.css';
-import '../styles/themes.css';
-import AppBar from '../components/AppBar.astro';
-import LessonHeader from '../components/LessonHeader.astro';
-import TaskCard from '../components/TaskCard.astro';
-import PageFootnote from '../components/lesson/PageFootnote.astro';
+import LessonSheet from '../components/LessonSheet.astro';
 
 interface Props {
   session: number;
@@ -34,42 +29,28 @@ const {
   level = 'Người mới bắt đầu',
 } = Astro.props;
 ---
-<!doctype html>
-<html lang="vi" data-session={session}>
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{course} • Buổi {session} - Tiết {n}</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Quicksand:wght@600;700&display=swap" rel="stylesheet" />
-  </head>
-  <body>
-    <AppBar session={session} n={n} back={back} backLabel={backLabel} />
-    <main class="a4-page">
-      <LessonHeader badge={course} session={session} n={n} title={title} duration={duration} level={level} goal={goal}>
-        <slot name="visual" slot="visual" />
-      </LessonHeader>
-      <section class="lesson-body"><slot /></section>
-      <footer class="footer-section">
-        <TaskCard kind="class"><slot name="in-class" /></TaskCard>
-        <TaskCard kind="home"><slot name="homework" /></TaskCard>
-      </footer>
-      <PageFootnote left={`${course} • Buổi ${session}: ${sessionTitle}`} right={`Trang ${n}/${total}`} />
-    </main>
-  </body>
-</html>
 
-<style is:global>
-  body { font-family: var(--font-body); color: var(--text-main); background: var(--bg-screen); -webkit-font-smoothing: antialiased; padding: 0 12px 32px; }
-  .a4-page { background: var(--paper-bg); box-shadow: 0 14px 40px rgba(43,45,66,.14); border-radius: 6px; padding: 11mm 12mm 9mm; display: flex; flex-direction: column; gap: 5.5mm; max-width: 1120px; margin: 0 auto; }
-  .lesson-body { display: flex; flex-direction: column; gap: 4mm; }
-  .lesson-body .sub-block { background: #fff; border: 1.5px solid var(--primary-border); border-radius: var(--radius-lg); padding: 12px 15px; }
-  .steps { padding-left: 1.25rem; display: flex; flex-direction: column; gap: 0.375rem; font-size: 0.7375rem; line-height: 1.48; }
-  .step-row { display: flex; align-items: center; gap: 14px; }
-  .step-row > :first-child { flex: 1; }
-  .footer-section { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
-  @page { size: A4 portrait; margin: 0; }
-  @media print { body { background: none; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; } .a4-page { width: 210mm; height: 297mm; max-width: none; box-shadow: none; border-radius: 0; } }
-  @media (max-width: 720px) { .a4-page { padding: 16px 14px; } .header-card { flex-direction: column-reverse; align-items: stretch; } .header-visual { align-self: center; } .footer-section { grid-template-columns: 1fr; } .step-row { flex-direction: column; } }
-</style>
+<LessonSheet
+  htmlTitle={`${course} • Buổi ${session} - Tiết ${n}`}
+  session={session}
+  n={n}
+  title={title}
+  goal={goal}
+  duration={duration}
+  level={level}
+  badge={course}
+  back={back}
+  backLabel={backLabel}
+  footnoteLeft={`${course} • Buổi ${session}: ${sessionTitle}`}
+  footnoteRight={`Trang ${n}/${total}`}
+>
+  <slot name="visual" slot="visual" />
+
+  <!-- `group/body` + data-layout lets SubBlock render as a card only in this single-column layout. -->
+  <section class="group/body flex flex-col gap-3 print:flex-1 print:gap-[4mm]" data-layout="single">
+    <slot />
+  </section>
+
+  <slot name="in-class" slot="in-class" />
+  <slot name="homework" slot="homework" />
+</LessonSheet>

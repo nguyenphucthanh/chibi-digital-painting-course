@@ -1,0 +1,91 @@
+@import "tailwindcss";
+@import "./themes.css";
+
+/* ── Variants ───────────────────────────────────────────────────────────────
+   Layout is written for screen first; `print:` carries the fixed A4 overrides.
+   `mobile:` is screen-only so the narrow print page width can never trigger it. */
+@custom-variant screen (@media screen);
+@custom-variant mobile (@media screen and (max-width: 720px));
+
+/* ── Design tokens ──────────────────────────────────────────────────────────
+   Colours point at CSS variables so themes.css can swap them per
+   <html data-session="N"> at runtime (`inline` = utilities reference the var). */
+@theme inline {
+  --color-primary: var(--primary);
+  --color-primary-light: var(--primary-light);
+  --color-primary-dark: var(--primary-dark);
+  --color-primary-border: var(--primary-border);
+  --color-accent: var(--accent);
+  --color-peach: var(--accent-peach);
+  --color-peach-dark: var(--accent-peach-dark);
+  --color-peach-light: var(--accent-peach-light);
+  --color-peach-border: var(--accent-peach-border);
+  --color-green: var(--accent-green);
+  --color-green-light: var(--accent-green-light);
+  --color-green-border: var(--accent-green-border);
+  --color-cream: var(--accent-cream);
+  --color-cream-border: var(--accent-cream-border);
+  --color-cream-dark: var(--accent-cream-dark);
+  --color-danger: var(--danger);
+  --color-danger-light: var(--danger-light);
+  --color-ink: var(--text-main);
+  --color-muted: var(--text-muted);
+  --color-paper: var(--paper-bg);
+  --color-canvas: var(--bg);
+  --color-screen: var(--bg-screen);
+  --color-line: var(--border);
+}
+
+@theme {
+  /* 1 spacing unit = 4px regardless of the root font-size (which scales text only). */
+  --spacing: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --font-heading: 'Quicksand', sans-serif;
+  --font-body: 'Be Vietnam Pro', sans-serif;
+  --font-sans: 'Be Vietnam Pro', sans-serif;
+}
+
+@layer base {
+  :root {
+    --bg: #F4F6F9;
+    --bg-screen: #E9ECEF;
+    --paper-bg: #FFFDF9;
+    --text-main: #2B2D42;
+    --text-muted: #5C6274;
+    --border: #E3E8F0;
+    --primary: #3B82A6;
+    --primary-light: #EBF5FA;
+    --primary-border: #BDE0EE;
+    --primary-dark: color-mix(in srgb, var(--primary) 72%, #000); /* themes may override */
+    --accent: #FF8A65;
+    --accent-cream: #FFF7DE;
+    --accent-cream-border: #F5DF9D;
+    --accent-cream-dark: #B58105;
+    --danger: #E76F51;
+    --danger-light: #FDEDE9;
+  }
+
+  html {
+    font-size: 18px; /* text is sized in rem against this; spacing is in px (see --spacing) */
+    line-height: normal;
+  }
+
+  /* Preflight makes svg block-level; keep the inline flow the lesson artwork was drawn for. */
+  svg {
+    display: inline;
+  }
+
+  @media print {
+    html {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+  }
+}
+
+@page {
+  size: A4 portrait;
+  margin: 0;
+}

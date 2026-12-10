@@ -1,6 +1,6 @@
 ---
 import LessonLayout from '../../layouts/LessonLayout.astro';
-import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem } from '../../components/lesson';
+import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem, Kbd } from '../../components/lesson';
 ---
 
 <LessonLayout n={4}
@@ -9,8 +9,7 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
   brush={"6B Pencil"}
 >
   <Fragment slot="visual">
-    <div class="header-visual" aria-label="Minh họa tỷ lệ 3 đầu Chibi">
-                <svg viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <svg role="img" aria-label="Minh họa tỷ lệ 3 đầu Chibi" viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <!-- Đường chia ngang 3 phần -->
                   <line x1="12" y1="14" x2="98" y2="14" stroke="#B2DFDB" stroke-width="1.3" stroke-dasharray="3 2" />
                   <line x1="12" y1="42" x2="98" y2="42" stroke="#B2DFDB" stroke-width="1.3" stroke-dasharray="3 2" />
@@ -37,7 +36,6 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
                   <rect x="64" y="69" width="7" height="27" rx="3.5" fill="#FFF3E8" stroke="#2B2D42" stroke-width="2" />
                   <rect x="73" y="69" width="7" height="27" rx="3.5" fill="#FFF3E8" stroke="#2B2D42" stroke-width="2" />
                 </svg>
-              </div>
   </Fragment>
 
   <Fragment slot="art">
@@ -48,7 +46,7 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
     
     <VisualBox label={"Thước đo tỷ lệ 3 đầu & Khung búp bê Chibi"}>
       <ExampleRow>
-                    <img src="/assets/tiet-4-spec-1.png" alt="Thước đo tỷ lệ 3 đầu &amp; Khung búp bê Chibi" style="max-width: 100%; height: auto;">
+                    <img src="/assets/tiet-4-spec-1.png" alt="Thước đo tỷ lệ 3 đầu &amp; Khung búp bê Chibi" class="h-auto max-w-full">
       </ExampleRow>
       <Fragment slot="caption">Công thức chuẩn: 1 Đầu (to) + 1 Thân (vai xuôi) + 0.5–1 Chân (mũm mĩm)</Fragment>
     </VisualBox>
@@ -77,11 +75,11 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
 
   <Fragment slot="tool">
     <SubBlock title={"1. Bật lưới căn tỷ lệ (2D Grid)"}>
-      <CanvasPill>            Bật lưới căn tỷ lệ: <span class="kbd">Actions (Cờ lê)</span> → <span class="kbd">Canvas</span> → <span class="kbd">Drawing Guide (2D Grid)</span>.</CanvasPill>
+      <CanvasPill>            Bật lưới căn tỷ lệ: <Kbd>Actions (Cờ lê)</Kbd> → <Kbd>Canvas</Kbd> → <Kbd>Drawing Guide (2D Grid)</Kbd>.</CanvasPill>
     </SubBlock>
     
     <SubBlock title={"2. Làm mờ khung phác thảo (Opacity 30%)"}>
-      <CanvasPill>            Chạm chữ <span class="kbd">N</span> trên Layer để giảm <strong>Opacity (độ mờ)</strong> khung phác thảo xuống <strong>30%</strong>.</CanvasPill>
+      <CanvasPill>            Chạm chữ <Kbd>N</Kbd> trên Layer để giảm <strong>Opacity (độ mờ)</strong> khung phác thảo xuống <strong>30%</strong>.</CanvasPill>
     </SubBlock>
     
     <SubBlock title={"3. Minh họa nhanh giao diện Procreate"}>

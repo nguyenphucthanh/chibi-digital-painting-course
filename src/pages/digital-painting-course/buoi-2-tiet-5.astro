@@ -1,6 +1,6 @@
 ---
 import LessonLayout from '../../layouts/LessonLayout.astro';
-import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem } from '../../components/lesson';
+import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem, Kbd } from '../../components/lesson';
 ---
 
 <LessonLayout n={5}
@@ -9,8 +9,7 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
   brush={"6B Pencil"}
 >
   <Fragment slot="visual">
-    <div class="header-visual" aria-label="Minh họa gương mặt Chibi đối xứng">
-                <svg viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <svg role="img" aria-label="Minh họa gương mặt Chibi đối xứng" viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <!-- Đường trục đối xứng -->
                   <line x1="55" y1="8" x2="55" y2="102" stroke="#4DB6AC" stroke-width="1.6" stroke-dasharray="4 3" />
                   <!-- Khuôn mặt tròn -->
@@ -33,7 +32,6 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
                   <!-- Ngôi sao trang trí -->
                   <path d="M92 22 L94 26 L98 28 L94 30 L92 34 L90 30 L86 28 L90 26 Z" fill="#4DB6AC" />
                 </svg>
-              </div>
   </Fragment>
 
   <Fragment slot="art">
@@ -145,11 +143,11 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
 
   <Fragment slot="tool">
     <SubBlock title={"1. Bật trục đối xứng (Symmetry)"}>
-      <CanvasPill>            <span class="kbd">Actions</span> → <span class="kbd">Canvas</span> → <span class="kbd">Drawing Guide</span> → <span class="kbd">Edit Drawing Guide</span> → <span class="kbd">Symmetry</span>.</CanvasPill>
+      <CanvasPill>            <Kbd>Actions</Kbd> → <Kbd>Canvas</Kbd> → <Kbd>Drawing Guide</Kbd> → <Kbd>Edit Drawing Guide</Kbd> → <Kbd>Symmetry</Kbd>.</CanvasPill>
     </SubBlock>
     
     <SubBlock title={"2. Điều khiển Drawing Assist trên Layer"}>
-      <CanvasPill>            Chạm vào <strong>Layer</strong> → bật/tắt <span class="kbd">Drawing Assist</span> để tự động vẽ đối xứng 2 bên mặt.</CanvasPill>
+      <CanvasPill>            Chạm vào <strong>Layer</strong> → bật/tắt <Kbd>Drawing Assist</Kbd> để tự động vẽ đối xứng 2 bên mặt.</CanvasPill>
     </SubBlock>
     
     <SubBlock title={"3. Cơ chế vẽ đối xứng tự động"}>

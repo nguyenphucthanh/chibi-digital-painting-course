@@ -5,19 +5,7 @@ interface Props {
 }
 ---
 
-<div class="page-footnote">
+<div class="flex items-center justify-between border-t border-[#ECEFF4] pt-0.5 text-[0.6125rem] text-[#8D94A5] mobile:flex-col mobile:items-start mobile:gap-0.5">
   <span>{Astro.props.left}</span>
   <span>{Astro.props.right}</span>
 </div>
-
-<style is:global>
-  .page-footnote {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    font-size: 0.6125rem;
-    color: #8D94A5;
-    padding-top: 2px;
-    border-top: 1px solid #ECEFF4;
-  }
-</style>

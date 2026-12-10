@@ -1,10 +1,10 @@
 ---
 import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
-import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, HeadGuide } from '../../components/lesson';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, HeadGuide, Steps, StepRow } from '../../components/lesson';
 ---
 
 <ChibiLessonLayout session={1} n={1} title="Quy hình, luyện nét & khối đầu góc thẳng" goal="Hiểu tầm quan trọng của những nét rất đơn giản (thẳng và tròn); nắm vững công thức vẽ khối đầu và ngũ quan." sessionTitle="Làm quen, luyện nét – khối đầu nhân vật">
-  <Fragment slot="visual"><div class="header-visual"><HeadGuide view="front" size={100} /></div></Fragment>
+  <Fragment slot="visual"><HeadGuide view="front" size={100} /></Fragment>
 
     <SubBlock title="Quy hình là gì?">
       <BulletList>
@@ -30,17 +30,17 @@ import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, HeadGuide } 
       </BulletList>
     </SubBlock>
     <SubBlock title="Khối đầu ở góc trực diện (góc thẳng)">
-      <div class="step-row">
-        <ol class="steps">
+      <StepRow>
+        <Steps>
         <li>Vẽ <strong>đường tròn</strong>.</li>
         <li>Vẽ <strong>trục dọc</strong> chia ngũ quan cho cân bằng.</li>
         <li>Vẽ <strong>trục ngang</strong>: hạ trục ngang nằm ở tầm <strong>1/3 dưới</strong> đường tròn.</li>
         <li><strong>Giao điểm</strong> của 2 trục là <strong>mũi</strong>.</li>
         <li>Đặt <strong>mắt</strong> nằm đè lên trên trục ngang, chừa phần <strong>trán cao rộng</strong> cho nhân vật thông minh, sáng sủa. Vẽ thêm <strong>chân mày</strong>.</li>
         <li>Vẽ <strong>miệng</strong>.</li>
-      </ol>
+      </Steps>
         <HeadGuide view="front" />
-      </div>
+      </StepRow>
     </SubBlock>
 
   <Fragment slot="in-class">Luyện nét thẳng, tròn; vẽ <strong>khối đầu góc thẳng</strong> theo từng bước, lặp lại nhiều lần.</Fragment>

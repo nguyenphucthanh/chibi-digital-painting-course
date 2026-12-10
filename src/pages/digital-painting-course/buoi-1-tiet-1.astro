@@ -1,6 +1,6 @@
 ---
 import LessonLayout from '../../layouts/LessonLayout.astro';
-import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem } from '../../components/lesson';
+import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem, Kbd } from '../../components/lesson';
 ---
 
 <LessonLayout n={1}
@@ -8,8 +8,7 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
   brushLabel={"Cọ dùng trong tiết:"}
 >
   <Fragment slot="visual">
-    <div class="header-visual" aria-label="Minh họa Apple Pencil và hình khối cơ bản">
-                <svg viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <svg role="img" aria-label="Minh họa Apple Pencil và hình khối cơ bản" viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <circle cx="30" cy="34" r="18" fill="#FFF3EE" stroke="#FF8A65" stroke-width="2.5" />
                   <rect x="60" y="20" width="28" height="28" rx="6" fill="#E8F7F5" stroke="#2A9D8F" stroke-width="2.5" />
                   <path d="M36 62 L56 94 L16 94 Z" fill="#EBF5FA" stroke="#3B82A6" stroke-width="2.5" stroke-linejoin="round" />
@@ -21,7 +20,6 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
                   </g>
                   <path d="M94 64 L96 68 L100 70 L96 72 L94 76 L92 72 L88 70 L92 68 Z" fill="#FF8A65" />
                 </svg>
-              </div>
   </Fragment>
 
   <Fragment slot="art">
@@ -115,7 +113,7 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
 
   <Fragment slot="tool">
     <SubBlock title={"1. Tạo Canvas"}>
-      <CanvasPill>            Bấm <span class="kbd">+</span> → chọn <strong>Square (2048×2048px)</strong>.</CanvasPill>
+      <CanvasPill>            Bấm <Kbd>+</Kbd> → chọn <strong>Square (2048×2048px)</strong>.</CanvasPill>
     </SubBlock>
     
     <SubBlock title={"2. Thao tác tay &amp; QuickShape"}>
@@ -163,7 +161,7 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
     
     <SubBlock title={"3. Tạo thư mục cọ ‘Lớp Chibi’"}>
       <BrushBox>
-        <Fragment slot="note">              Tạo thư mục <span class="kbd">Lớp Chibi</span> và gom 5 cọ mặc định vào:</Fragment>
+        <Fragment slot="note">              Tạo thư mục <Kbd>Lớp Chibi</Kbd> và gom 5 cọ mặc định vào:</Fragment>
         <BrushItem name={"6B Pencil"}>Sketching (Phác thảo)</BrushItem>
         <BrushItem name={"Monoline"}>Calligraphy (Đi nét đều)</BrushItem>
         <BrushItem name={"Technical Pen"}>Inking (Nét thanh đậm)</BrushItem>

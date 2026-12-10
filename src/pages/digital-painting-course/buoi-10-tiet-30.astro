@@ -1,6 +1,6 @@
 ---
 import LessonLayout from '../../layouts/LessonLayout.astro';
-import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem } from '../../components/lesson';
+import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem, Kbd } from '../../components/lesson';
 ---
 
 <LessonLayout n={30}
@@ -9,8 +9,7 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
   brush={"Studio Pen & Soft Brush"}
 >
   <Fragment slot="visual">
-    <div class="header-visual" aria-label="Minh họa trích xuất màu Color Study">
-                <svg viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <svg role="img" aria-label="Minh họa trích xuất màu Color Study" viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <defs>
                     <linearGradient id="hdr-sunset" x1="0" y1="0" x2="0" y2="1">
                       <stop offset="0%" stop-color="#6B5B95" />
@@ -34,7 +33,6 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
                   <circle cx="64" cy="90" r="8" fill="#F4A261" stroke="#FFFFFF" stroke-width="1.6" />
                   <circle cx="84" cy="90" r="8" fill="#FFD166" stroke="#FFFFFF" stroke-width="1.6" />
                 </svg>
-              </div>
   </Fragment>
 
   <Fragment slot="art">
@@ -148,20 +146,20 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
 
   <Fragment slot="tool">
     <SubBlock title={"1. Tự động tạo bảng màu từ ảnh"}>
-      <CanvasPill>            Mở <span class="kbd">Color Panel</span> → <span class="kbd">Palettes</span> → bấm dấu <span class="kbd">+</span> → chọn <span class="kbd">New from Photos</span> để Procreate tự động tạo bảng màu từ ảnh.</CanvasPill>
+      <CanvasPill>            Mở <Kbd>Color Panel</Kbd> → <Kbd>Palettes</Kbd> → bấm dấu <Kbd>+</Kbd> → chọn <Kbd>New from Photos</Kbd> để Procreate tự động tạo bảng màu từ ảnh.</CanvasPill>
     </SubBlock>
     
     <SubBlock title={"2. Hút màu chọn lọc từ ảnh mẫu"}>
-      <CanvasPill>            Mở ảnh mẫu trong <span class="kbd">Reference Window</span> và dùng <span class="kbd">Eyedropper</span> (chạm giữ 1 ngón) để hút màu chọn lọc.</CanvasPill>
+      <CanvasPill>            Mở ảnh mẫu trong <Kbd>Reference Window</Kbd> và dùng <Kbd>Eyedropper</Kbd> (chạm giữ 1 ngón) để hút màu chọn lọc.</CanvasPill>
     </SubBlock>
     
     <SubBlock title={"3. Từ điển tâm lý màu sắc theo bối cảnh"}>
       <BrushBox>
         <Fragment slot="note">              Chọn đúng nhóm màu chủ đạo giúp người xem cảm nhận ngay không khí bức tranh:</Fragment>
-        <BrushItem name={"<span class=\"swatch-dot\" style=\"background:#81D4FA;\"></span>Xanh / Pastel"}>Bình an, trong trẻo, nhẹ nhàng</BrushItem>
-        <BrushItem name={"<span class=\"swatch-dot\" style=\"background:#F4A261;\"></span>Cam / Vàng"}>Ấm áp, hoàng hôn, năng lượng vui</BrushItem>
-        <BrushItem name={"<span class=\"swatch-dot\" style=\"background:#5E548E;\"></span>Xanh đậm / Tím"}>Ban đêm, huyền bí, tĩnh lặng</BrushItem>
-        <BrushItem name={"<span class=\"swatch-dot\" style=\"background:#E57373;\"></span>Hồng san hô"}>Ngọt ngào, dễ thương, gần gũi</BrushItem>
+        <BrushItem name={"<span class=\"inline-block size-2.5 shrink-0 rounded-full bg-[#81D4FA]\"></span>Xanh / Pastel"}>Bình an, trong trẻo, nhẹ nhàng</BrushItem>
+        <BrushItem name={"<span class=\"inline-block size-2.5 shrink-0 rounded-full bg-[#F4A261]\"></span>Cam / Vàng"}>Ấm áp, hoàng hôn, năng lượng vui</BrushItem>
+        <BrushItem name={"<span class=\"inline-block size-2.5 shrink-0 rounded-full bg-[#5E548E]\"></span>Xanh đậm / Tím"}>Ban đêm, huyền bí, tĩnh lặng</BrushItem>
+        <BrushItem name={"<span class=\"inline-block size-2.5 shrink-0 rounded-full bg-[#E57373]\"></span>Hồng san hô"}>Ngọt ngào, dễ thương, gần gũi</BrushItem>
       </BrushBox>
     </SubBlock>
   </Fragment>
@@ -169,13 +167,3 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
   <Fragment slot="in-class">Chọn <strong>1 ảnh phong cảnh yêu thích</strong>, trích xuất <strong>5 màu chủ đạo</strong> và áp dụng tô cho <strong>1 nhân vật chibi + nền đơn giản</strong>.</Fragment>
   <Fragment slot="homework">Thực hiện <strong>2 bài Color Study nhỏ</strong> với <strong>2 tâm trạng đối lập</strong> (Vui tươi ban ngày vs Bình yên ban đêm).</Fragment>
 </LessonLayout>
-
-<style is:global>
-.swatch-dot {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      display: inline-block;
-      flex-shrink: 0;
-    }
-</style>

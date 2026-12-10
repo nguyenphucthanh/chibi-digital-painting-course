@@ -1,6 +1,6 @@
 ---
 import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
-import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, SkeletonGuide } from '../../components/lesson';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, SkeletonGuide, Steps } from '../../components/lesson';
 
 const l2 = {
   course: 'Chibi Drawing Level 2',
@@ -18,11 +18,11 @@ const l2 = {
   title="Ôn tỉ lệ khung xương chibi 3 đầu & đắp thịt"
   goal="Ôn vững tỉ lệ nhân vật chibi 3 đầu (kiến thức đầu vào Level 2); thành thạo quy trình từ ký họa nhanh → khung xương → đắp thịt thành nhân vật hoàn thiện."
 >
-  <Fragment slot="visual"><div class="header-visual"><SkeletonGuide view="three-quarter" flesh size={90} /></div></Fragment>
+  <Fragment slot="visual"><SkeletonGuide view="three-quarter" flesh size={90} /></Fragment>
 
   <SubBlock title="Ôn tập tỉ lệ khung xương chibi 3 đầu (kiến thức đầu vào)">
     <VisualBox label="Tỉ lệ 3 đầu • Quy trình ký họa nhanh → khung xương → đắp thịt">
-      <div style="display:flex;justify-content:space-around;align-items:flex-end;gap:8px;flex-wrap:wrap">
+      <div class="flex flex-wrap items-end justify-around gap-2">
         <svg viewBox="0 0 116 156" width="102" height="136" fill="none" role="img" aria-label="Thước tỉ lệ chibi 3 đầu">
           <g stroke="#BDE0EE" stroke-width="1" stroke-dasharray="3 3">
             <line x1="6" y1="8" x2="110" y2="8" />
@@ -69,12 +69,12 @@ const l2 = {
   </SubBlock>
 
   <SubBlock title="Quy trình: Ký họa nhanh → Khung xương → Nhân vật hoàn thiện">
-    <ol class="steps">
+    <Steps>
       <li><strong>Ký họa nhanh (vài giây)</strong>: vẽ người que dứt khoát để bắt trọn <strong>động tác, độ nghiêng và hướng chuyển động</strong>.</li>
       <li><strong>Chuyển thành khung xương 3 đầu</strong>: áp thước 3 đầu lên dáng ký họa; đặt trục đầu, khối thân hình thang và các khớp đúng góc nhìn (thẳng / 3/4 / 1/2).</li>
       <li><strong>Đắp thịt</strong>: bọc khối tay, chân, thân ôm sát đường xương; thắt nhẹ ở các khớp cổ tay, khuỷu, gối.</li>
       <li><strong>Hoàn thiện nhân vật</strong>: vẽ ngũ quan, tóc và trang phục (1–2 lớp gọn gàng) bám theo chuyển động cơ thể.</li>
-    </ol>
+    </Steps>
   </SubBlock>
 
   <CompareGrid>

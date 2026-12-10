@@ -1,0 +1,24 @@
+---
+interface Props {
+  href: string;
+  label: string;
+  /** aria-label; defaults to "Về {label}". */
+  aria?: string;
+  class?: string;
+}
+const { href, label, aria = `Về ${label}`, class: className } = Astro.props;
+---
+
+<a
+  class:list={[
+    'inline-flex items-center gap-1 rounded-full py-[7px] pr-3 pl-2 font-body text-[0.8438rem] font-semibold text-ink no-underline hover:bg-ink/7',
+    className,
+  ]}
+  href={href}
+  aria-label={aria}
+>
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="15 18 9 12 15 6"></polyline>
+  </svg>
+  <span>{label}</span>
+</a>

@@ -1,18 +1,18 @@
 ---
 import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
-import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard } from '../../components/lesson';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, Steps } from '../../components/lesson';
 ---
 
 <ChibiLessonLayout session={6} n={3} title="Kiểm tra: hoàn thiện bức tranh (phần 2)" goal="Hoàn thiện bức tranh 2 nhân vật; đảm bảo không gian, tỉ lệ đúng." sessionTitle="Nhân vật trong phối cảnh">
-  <Fragment slot="visual"><div class="header-visual"><svg width="120" height="90" viewBox="0 0 120 90" fill="none" stroke="#6E4EB0" stroke-width="1.6"><rect x="10" y="12" width="100" height="66" rx="4"/><circle cx="42" cy="38" r="9"/><circle cx="78" cy="42" r="9"/><path d="M42 47v22M78 51v18M20 69H100" stroke-width="1.2"/></svg></div></Fragment>
+  <Fragment slot="visual"><svg width="120" height="90" viewBox="0 0 120 90" fill="none" stroke="#6E4EB0" stroke-width="1.6"><rect x="10" y="12" width="100" height="66" rx="4"/><circle cx="42" cy="38" r="9"/><circle cx="78" cy="42" r="9"/><path d="M42 47v22M78 51v18M20 69H100" stroke-width="1.2"/></svg></Fragment>
 
     <SubBlock title="Hoàn thiện bài kiểm tra">
-      <ol class="steps">
+      <Steps>
         <li><strong>Chốt nét</strong> nhân vật và background, xóa hết nét phụ.</li>
         <li>Soát lại: các nét đi sâu <strong>có về cùng điểm tụ</strong>? 2 nhân vật <strong>đúng chiều cao</strong>? Chân có <strong>đứng trên sàn</strong>?</li>
         <li>Soát <strong>biểu cảm, tay chân, trang phục</strong> có phù hợp tương tác.</li>
         <li>Nộp bài, <strong>cùng nhận xét</strong> bố cục, phối cảnh, tỉ lệ.</li>
-      </ol>
+      </Steps>
     </SubBlock>
     <CompareGrid>
       <CompareCard kind="do"><Fragment slot="desc">Background <strong>đơn giản</strong>, nhấn vào 2 nhân vật và tương tác.</Fragment></CompareCard>

@@ -1,6 +1,6 @@
 ---
 import LessonLayout from '../../layouts/LessonLayout.astro';
-import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem } from '../../components/lesson';
+import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem, Kbd } from '../../components/lesson';
 ---
 
 <LessonLayout n={7}
@@ -8,8 +8,7 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
   brush={"6B Pencil"}
 >
   <Fragment slot="visual">
-    <div class="header-visual" aria-label="Minh họa dáng động chữ C và bàn tay chibi">
-                <svg viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <svg role="img" aria-label="Minh họa dáng động chữ C và bàn tay chibi" viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <!-- Đường trục cong chữ C (Line of Action) -->
                   <path d="M62 14 C36 34, 34 68, 60 96" stroke="#7986CB" stroke-width="2.6" stroke-dasharray="4 3" stroke-linecap="round" />
                   <!-- Đầu chibi -->
@@ -31,7 +30,6 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
                   <path d="M90 62 L92 66 L96 68 L92 70 L90 74 L88 70 L84 68 L88 66 Z" fill="#7986CB" />
                   <circle cx="24" cy="32" r="3" fill="#C5CBE9" />
                 </svg>
-              </div>
   </Fragment>
 
   <Fragment slot="art">
@@ -42,7 +40,7 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
     
     <VisualBox label={"Tối giản bàn tay & bàn chân Chibi"}>
       <ExampleRow>
-                    <img src="/assets/tiet-7-spec-1.png" alt="Tối giản bàn tay &amp; bàn chân Chibi" style="max-width: 100%; height: auto;">
+                    <img src="/assets/tiet-7-spec-1.png" alt="Tối giản bàn tay &amp; bàn chân Chibi" class="h-auto max-w-full">
       </ExampleRow>
       <Fragment slot="caption">Lược bỏ đốt ngón phức tạp — ưu tiên nét bo tròn mũm mĩm</Fragment>
     </VisualBox>
@@ -89,11 +87,11 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
 
   <Fragment slot="tool">
     <SubBlock title={"1. Mở công cụ nắn dáng (Liquify)"}>
-      <CanvasPill>            Chạm <span class="kbd">Adjustments (Đũa thần)</span> → chọn <span class="kbd">Liquify</span> → chọn chế độ <strong>Push</strong>.</CanvasPill>
+      <CanvasPill>            Chạm <Kbd>Adjustments (Đũa thần)</Kbd> → chọn <Kbd>Liquify</Kbd> → chọn chế độ <strong>Push</strong>.</CanvasPill>
     </SubBlock>
     
     <SubBlock title={"2. Nắn dáng phác thảo mềm mại hơn"}>
-      <CanvasPill>            Chỉnh thanh <span class="kbd">Size</span> cọ lớn để đẩy nhẹ toàn bộ khối dáng người phác thảo theo đường cong chữ C/S mà không làm méo nét.</CanvasPill>
+      <CanvasPill>            Chỉnh thanh <Kbd>Size</Kbd> cọ lớn để đẩy nhẹ toàn bộ khối dáng người phác thảo theo đường cong chữ C/S mà không làm méo nét.</CanvasPill>
     </SubBlock>
     
     <SubBlock title={"3. Thông số Liquify gợi ý"}>

@@ -1,0 +1,49 @@
+---
+// The A4 lesson sheet shared by every lesson page: app bar, header, body, task cards, footnote.
+// Screen = fluid card; print = fixed 210×297mm page (see the `print:` utilities on <main>).
+import BaseLayout from '../layouts/BaseLayout.astro';
+import AppBar from './AppBar.astro';
+import LessonHeader from './LessonHeader.astro';
+import TaskCard from './TaskCard.astro';
+import PageFootnote from './lesson/PageFootnote.astro';
+
+interface Props {
+  htmlTitle: string;
+  session: number;
+  n: number;
+  title: string;
+  goal: string;
+  duration: string;
+  level: string;
+  /** Course badge shown in the header. */
+  badge: string;
+  back?: string;
+  backLabel?: string;
+  footnoteLeft: string;
+  footnoteRight: string;
+  classTime?: string;
+  id?: string;
+}
+const { htmlTitle, session, n, title, goal, duration, level, badge, back, backLabel, footnoteLeft, footnoteRight, classTime, id } = Astro.props;
+---
+
+<BaseLayout title={htmlTitle} session={session} bodyClass="flex flex-col bg-screen px-3 pb-8 print:items-center print:bg-transparent print:p-0">
+  <AppBar session={session} n={n} back={back} backLabel={backLabel} />
+  <main
+    id={id}
+    class="relative mx-auto flex w-full max-w-280 flex-col gap-4 rounded-md bg-paper p-[11mm_12mm_9mm] shadow-[0_14px_40px_rgba(43,45,66,0.14)] mobile:rounded-xl mobile:p-[16px_14px] print:m-0 print:h-[297mm] print:w-[210mm] print:max-w-none print:justify-between print:gap-[5.5mm] print:rounded-none print:shadow-none print:break-after-page"
+  >
+    <LessonHeader badge={badge} session={session} n={n} title={title} duration={duration} level={level} goal={goal}>
+      <slot name="visual" slot="visual" />
+    </LessonHeader>
+
+    <slot />
+
+    <footer class="grid grid-cols-[1fr_1fr] gap-[5mm] screen:*:min-w-0 mobile:grid-cols-1">
+      <TaskCard kind="class" time={classTime}><slot name="in-class" /></TaskCard>
+      <TaskCard kind="home"><slot name="homework" /></TaskCard>
+    </footer>
+
+    <PageFootnote left={footnoteLeft} right={footnoteRight} />
+  </main>
+</BaseLayout>

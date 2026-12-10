@@ -12,3 +12,6 @@ export { default as BrushBox } from './BrushBox.astro';
 export { default as BrushItem } from './BrushItem.astro';
 export { default as HeadGuide } from './HeadGuide.astro';
 export { default as SkeletonGuide } from './SkeletonGuide.astro';
+export { default as Kbd } from './Kbd.astro';
+export { default as Steps } from './Steps.astro';
+export { default as StepRow } from './StepRow.astro';

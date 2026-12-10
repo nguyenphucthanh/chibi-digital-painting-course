@@ -1,6 +1,6 @@
 ---
 import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
-import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard } from '../../components/lesson';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, StepRow } from '../../components/lesson';
 
 const l2 = {
   course: 'Chibi Drawing Level 2',
@@ -19,8 +19,7 @@ const l2 = {
   goal="Làm chủ phân cấp độ dày nét (weight hierarchy) khi đi line art; vận dụng Line of action và Squash & Stretch để cường điệu tư thế và biểu cảm cơ thể."
 >
   <Fragment slot="visual">
-    <div class="header-visual">
-      <svg viewBox="0 0 100 100" width="96" height="96" fill="none" role="img" aria-label="Line of action và phân cấp nét">
+          <svg viewBox="0 0 100 100" width="96" height="96" fill="none" role="img" aria-label="Line of action và phân cấp nét">
         <path d="M22 14 C72 28 74 68 28 88" stroke="#FF8A65" stroke-width="2.4" stroke-dasharray="4 3" stroke-linecap="round" />
         <path d="M24 83 L28 88 L35 85" stroke="#FF8A65" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
         <ellipse cx="46" cy="30" rx="15" ry="18" transform="rotate(-14 46 30)" fill="#FFF3EE" stroke="#2B2D42" stroke-width="3" />
@@ -28,11 +27,10 @@ const l2 = {
         <path d="M51 47 C60 58 58 72 44 82" stroke="#2B2D42" stroke-width="2.8" stroke-linecap="round" />
         <path d="M52 54 L72 42 M54 58 L30 58" stroke="#3B82A6" stroke-width="2" stroke-linecap="round" />
       </svg>
-    </div>
   </Fragment>
 
   <SubBlock title="Tiết 2a: Line art – Phân cấp độ dày nét (Weight Hierarchy)">
-    <div class="step-row">
+    <StepRow>
       <BulletList>
         <li><strong>Nét đậm</strong>: viền ngoài nhân vật (silhouette), <strong>chỗ hai khối chồng lên nhau (overlap)</strong>, điểm giao chữ T và vùng khuất sáng (dưới cằm, nếp sâu).</li>
         <li><strong>Nét vừa</strong>: đường chia khối chính (mảng tóc lớn, cổ áo, tay áo).</li>
@@ -56,11 +54,11 @@ const l2 = {
           <text x="174" y="82" text-anchor="middle" fill="#D85C37" font-family="Be Vietnam Pro, sans-serif" font-size="8" font-weight="700">Nhấn đậm gầm &amp; giao nét</text>
         </svg>
       </VisualBox>
-    </div>
+    </StepRow>
   </SubBlock>
 
   <SubBlock title="Tiết 2b: Line of Action (Đường chuyển động)">
-    <div class="step-row">
+    <StepRow>
       <BulletList>
         <li>Là <strong>1 đường cong tưởng tượng duy nhất</strong> chạy xuyên từ đầu qua cột sống xuống chân, quyết định năng lượng của cả tư thế.</li>
         <li>Ưu tiên đường cong <strong>chữ C</strong> (mạnh mẽ, dứt khoát) hoặc <strong>chữ S</strong> (mềm mại, uyển chuyển); tránh trục thẳng đứng đơ cứng.</li>
@@ -85,11 +83,11 @@ const l2 = {
           <text x="192" y="83" text-anchor="middle" fill="#2A9D8F" font-family="Be Vietnam Pro, sans-serif" font-size="8" font-weight="700">Chữ S</text>
         </svg>
       </VisualBox>
-    </div>
+    </StepRow>
   </SubBlock>
 
   <SubBlock title="Tiết 2c: Squash and Stretch (Nén &amp; Giãn – cường điệu biểu cảm)">
-    <div class="step-row">
+    <StepRow>
       <BulletList>
         <li><strong>Squash (Nén)</strong>: khối đầu hoặc cơ thể <strong>bẹt ngang, thấp xuống</strong> khi tiếp đất, co lấy đà, cười tít mắt hoặc nhăn nhó giận dữ.</li>
         <li><strong>Stretch (Giãn)</strong>: khối <strong>kéo dài, thon lại</strong> khi bật nhảy, vươn người hoặc ngạc nhiên há hốc miệng.</li>
@@ -115,7 +113,7 @@ const l2 = {
           <text x="192" y="82" text-anchor="middle" fill="#2A9D8F" font-family="Be Vietnam Pro, sans-serif" font-size="8" font-weight="700">Stretch (Giãn)</text>
         </svg>
       </VisualBox>
-    </div>
+    </StepRow>
   </SubBlock>
 
   <CompareGrid>

@@ -4,11 +4,11 @@ import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, SkeletonGuid
 ---
 
 <ChibiLessonLayout session={3} n={3} title="Đắp thịt" goal="Chuyển từ khung xương thành cơ thể chibi hoàn chỉnh: tay chân có khối thay vì là đường thẳng." sessionTitle="Khung xương, tỉ lệ, khối cơ thể, đắp thịt">
-  <Fragment slot="visual"><div class="header-visual"><SkeletonGuide view="front" flesh size={90} /></div></Fragment>
+  <Fragment slot="visual"><SkeletonGuide view="front" flesh size={90} /></Fragment>
 
     <SubBlock title="Từ khung xương đến cơ thể">
       <VisualBox label="Trước và sau khi đắp thịt">
-        <div style="display:flex;justify-content:space-around;align-items:flex-end"><SkeletonGuide view="front" size={120} /><SkeletonGuide view="front" flesh size={120} /></div>
+        <div class="flex items-end justify-around"><SkeletonGuide view="front" size={120} /><SkeletonGuide view="front" flesh size={120} /></div>
         <Fragment slot="caption">Khung xương • Đã đắp thịt</Fragment>
       </VisualBox>
       <BulletList>
@@ -19,7 +19,7 @@ import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, SkeletonGuid
     </SubBlock>
     <SubBlock title="Đắp thịt ở 3 góc">
       <VisualBox label="Ba góc đã đắp thịt">
-        <div style="display:flex;justify-content:space-around;align-items:flex-end"><SkeletonGuide view="front" flesh size={100} /><SkeletonGuide view="three-quarter" flesh size={100} /><SkeletonGuide view="half" flesh size={100} /></div>
+        <div class="flex items-end justify-around"><SkeletonGuide view="front" flesh size={100} /><SkeletonGuide view="three-quarter" flesh size={100} /><SkeletonGuide view="half" flesh size={100} /></div>
         <Fragment slot="caption">Góc thẳng • Góc 3/4 • Góc 1/2</Fragment>
       </VisualBox>
     </SubBlock>

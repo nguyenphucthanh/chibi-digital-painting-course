@@ -1,6 +1,6 @@
 ---
 import LessonLayout from '../../layouts/LessonLayout.astro';
-import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem } from '../../components/lesson';
+import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem, Kbd } from '../../components/lesson';
 ---
 
 <LessonLayout n={17}
@@ -10,8 +10,7 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
   brush={"Studio Pen • Soft Brush"}
 >
   <Fragment slot="visual">
-    <div class="header-visual" aria-label="Minh họa mắt chibi có highlight và má hồng">
-                <svg viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <svg role="img" aria-label="Minh họa mắt chibi có highlight và má hồng" viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <!-- Nền má mềm -->
                   <circle cx="55" cy="58" r="36" fill="#FFF3E8" stroke="#D5C6EE" stroke-width="2" />
                   <!-- Má hồng pastel dưới mắt -->
@@ -31,7 +30,6 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
                   <path d="M88 18 L90.5 23.5 L96 26 L90.5 28.5 L88 34 L85.5 28.5 L80 26 L85.5 23.5 Z" fill="#9575CD" />
                   <path d="M22 20 L23.5 23.5 L27 25 L23.5 26.5 L22 30 L20.5 26.5 L17 25 L20.5 23.5 Z" fill="#F4A261" />
                 </svg>
-              </div>
   </Fragment>
 
   <Fragment slot="art">
@@ -43,7 +41,7 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
     
     <VisualBox label={"Trước & Sau khi thêm Highlight + Má hồng"}>
       <ExampleRow>
-                    <img src="/assets/tiet-17-spec-1.png" alt="Minh họa trước và sau khi thêm highlight và má hồng" style="max-width: 100%; height: auto;">
+                    <img src="/assets/tiet-17-spec-1.png" alt="Minh họa trước và sau khi thêm highlight và má hồng" class="h-auto max-w-full">
       </ExampleRow>
       <Fragment slot="caption">2 chấm sáng trong mắt + má hồng dưới mắt + vòng sáng tóc = Gương mặt có hồn</Fragment>
     </VisualBox>
@@ -85,11 +83,11 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
 
   <Fragment slot="tool">
     <SubBlock title={"1. Tạo Layer Highlight phát sáng"}>
-      <CanvasPill>            Tạo Layer mới → chạm chữ <span class="kbd">N</span> đổi chế độ hòa trộn sang <span class="kbd">Add</span> hoặc <span class="kbd">Screen</span> (<strong>Opacity 40–60%</strong>).</CanvasPill>
+      <CanvasPill>            Tạo Layer mới → chạm chữ <Kbd>N</Kbd> đổi chế độ hòa trộn sang <Kbd>Add</Kbd> hoặc <Kbd>Screen</Kbd> (<strong>Opacity 40–60%</strong>).</CanvasPill>
     </SubBlock>
     
     <SubBlock title={"2. Phủ má hồng mềm bằng Soft Brush"}>
-      <CanvasPill>            Dùng <span class="kbd">Soft Brush</span> với <strong>lực nhấn nhẹ duy nhất</strong> cho phần má hồng sát dưới mắt (không lạm dụng Soft Brush để đổ bóng).</CanvasPill>
+      <CanvasPill>            Dùng <Kbd>Soft Brush</Kbd> với <strong>lực nhấn nhẹ duy nhất</strong> cho phần má hồng sát dưới mắt (không lạm dụng Soft Brush để đổ bóng).</CanvasPill>
     </SubBlock>
     
     <SubBlock title={"3. Phân công Layer &amp; Cọ rõ ràng"}>

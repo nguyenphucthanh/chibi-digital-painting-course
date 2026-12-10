@@ -1,6 +1,6 @@
 ---
 import LessonLayout from '../../layouts/LessonLayout.astro';
-import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, BrushBox, BrushItem } from '../../components/lesson';
+import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, BrushBox, BrushItem, Kbd } from '../../components/lesson';
 ---
 
 <LessonLayout n={27}
@@ -9,8 +9,7 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
   brush={"Studio Pen • Soft Brush • Tẩy (Monoline)"}
 >
   <Fragment slot="visual">
-    <div class="header-visual" aria-label="Minh họa hướng sáng kể chuyện và Rim Light">
-      <svg viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg role="img" aria-label="Minh họa hướng sáng kể chuyện và Rim Light" viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
         <rect x="10" y="10" width="90" height="90" rx="18" fill="#263238" />
         <!-- Quầng sáng ngược phía sau -->
         <circle cx="55" cy="52" r="30" fill="#F4B942" opacity="0.28" />
@@ -26,7 +25,6 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
         <line x1="25" y1="26" x2="31" y2="31" stroke="#F4B942" stroke-width="2.2" stroke-linecap="round" />
         <line x1="85" y1="26" x2="79" y2="31" stroke="#F4B942" stroke-width="2.2" stroke-linecap="round" />
       </svg>
-    </div>
   </Fragment>
 
   <Fragment slot="art">
@@ -38,7 +36,7 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
 
     <VisualBox label={"4 Hướng sáng kinh điển kể chuyện trên nhân vật Chibi"}>
       <ExampleRow>
-        <img src="/assets/tiet-27-spec-1.png" alt="4 hướng sáng kinh điển kể chuyện trên nhân vật Chibi: Chéo 3/4, Từ trên, Ngược sáng, Từ dưới" style="max-width: 100%; height: auto;" />
+        <img src="/assets/tiet-27-spec-1.png" alt="4 hướng sáng kinh điển kể chuyện trên nhân vật Chibi: Chéo 3/4, Từ trên, Ngược sáng, Từ dưới" class="h-auto max-w-full" />
       </ExampleRow>
       <Fragment slot="caption">Chỉ cần đổi vị trí nguồn sáng, cùng 1 biểu cảm nhân vật sẽ kể ra 4 câu chuyện hoàn toàn khác</Fragment>
     </VisualBox>
@@ -69,15 +67,15 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
 
   <Fragment slot="tool">
     <SubBlock title={"1. Thử nhanh 3 hướng sáng trên 1 Canvas"}>
-      <CanvasPill>Gom nhân vật (nền xám trung tính) vào 1 <span class="kbd">Group</span> → vuốt trái chọn <span class="kbd">Duplicate</span> tạo 3 khung cạnh nhau để thử 3 hướng đèn.</CanvasPill>
+      <CanvasPill>Gom nhân vật (nền xám trung tính) vào 1 <Kbd>Group</Kbd> → vuốt trái chọn <Kbd>Duplicate</Kbd> tạo 3 khung cạnh nhau để thử 3 hướng đèn.</CanvasPill>
     </SubBlock>
 
     <SubBlock title={"2. Dựng ánh sáng Key Light & Rim Light"}>
-      <CanvasPill>Tạo Layer <span class="kbd">Clipping Mask</span> → dùng <span class="kbd">Soft Brush</span> cỡ lớn tạo quầng sáng <strong>Key Light</strong>, dùng <span class="kbd">Studio Pen</span> hoặc <span class="kbd">Tẩy</span> cắt viền <strong>Rim Light</strong> sắc nét.</CanvasPill>
+      <CanvasPill>Tạo Layer <Kbd>Clipping Mask</Kbd> → dùng <Kbd>Soft Brush</Kbd> cỡ lớn tạo quầng sáng <strong>Key Light</strong>, dùng <Kbd>Studio Pen</Kbd> hoặc <Kbd>Tẩy</Kbd> cắt viền <strong>Rim Light</strong> sắc nét.</CanvasPill>
     </SubBlock>
 
     <SubBlock title={"3. Tăng độ kịch tính bằng Curves"}>
-      <CanvasPill>Mở <span class="kbd">Adjustments</span> → <span class="kbd">Curves</span> → kéo nhẹ đường cong hình <strong>chữ S</strong> (nhấn tối vùng tối, đẩy sáng vùng sáng) cho tranh sâu hơn.</CanvasPill>
+      <CanvasPill>Mở <Kbd>Adjustments</Kbd> → <Kbd>Curves</Kbd> → kéo nhẹ đường cong hình <strong>chữ S</strong> (nhấn tối vùng tối, đẩy sáng vùng sáng) cho tranh sâu hơn.</CanvasPill>
     </SubBlock>
 
     <SubBlock title={"4. Bộ 3 nguồn sáng tiêu chuẩn (3-Point Light)"}>

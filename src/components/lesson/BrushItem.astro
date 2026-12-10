@@ -4,27 +4,7 @@ interface Props {
 }
 ---
 
-<li><span class="brush-name" set:html={Astro.props.name} /><span class="brush-role"><slot /></span></li>
-
-<style is:global>
-  .brush-list li {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    font-size: 0.6875rem;
-    padding: 4px 8px;
-    background-color: #FFFFFF;
-    border-radius: 6px;
-    border: 1px solid color-mix(in srgb, var(--primary-border) 55%, #fff);
-  }
-
-  .brush-name {
-    font-weight: 700;
-    color: var(--primary);
-  }
-
-  .brush-role {
-    color: var(--text-muted);
-    font-size: 0.6562rem;
-  }
-</style>
+<li class="flex items-center justify-between rounded-[6px] border border-[color-mix(in_srgb,var(--primary-border)_55%,#fff)] bg-white px-2 py-1 text-[0.6875rem]">
+  <span class="font-bold text-primary" set:html={Astro.props.name} />
+  <span class="text-[0.6562rem] text-muted"><slot /></span>
+</li>

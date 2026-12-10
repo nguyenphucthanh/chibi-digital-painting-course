@@ -11,24 +11,26 @@ interface Props {
 const { badge, session, n, title, duration, level, goal } = Astro.props;
 ---
 
-<header class="header-card">
-  <div class="header-left">
-    <div class="badge-row">
-      <span class="badge-course">{badge}</span>
-      <span class="badge-lesson">BUỔI {session} • TIẾT {n}</span>
+<header
+  class="flex items-center justify-between gap-3.5 rounded-lg border-[1.5px] border-primary-border bg-[linear-gradient(135deg,var(--primary-light)_0%,var(--paper-bg)_100%)] px-4.5 py-3.5 mobile:flex-col-reverse mobile:items-stretch"
+>
+  <div class="flex-1">
+    <div class="mb-1.5 flex flex-wrap items-center gap-2">
+      <span class="rounded-full border border-primary-border bg-white px-2.5 py-[3px] text-[0.625rem] font-bold tracking-[0.6px] text-primary uppercase">{badge}</span>
+      <span class="rounded-full bg-primary px-[11px] py-[3px] font-heading text-[0.6875rem] font-bold text-white">BUỔI {session} • TIẾT {n}</span>
     </div>
 
-    <h1 class="lesson-title">{title}</h1>
+    <h1 class="mb-1.5 font-heading text-[1.375rem] leading-[1.2] font-bold text-ink">{title}</h1>
 
-    <div class="meta-row">
-      <span class="meta-item">
+    <div class="mb-[9px] flex items-center gap-3.5 text-[0.7188rem] font-medium text-muted">
+      <span class="inline-flex items-center gap-[5px]">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
           <circle cx="12" cy="12" r="10"></circle>
           <polyline points="12 6 12 12 16 14"></polyline>
         </svg>
         Thời lượng: <strong>{duration}</strong>
       </span>
-      <span class="meta-item">
+      <span class="inline-flex items-center gap-[5px]">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
           <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
           <circle cx="12" cy="7" r="4"></circle>
@@ -37,112 +39,15 @@ const { badge, session, n, title, duration, level, goal } = Astro.props;
       </span>
     </div>
 
-    <div class="objective-box">
-      <strong>Mục tiêu cốt lõi:</strong> {goal}
+    <div class="rounded-[6px_10px_10px_6px] border-l-4 border-accent bg-white px-3 py-[7px] text-[0.7188rem] leading-[1.45] text-ink shadow-[0_2px_6px_rgba(43,45,66,0.04)]">
+      <strong class="font-bold text-primary">Mục tiêu cốt lõi:</strong> {goal}
     </div>
   </div>
 
-  <!-- Per-lesson illustration (full .header-visual div) -->
-  <slot name="visual" />
+  <!-- Per-lesson illustration; the dashed frame is drawn here so pages only supply the artwork. -->
+  {Astro.slots.has('visual') && (
+    <div class="flex size-29 shrink-0 items-center justify-center rounded-md border-[1.5px] border-dashed border-primary-border bg-white p-1.5 mobile:self-center">
+      <slot name="visual" />
+    </div>
+  )}
 </header>
-
-<style is:global>
-  .header-left {
-    flex: 1;
-  }
-
-  .badge-row {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-bottom: 6px;
-  }
-
-  .meta-row {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    font-size: 0.7188rem;
-    font-weight: 500;
-    color: var(--text-muted);
-    margin-bottom: 9px;
-  }
-
-  .meta-item {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-  }
-
-  .header-card {
-    background: linear-gradient(135deg, var(--primary-light) 0%, var(--paper-bg) 100%);
-    border: 1.5px solid var(--primary-border);
-    border-radius: var(--radius-lg);
-    padding: 14px 18px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 14px;
-  }
-
-  .badge-course {
-    font-size: 0.625rem;
-    font-weight: 700;
-    letter-spacing: 0.6px;
-    text-transform: uppercase;
-    color: var(--primary);
-    background-color: #FFFFFF;
-    border: 1px solid var(--primary-border);
-    padding: 3px 10px;
-    border-radius: 999px;
-  }
-
-  .badge-lesson {
-    font-family: var(--font-heading);
-    font-size: 0.6875rem;
-    font-weight: 700;
-    color: #FFFFFF;
-    background-color: var(--primary);
-    padding: 3px 11px;
-    border-radius: 999px;
-  }
-
-  .lesson-title {
-    font-family: var(--font-heading);
-    font-size: 1.375rem;
-    font-weight: 700;
-    color: var(--text-main);
-    line-height: 1.2;
-    margin-bottom: 6px;
-  }
-
-  .objective-box {
-    background-color: #FFFFFF;
-    border-left: 4px solid var(--accent);
-    border-radius: 6px 10px 10px 6px;
-    padding: 7px 12px;
-    font-size: 0.7188rem;
-    line-height: 1.45;
-    color: var(--text-main);
-    box-shadow: 0 2px 6px rgba(43, 45, 66, 0.04);
-  }
-
-  .objective-box strong {
-    color: var(--primary);
-    font-weight: 700;
-  }
-
-  .header-visual {
-    width: 116px;
-    height: 116px;
-    flex-shrink: 0;
-    background-color: #FFFFFF;
-    border: 1.5px dashed var(--primary-border);
-    border-radius: var(--radius-md);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 6px;
-  }
-</style>

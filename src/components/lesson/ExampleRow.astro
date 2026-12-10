@@ -1,14 +1,1 @@
-<div class="example-row" style={Astro.props.style}><slot /></div>
-
-<style is:global>
-  .example-row {
-    background-color: #FFFFFF;
-    border-radius: var(--radius-sm);
-    padding: 8px 10px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 6px;
-    border: 1px solid color-mix(in srgb, var(--accent-peach) 30%, transparent);
-  }
-</style>
+<div class="flex items-center justify-between gap-1.5 rounded-sm border border-[color-mix(in_srgb,var(--accent-peach)_30%,transparent)] bg-white px-2.5 py-2" style={Astro.props.style}><slot /></div>

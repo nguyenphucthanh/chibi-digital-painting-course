@@ -1,6 +1,6 @@
 ---
 import LessonLayout from '../../layouts/LessonLayout.astro';
-import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, BrushBox, BrushItem } from '../../components/lesson';
+import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, BrushBox, BrushItem, Kbd } from '../../components/lesson';
 ---
 
 <LessonLayout n={25}
@@ -9,8 +9,7 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
   brush={"Studio Pen • Soft Brush"}
 >
   <Fragment slot="visual">
-    <div class="header-visual" aria-label="Minh họa thang 5 sắc độ Value Scale">
-      <svg viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg role="img" aria-label="Minh họa thang 5 sắc độ Value Scale" viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
         <!-- 5 thanh sắc độ xếp quạt/bậc thang -->
         <rect x="13" y="20" width="15" height="54" rx="5" fill="#F1F4F7" stroke="#CFD8DC" stroke-width="1.4" />
         <rect x="30" y="20" width="15" height="54" rx="5" fill="#C6D0D8" stroke="#FFFFFF" stroke-width="1.2" />
@@ -23,7 +22,6 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
         <rect x="20" y="81" width="70" height="17" rx="8.5" fill="#455A64" />
         <text x="55" y="92.5" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">VALUE 1–5</text>
       </svg>
-    </div>
   </Fragment>
 
   <Fragment slot="art">
@@ -125,15 +123,15 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
 
   <Fragment slot="tool">
     <SubBlock title={"1. Tạo bảng màu Thang 5 sắc độ chuẩn"}>
-      <CanvasPill>Mở <span class="kbd">Color Panel</span> → tab <span class="kbd">Classic</span> → kéo Saturation về <strong>0%</strong>, lưu 5 ô Brightness: <strong>90% – 75% – 55% – 35% – 15%</strong> vào <span class="kbd">Palettes</span>.</CanvasPill>
+      <CanvasPill>Mở <Kbd>Color Panel</Kbd> → tab <Kbd>Classic</Kbd> → kéo Saturation về <strong>0%</strong>, lưu 5 ô Brightness: <strong>90% – 75% – 55% – 35% – 15%</strong> vào <Kbd>Palettes</Kbd>.</CanvasPill>
     </SubBlock>
 
     <SubBlock title={"2. Bật khung thu nhỏ soi tổng thể (Squint Test)"}>
-      <CanvasPill>Mở <span class="kbd">Actions</span> → <span class="kbd">Canvas</span> → bật <span class="kbd">Reference</span> (tab <strong>Canvas</strong>), thu nhỏ đặt góc màn hình để soi mảng sáng tối theo thời gian thực.</CanvasPill>
+      <CanvasPill>Mở <Kbd>Actions</Kbd> → <Kbd>Canvas</Kbd> → bật <Kbd>Reference</Kbd> (tab <strong>Canvas</strong>), thu nhỏ đặt góc màn hình để soi mảng sáng tối theo thời gian thực.</CanvasPill>
     </SubBlock>
 
     <SubBlock title={"3. Cân lại sắc độ từng mảng tức thì"}>
-      <CanvasPill>Chọn Layer cần chỉnh → <span class="kbd">Adjustments</span> → <span class="kbd">Hue, Saturation, Brightness</span> → kéo thanh <strong>Brightness</strong> để tách nhân vật khỏi nền.</CanvasPill>
+      <CanvasPill>Chọn Layer cần chỉnh → <Kbd>Adjustments</Kbd> → <Kbd>Hue, Saturation, Brightness</Kbd> → kéo thanh <strong>Brightness</strong> để tách nhân vật khỏi nền.</CanvasPill>
     </SubBlock>
 
     <SubBlock title={"4. Phân bổ nhanh 5 bậc sắc độ trong tranh"}>

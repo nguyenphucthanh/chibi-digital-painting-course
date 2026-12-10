@@ -6,30 +6,9 @@ interface Props {
 const { brush, label = 'Cọ dùng hôm nay:' } = Astro.props;
 ---
 
-<div class="today-brush-badge">
+<div
+  class="mt-auto flex items-center justify-between gap-2 rounded-md bg-[linear-gradient(135deg,var(--primary),var(--primary-dark))] px-[13px] py-[9px] text-[0.7375rem] text-white"
+>
   <span>{label}</span>
-  <strong>{brush}</strong>
+  <strong class="rounded-full bg-white/20 px-[9px] py-0.5 font-heading text-[0.8125rem]">{brush}</strong>
 </div>
-
-<style is:global>
-  .today-brush-badge {
-    margin-top: auto;
-    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
-    color: #FFFFFF;
-    border-radius: var(--radius-md);
-    padding: 9px 13px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-    font-size: 0.7375rem;
-  }
-
-  .today-brush-badge strong {
-    font-family: var(--font-heading);
-    font-size: 0.8125rem;
-    background-color: rgba(255, 255, 255, 0.2);
-    padding: 2px 9px;
-    border-radius: 999px;
-  }
-</style>

@@ -4,25 +4,10 @@ interface Props {
 }
 ---
 
-<div class="sub-block">
-  <div class="sub-title" set:html={Astro.props.title} />
+<!-- Plain stack by default; becomes a white card inside the single-column layout (`group/body`). -->
+<div
+  class="flex flex-col gap-1.5 group-data-[layout=single]/body:rounded-lg group-data-[layout=single]/body:border-[1.5px] group-data-[layout=single]/body:border-primary-border group-data-[layout=single]/body:bg-white group-data-[layout=single]/body:px-[15px] group-data-[layout=single]/body:py-3"
+>
+  <div class="flex items-center gap-1.5 font-heading text-[0.75rem] font-bold text-primary" set:html={Astro.props.title} />
   <slot />
 </div>
-
-<style is:global>
-  .sub-block {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-  }
-
-  .sub-title {
-    font-family: var(--font-heading);
-    font-size: 0.75rem;
-    font-weight: 700;
-    color: var(--primary);
-    display: flex;
-    align-items: center;
-    gap: 6px;
-  }
-</style>

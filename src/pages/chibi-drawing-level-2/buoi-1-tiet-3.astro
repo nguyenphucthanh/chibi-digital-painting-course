@@ -1,6 +1,6 @@
 ---
 import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
-import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard } from '../../components/lesson';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, Steps } from '../../components/lesson';
 
 const l2 = {
   course: 'Chibi Drawing Level 2',
@@ -19,8 +19,7 @@ const l2 = {
   goal="Hiểu nguyên lý rút ngắn phối cảnh ở mức độ đơn giản nhất; vẽ được cánh tay / bàn tay đưa thẳng ra phía trước đúng cảm giác gần – xa."
 >
   <Fragment slot="visual">
-    <div class="header-visual">
-      <svg viewBox="0 0 104 96" width="100" height="92" fill="none" role="img" aria-label="Vòng tròn chồng nhau tạo hiệu ứng foreshortening">
+          <svg viewBox="0 0 104 96" width="100" height="92" fill="none" role="img" aria-label="Vòng tròn chồng nhau tạo hiệu ứng foreshortening">
         <circle cx="28" cy="30" r="10" fill="#EBF5FA" stroke="#3B82A6" stroke-width="1.4" stroke-dasharray="3 2" />
         <circle cx="42" cy="40" r="14" fill="#EBF5FA" stroke="#3B82A6" stroke-width="1.8" />
         <circle cx="56" cy="52" r="18" fill="#FFF3EE" stroke="#2B2D42" stroke-width="2.2" />
@@ -29,7 +28,6 @@ const l2 = {
         <text x="20" y="16" fill="#3B82A6" font-family="Be Vietnam Pro, sans-serif" font-size="8" font-weight="700">Xa</text>
         <text x="72" y="93" fill="#D85C37" font-family="Be Vietnam Pro, sans-serif" font-size="8" font-weight="700">Gần</text>
       </svg>
-    </div>
   </Fragment>
 
   <SubBlock title="Foreshortening là gì? (mức độ đơn giản nhất)">
@@ -99,12 +97,12 @@ const l2 = {
         <text x="322" y="84" text-anchor="middle" fill="#2A9D8F" font-family="Be Vietnam Pro, sans-serif" font-size="8.5" font-weight="700">3. Bo nét &amp; nhấn đậm phần gần</text>
       </svg>
     </VisualBox>
-    <ol class="steps">
+    <Steps>
       <li>Xác định <strong>điểm vai</strong> (ở xa, nhỏ) và <strong>vị trí bàn tay</strong> đưa ra trước (ở gần, vẽ to rõ hơn bình thường).</li>
       <li>Xếp <strong>3–4 vòng tròn / khối trụ chồng đè lên nhau</strong> nối từ vai ra bàn tay, kích thước <strong>tăng dần</strong> về phía người xem.</li>
       <li>Chốt <strong>đường chồng lớp (overlap)</strong>: bàn tay che cổ tay, cổ tay che cẳng tay, cẳng tay che bắp tay/vai.</li>
       <li>Bo thành tay áo, bàn tay chibi và áp dụng <strong>line weight</strong>: nhấn <strong>nét đậm ở bàn tay gần</strong>, mảnh dần về phía vai.</li>
-    </ol>
+    </Steps>
   </SubBlock>
 
   <CompareGrid>

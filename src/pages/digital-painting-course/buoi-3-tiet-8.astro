@@ -1,6 +1,6 @@
 ---
 import LessonLayout from '../../layouts/LessonLayout.astro';
-import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem } from '../../components/lesson';
+import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem, Kbd } from '../../components/lesson';
 ---
 
 <LessonLayout n={8}
@@ -8,8 +8,7 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
   brush={"6B Pencil"}
 >
   <Fragment slot="visual">
-    <div class="header-visual" aria-label="Minh họa trang phục và nếp gấp chữ V, Y">
-                <svg viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <svg role="img" aria-label="Minh họa trang phục và nếp gấp chữ V, Y" viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <!-- Khung cơ thể mờ nét đứt bên trong -->
                   <rect x="40" y="24" width="30" height="58" rx="14" stroke="#C5CBE9" stroke-width="2" stroke-dasharray="3 3" />
                   <!-- Áo váy rộng hơn khung tạo độ dày vải -->
@@ -25,7 +24,6 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
                   <!-- Ngôi sao trang trí -->
                   <path d="M90 22 L92 26 L96 28 L92 30 L90 34 L88 30 L84 28 L88 26 Z" fill="#7986CB" />
                 </svg>
-              </div>
   </Fragment>
 
   <Fragment slot="art">
@@ -35,7 +33,7 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
     </BulletList>
     
     <VisualBox label={"Minh họa nếp gấp chữ V & chữ Y"}>
-      <img src="/assets/tiet-8-spec-1.png" alt="Ống tay áo gấp khuỷu" style="max-width: 100%; height: auto;">
+      <img src="/assets/tiet-8-spec-1.png" alt="Ống tay áo gấp khuỷu" class="h-auto max-w-full">
       <Fragment slot="caption">Ít nét nhưng đặt đúng điểm gập sẽ giúp vải mềm tự nhiên</Fragment>
     </VisualBox>
     
@@ -62,11 +60,11 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
 
   <Fragment slot="tool">
     <SubBlock title={"1. Làm mờ khung cơ thể (Opacity)"}>
-      <CanvasPill>            Chạm chữ <span class="kbd">N</span> trên Layer khung cơ thể → kéo thanh <strong>Opacity xuống 20–30%</strong>.</CanvasPill>
+      <CanvasPill>            Chạm chữ <Kbd>N</Kbd> trên Layer khung cơ thể → kéo thanh <strong>Opacity xuống 20–30%</strong>.</CanvasPill>
     </SubBlock>
     
     <SubBlock title={"2. Tách Layer thiết kế trang phục"}>
-      <CanvasPill>            Bấm dấu <span class="kbd">+</span> tạo <strong>Layer mới bên trên</strong> để vẽ quần áo mà không làm hỏng khung người bên dưới.</CanvasPill>
+      <CanvasPill>            Bấm dấu <Kbd>+</Kbd> tạo <strong>Layer mới bên trên</strong> để vẽ quần áo mà không làm hỏng khung người bên dưới.</CanvasPill>
     </SubBlock>
     
     <SubBlock title={"3. Sơ đồ thứ tự Layer chuẩn"}>

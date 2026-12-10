@@ -1,6 +1,6 @@
 ---
 import LessonLayout from '../../layouts/LessonLayout.astro';
-import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem } from '../../components/lesson';
+import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem, Kbd } from '../../components/lesson';
 ---
 
 <LessonLayout n={11}
@@ -10,8 +10,7 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
   brush={"Technical Pen • Monoline"}
 >
   <Fragment slot="visual">
-    <div class="header-visual" aria-label="Minh họa độ dày mỏng của nét Line Weight">
-                <svg viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <svg role="img" aria-label="Minh họa độ dày mỏng của nét Line Weight" viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <circle cx="55" cy="55" r="44" fill="#FFF0F5" />
                   <!-- 3 đường biểu diễn độ dày tăng dần -->
                   <path d="M22 30 Q55 18 88 30" stroke="#F06292" stroke-width="1.5" stroke-linecap="round" />
@@ -20,7 +19,6 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
                   <!-- Điểm nhấn sáng -->
                   <circle cx="84" cy="22" r="4" fill="#FFF7DE" stroke="#F4A261" stroke-width="1.8" />
                 </svg>
-              </div>
   </Fragment>
 
   <Fragment slot="art">
@@ -31,7 +29,7 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
     
     <VisualBox label={"Minh họa độ dày nét & Góc giao chữ T"}>
       <ExampleRow>
-                    <img src="/assets/tiet-11-spec-1.png" alt="Minh họa độ dày nét &amp; Góc giao chữ T" style="max-width: 100%; height: auto;">
+                    <img src="/assets/tiet-11-spec-1.png" alt="Minh họa độ dày nét &amp; Góc giao chữ T" class="h-auto max-w-full">
       </ExampleRow>
       <ExampleRow>
                     <svg viewBox="0 0 270 68" width="100%" height="62" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -80,9 +78,9 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
 
   <Fragment slot="tool">
     <SubBlock title={"1. Cách 1: Dùng lực nhấn Apple Pencil"}>
-      <CanvasPill>            Chọn cọ <span class="kbd">Technical Pen</span> — điều chỉnh lực tay trực tiếp: <strong>nhấn nhẹ = nét mảnh</strong>, <strong>nhấn mạnh = nét dày</strong>.</CanvasPill>
-      <div class="brush-box">
-                  <svg viewBox="0 0 260 56" width="100%" height="52" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <CanvasPill>            Chọn cọ <Kbd>Technical Pen</Kbd> — điều chỉnh lực tay trực tiếp: <strong>nhấn nhẹ = nét mảnh</strong>, <strong>nhấn mạnh = nét dày</strong>.</CanvasPill>
+      <BrushBox>
+                  <Fragment slot="visual"><svg viewBox="0 0 260 56" width="100%" height="52" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <rect x="2" y="2" width="256" height="52" rx="8" fill="#FFFFFF" stroke="#F8BBD0" stroke-width="1.2"></rect>
                     
                     <path d="M20 30 C75 29, 110 22, 132 22 C154 22, 185 29, 240 30 C185 31, 154 38, 132 38 C110 38, 75 31, 20 30 Z" fill="#F06292"></path>
@@ -90,12 +88,12 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
                     <text x="108" y="15" font-family="Be Vietnam Pro, sans-serif" font-size="9" font-weight="700" fill="#E0487B">Nhấn mạnh</text>
                     <text x="206" y="16" font-family="Be Vietnam Pro, sans-serif" font-size="8.8" fill="#5C6274">Nhấc nhẹ</text>
                     <text x="72" y="48" font-family="Be Vietnam Pro, sans-serif" font-size="8.5" fill="#5C6274">Tạo nét thanh – đậm tự nhiên trong 1 lần kéo</text>
-                  </svg>
-                </div>
+                  </svg></Fragment>
+                </BrushBox>
     </SubBlock>
     
     <SubBlock title={"2. Cách 2: Tô đè thủ công với Monoline"}>
-      <CanvasPill>            Nếu không dùng Apple Pencil, dùng cọ <span class="kbd">Monoline</span> đi khung đều trước, rồi <strong>tô đè thêm</strong> vào các góc giao chữ T và vùng khuất sáng.</CanvasPill>
+      <CanvasPill>            Nếu không dùng Apple Pencil, dùng cọ <Kbd>Monoline</Kbd> đi khung đều trước, rồi <strong>tô đè thêm</strong> vào các góc giao chữ T và vùng khuất sáng.</CanvasPill>
     </SubBlock>
     
     <SubBlock title={"3. Bản đồ nhấn đậm cho nhân vật Chibi"}>

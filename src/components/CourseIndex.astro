@@ -1,5 +1,7 @@
 ---
-import '../styles/index.css';
+import IndexLayout from '../layouts/IndexLayout.astro';
+import BackLink from './BackLink.astro';
+import IndexCard from './IndexCard.astro';
 
 interface Lesson { n: number; href: string; title: string; goal: string; duration: string; tags?: string[] }
 interface Session { n: number; title: string; accent: string; note?: string; lessons: Lesson[] }
@@ -19,79 +21,69 @@ const { pageTitle, title, badge, meta, stats, kitLabel, kit = [], sessions, foot
 const pad = (n: number) => String(n).padStart(2, '0');
 ---
 
-<!doctype html>
-<html lang="vi">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{pageTitle}</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Quicksand:wght@600;700&display=swap" rel="stylesheet" />
-  </head>
-  <body class="index-page">
-    <div class="container">
-      <a class="back-home" href={back} aria-label="Về trang chủ">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
-        <span>Trang chủ</span>
-      </a>
+<IndexLayout title={pageTitle}>
+  <BackLink href={back} label="Trang chủ" aria="Về trang chủ" class="self-start" />
 
-      <header class="hero">
-        <div class="hero-content">
-          <div class="hero-badge">{badge}</div>
-          <h1>{title}</h1>
-          <div class="hero-meta">
-            {meta.map((m) => <span>{m.label}: <strong>{m.value}</strong></span>)}
-          </div>
-          {kit.length > 0 && (
-            <div class="brush-kit">
-              <span class="brush-kit-label">{kitLabel}</span>
-              {kit.map((b) => <span class="brush-pill">{b}</span>)}
-            </div>
-          )}
+  <header
+    class="flex flex-wrap items-center justify-between gap-5 rounded-lg border-[1.5px] border-[#CFE3EE] bg-[linear-gradient(135deg,#FFFDF9_0%,#EBF5FA_100%)] px-8 py-7 shadow-[0_10px_30px_rgba(43,45,66,0.06)] max-[620px]:p-5"
+  >
+    <div class="min-w-[280px] flex-1">
+      <div class="mb-2.5 inline-flex items-center gap-2 rounded-full border border-[#BDE0EE] bg-white px-3 py-[5px] text-[0.7188rem] font-bold tracking-[0.6px] text-primary uppercase">{badge}</div>
+      <h1 class="mb-2.5 font-heading text-[clamp(1.5rem,3vw,2rem)] leading-[1.25] font-bold text-ink">{title}</h1>
+      <div class="mb-4 flex flex-wrap gap-x-[18px] gap-y-2.5 text-[0.8125rem] text-muted">
+        {meta.map((m) => <span>{m.label}: <strong class="text-ink">{m.value}</strong></span>)}
+      </div>
+      {kit.length > 0 && (
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="mr-1 text-[0.75rem] font-bold text-muted">{kitLabel}</span>
+          {kit.map((b) => <span class="rounded-full border border-[#CFE3EE] bg-white px-2.5 py-1 text-[0.75rem] font-semibold text-primary">{b}</span>)}
         </div>
-        <div class="hero-stats">
-          {stats.map((s) => <div class="stat-box"><div class="stat-num">{s.num}</div><div class="stat-label">{s.label}</div></div>)}
-        </div>
-      </header>
-
-      <nav class="session-nav" aria-label="Điều hướng nhanh theo buổi">
-        {sessions.map((s) => (
-          <a href={`#buoi-${s.n}`} style={`--dot-color: ${s.accent};`}><span class="nav-dot"></span>Buổi {s.n}</a>
-        ))}
-      </nav>
-
-      <main class="sessions-list">
-        {sessions.map((s) => (
-          <section class="session-block" id={`buoi-${s.n}`} style={`--accent: ${s.accent};`}>
-            <div class="session-header">
-              <div class="session-title-group">
-                <span class="session-badge">Buổi {s.n}</span>
-                <h2 class="session-title">{s.title}</h2>
-              </div>
-              <span class="session-count">Tiết {pad(s.lessons[0].n)} – {pad(s.lessons.at(-1)!.n)}{s.note && ` • ${s.note}`}</span>
-            </div>
-            <div class="lessons-grid">
-              {s.lessons.map((l) => (
-                <a class="lesson-card" href={l.href}>
-                  <div class="lesson-card-top">
-                    <span class="lesson-num">Tiết {pad(l.n)}</span>
-                    <span class="lesson-duration">{l.duration}</span>
-                  </div>
-                  <h3 class="lesson-name">{l.title}</h3>
-                  <p class="lesson-goal">{l.goal}</p>
-                  <div class="lesson-footer">
-                    <div class="lesson-brushes">{l.tags?.map((b) => <span class="brush-tag">{b}</span>)}</div>
-                    <span class="open-link">Mở giáo án →</span>
-                  </div>
-                </a>
-              ))}
-            </div>
-          </section>
-        ))}
-      </main>
-
-      <footer class="page-footer">{footer}</footer>
+      )}
     </div>
-  </body>
-</html>
+    <div class="grid min-w-[240px] grid-cols-3 gap-2.5 max-[620px]:w-full">
+      {stats.map((s) => (
+        <div class="rounded-md border border-[#D8E7F0] bg-white px-3.5 py-3 text-center">
+          <div class="font-heading text-[1.375rem] leading-[1.1] font-bold text-primary">{s.num}</div>
+          <div class="mt-[3px] text-[0.7188rem] text-muted">{s.label}</div>
+        </div>
+      ))}
+    </div>
+  </header>
+
+  <nav class="flex flex-wrap items-center gap-2" aria-label="Điều hướng nhanh theo buổi">
+    {sessions.map((s) => (
+      <a
+        href={`#buoi-${s.n}`}
+        style={`--dot-color: ${s.accent};`}
+        class="inline-flex items-center gap-[7px] rounded-full border-[1.5px] border-line bg-white px-[13px] py-1.5 font-heading text-[0.8125rem] font-bold text-ink no-underline transition duration-150 hover:-translate-y-px hover:border-(--dot-color) hover:shadow-[0_4px_12px_rgba(43,45,66,0.08)]"
+      >
+        <span class="size-[9px] shrink-0 rounded-full bg-(--dot-color)"></span>Buổi {s.n}
+      </a>
+    ))}
+  </nav>
+
+  <main class="flex flex-col gap-6">
+    {sessions.map((s) => (
+      <section
+        class="scroll-mt-5 rounded-lg border-[1.5px] border-t-[5px] border-line border-t-accent bg-paper px-[22px] pt-5 pb-[22px] shadow-[0_6px_20px_rgba(43,45,66,0.05)]"
+        id={`buoi-${s.n}`}
+        style={`--accent: ${s.accent};`}
+      >
+        <div class="mb-4 flex flex-wrap items-center justify-between gap-2.5 border-b-[1.5px] border-dashed border-[#E2E7EF] pb-3">
+          <div class="flex flex-wrap items-center gap-3">
+            <span class="rounded-full bg-accent px-3 py-1 font-heading text-[0.75rem] font-bold tracking-[0.4px] text-white uppercase">Buổi {s.n}</span>
+            <h2 class="font-heading text-[1.1875rem] font-bold text-ink">{s.title}</h2>
+          </div>
+          <span class="text-[0.75rem] font-semibold text-muted">Tiết {pad(s.lessons[0].n)} – {pad(s.lessons.at(-1)!.n)}{s.note && ` • ${s.note}`}</span>
+        </div>
+        <div class="grid grid-cols-3 gap-3.5 max-[900px]:grid-cols-2 max-[620px]:grid-cols-1">
+          {s.lessons.map((l) => (
+            <IndexCard href={l.href} num={`Tiết ${pad(l.n)}`} duration={l.duration} title={l.title} goal={l.goal} tags={l.tags} cta="Mở giáo án →" />
+          ))}
+        </div>
+      </section>
+    ))}
+  </main>
+
+  <footer class="pt-2.5 text-center text-[0.7812rem] text-muted">{footer}</footer>
+</IndexLayout>

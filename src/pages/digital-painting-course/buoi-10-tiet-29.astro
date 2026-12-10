@@ -1,6 +1,6 @@
 ---
 import LessonLayout from '../../layouts/LessonLayout.astro';
-import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem } from '../../components/lesson';
+import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem, Kbd } from '../../components/lesson';
 ---
 
 <LessonLayout n={29}
@@ -9,8 +9,7 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
   brush={"Studio Pen"}
 >
   <Fragment slot="visual">
-    <div class="header-visual" aria-label="Minh họa bánh xe màu và tỷ lệ 60-30-10">
-                <svg viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <svg role="img" aria-label="Minh họa bánh xe màu và tỷ lệ 60-30-10" viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <!-- Bánh xe màu 6 múi pastel -->
                   <path d="M55 46 L55 12 A34 34 0 0 1 84.4 29 Z" fill="#E57373" />
                   <path d="M55 46 L84.4 29 A34 34 0 0 1 84.4 63 Z" fill="#FFB74D" />
@@ -31,7 +30,6 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
                   <text x="38" y="96" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="7.2" font-weight="700" fill="#B93E3E">60%</text>
                   <text x="76.5" y="96" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="7.2" font-weight="700" fill="#2B6488">30%</text>
                 </svg>
-              </div>
   </Fragment>
 
   <Fragment slot="art">
@@ -142,57 +140,57 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
     </VisualBox>
 
     <VisualBox label={"Gợi ý 4 bài tập tĩnh vật ứng dụng"}>
-      <div class="still-life-grid">
-        <div class="still-life-card">
-          <div class="still-life-head">
-            <span class="still-life-tag">Đơn sắc</span>
+      <div class="grid grid-cols-2 gap-1.5 max-[460px]:grid-cols-1">
+        <div class="flex min-w-0 flex-col gap-1 rounded-sm border border-[color-mix(in_srgb,var(--accent-peach)_30%,transparent)] bg-white px-2 py-1.5">
+          <div class="flex items-center gap-[5px]">
+            <span class="rounded-full border border-peach-border bg-peach-light px-1.5 py-px font-heading text-[0.575rem] leading-[1.3] font-bold tracking-[0.25px] text-peach-dark uppercase">Đơn sắc</span>
           </div>
-          <div class="still-life-title">Bộ ấm tách gốm sứ</div>
-          <div class="palette-bar" aria-label="Gam màu gợi ý: Xanh lam nhạt 60%, xanh lam 30%, xanh lam đậm 10%">
-            <span class="palette-seg seg-60" style="background-color: #D6ECFA;" title="Xanh lam nhạt (#D6ECFA)"></span>
-            <span class="palette-seg seg-30" style="background-color: #5CA8DF;" title="Xanh lam (#5CA8DF)"></span>
-            <span class="palette-seg seg-10" style="background-color: #21537D;" title="Xanh lam đậm (#21537D)"></span>
+          <div class="font-heading text-[0.6875rem] leading-[1.25] font-bold text-ink">Bộ ấm tách gốm sứ</div>
+          <div class="my-px flex h-[9px] gap-[2.5px]" aria-label="Gam màu gợi ý: Xanh lam nhạt 60%, xanh lam 30%, xanh lam đậm 10%">
+            <span class="block h-full flex-[6_1_0] rounded-[3px] border border-ink/12 bg-[#D6ECFA]" title="Xanh lam nhạt (#D6ECFA)"></span>
+            <span class="block h-full flex-[3_1_0] rounded-[3px] border border-ink/12 bg-[#5CA8DF]" title="Xanh lam (#5CA8DF)"></span>
+            <span class="block h-full min-w-2.5 flex-[1_1_0] rounded-[3px] border border-ink/12 bg-[#21537D]" title="Xanh lam đậm (#21537D)"></span>
           </div>
-          <div class="still-life-palette">Xanh lam nhạt – trung – đậm</div>
+          <div class="text-[0.6rem] leading-[1.28] text-muted">Xanh lam nhạt – trung – đậm</div>
         </div>
 
-        <div class="still-life-card">
-          <div class="still-life-head">
-            <span class="still-life-tag">Tương đồng</span>
+        <div class="flex min-w-0 flex-col gap-1 rounded-sm border border-[color-mix(in_srgb,var(--accent-peach)_30%,transparent)] bg-white px-2 py-1.5">
+          <div class="flex items-center gap-[5px]">
+            <span class="rounded-full border border-peach-border bg-peach-light px-1.5 py-px font-heading text-[0.575rem] leading-[1.3] font-bold tracking-[0.25px] text-peach-dark uppercase">Tương đồng</span>
           </div>
-          <div class="still-life-title">Đĩa quả mùa thu (táo, cam, lê)</div>
-          <div class="palette-bar" aria-label="Gam màu gợi ý: Vàng kem 60%, cam ấm 30%, đỏ dâu 10%">
-            <span class="palette-seg seg-60" style="background-color: #FFE082;" title="Vàng kem (#FFE082)"></span>
-            <span class="palette-seg seg-30" style="background-color: #F4A261;" title="Cam ấm (#F4A261)"></span>
-            <span class="palette-seg seg-10" style="background-color: #E57373;" title="Đỏ dâu (#E57373)"></span>
+          <div class="font-heading text-[0.6875rem] leading-[1.25] font-bold text-ink">Đĩa quả mùa thu (táo, cam, lê)</div>
+          <div class="my-px flex h-[9px] gap-[2.5px]" aria-label="Gam màu gợi ý: Vàng kem 60%, cam ấm 30%, đỏ dâu 10%">
+            <span class="block h-full flex-[6_1_0] rounded-[3px] border border-ink/12 bg-[#FFE082]" title="Vàng kem (#FFE082)"></span>
+            <span class="block h-full flex-[3_1_0] rounded-[3px] border border-ink/12 bg-[#F4A261]" title="Cam ấm (#F4A261)"></span>
+            <span class="block h-full min-w-2.5 flex-[1_1_0] rounded-[3px] border border-ink/12 bg-[#E57373]" title="Đỏ dâu (#E57373)"></span>
           </div>
-          <div class="still-life-palette">Vàng kem – Cam ấm – Đỏ dâu</div>
+          <div class="text-[0.6rem] leading-[1.28] text-muted">Vàng kem – Cam ấm – Đỏ dâu</div>
         </div>
 
-        <div class="still-life-card">
-          <div class="still-life-head">
-            <span class="still-life-tag">Bổ túc</span>
+        <div class="flex min-w-0 flex-col gap-1 rounded-sm border border-[color-mix(in_srgb,var(--accent-peach)_30%,transparent)] bg-white px-2 py-1.5">
+          <div class="flex items-center gap-[5px]">
+            <span class="rounded-full border border-peach-border bg-peach-light px-1.5 py-px font-heading text-[0.575rem] leading-[1.3] font-bold tracking-[0.25px] text-peach-dark uppercase">Bổ túc</span>
           </div>
-          <div class="still-life-title">Táo đỏ &amp; lá trên khăn xanh</div>
-          <div class="palette-bar" aria-label="Gam màu gợi ý: Xanh lá dịu 60%, xanh rêu 30%, đỏ điểm nhấn 10%">
-            <span class="palette-seg seg-60" style="background-color: #C8E6C9;" title="Xanh lá dịu (#C8E6C9)"></span>
-            <span class="palette-seg seg-30" style="background-color: #4F9D69;" title="Xanh rêu (#4F9D69)"></span>
-            <span class="palette-seg seg-10" style="background-color: #E55353;" title="Đỏ nhấn (#E55353)"></span>
+          <div class="font-heading text-[0.6875rem] leading-[1.25] font-bold text-ink">Táo đỏ &amp; lá trên khăn xanh</div>
+          <div class="my-px flex h-[9px] gap-[2.5px]" aria-label="Gam màu gợi ý: Xanh lá dịu 60%, xanh rêu 30%, đỏ điểm nhấn 10%">
+            <span class="block h-full flex-[6_1_0] rounded-[3px] border border-ink/12 bg-[#C8E6C9]" title="Xanh lá dịu (#C8E6C9)"></span>
+            <span class="block h-full flex-[3_1_0] rounded-[3px] border border-ink/12 bg-[#4F9D69]" title="Xanh rêu (#4F9D69)"></span>
+            <span class="block h-full min-w-2.5 flex-[1_1_0] rounded-[3px] border border-ink/12 bg-[#E55353]" title="Đỏ nhấn (#E55353)"></span>
           </div>
-          <div class="still-life-palette">Xanh lá dịu – Rêu – Đỏ nhấn</div>
+          <div class="text-[0.6rem] leading-[1.28] text-muted">Xanh lá dịu – Rêu – Đỏ nhấn</div>
         </div>
 
-        <div class="still-life-card">
-          <div class="still-life-head">
-            <span class="still-life-tag">Bộ ba</span>
+        <div class="flex min-w-0 flex-col gap-1 rounded-sm border border-[color-mix(in_srgb,var(--accent-peach)_30%,transparent)] bg-white px-2 py-1.5">
+          <div class="flex items-center gap-[5px]">
+            <span class="rounded-full border border-peach-border bg-peach-light px-1.5 py-px font-heading text-[0.575rem] leading-[1.3] font-bold tracking-[0.25px] text-peach-dark uppercase">Bộ ba</span>
           </div>
-          <div class="still-life-title">Bình xanh, chanh &amp; dâu đỏ</div>
-          <div class="palette-bar" aria-label="Gam màu gợi ý: Xanh lam dịu 60%, vàng kem 30%, đỏ san hô 10%">
-            <span class="palette-seg seg-60" style="background-color: #B3DCFA;" title="Xanh lam dịu (#B3DCFA)"></span>
-            <span class="palette-seg seg-30" style="background-color: #FFE082;" title="Vàng kem (#FFE082)"></span>
-            <span class="palette-seg seg-10" style="background-color: #E57373;" title="Đỏ san hô (#E57373)"></span>
+          <div class="font-heading text-[0.6875rem] leading-[1.25] font-bold text-ink">Bình xanh, chanh &amp; dâu đỏ</div>
+          <div class="my-px flex h-[9px] gap-[2.5px]" aria-label="Gam màu gợi ý: Xanh lam dịu 60%, vàng kem 30%, đỏ san hô 10%">
+            <span class="block h-full flex-[6_1_0] rounded-[3px] border border-ink/12 bg-[#B3DCFA]" title="Xanh lam dịu (#B3DCFA)"></span>
+            <span class="block h-full flex-[3_1_0] rounded-[3px] border border-ink/12 bg-[#FFE082]" title="Vàng kem (#FFE082)"></span>
+            <span class="block h-full min-w-2.5 flex-[1_1_0] rounded-[3px] border border-ink/12 bg-[#E57373]" title="Đỏ san hô (#E57373)"></span>
           </div>
-          <div class="still-life-palette">Xanh lam – Vàng kem – Đỏ nhấn</div>
+          <div class="text-[0.6rem] leading-[1.28] text-muted">Xanh lam – Vàng kem – Đỏ nhấn</div>
         </div>
       </div>
       <Fragment slot="caption">Thanh màu chia theo tỷ lệ 60% (chính) – 30% (bổ trợ) – 10% (điểm nhấn)</Fragment>
@@ -219,15 +217,15 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
 
   <Fragment slot="tool">
     <SubBlock title={"1. Mở bánh xe phối màu tự động"}>
-      <CanvasPill>            Mở <span class="kbd">Color Panel</span> → chọn tab <span class="kbd">Harmony</span>.</CanvasPill>
+      <CanvasPill>            Mở <Kbd>Color Panel</Kbd> → chọn tab <Kbd>Harmony</Kbd>.</CanvasPill>
     </SubBlock>
     
     <SubBlock title={"2. Chuyển đổi công thức phối màu"}>
-      <CanvasPill>            Chạm vào <strong>tên chế độ</strong> (góc trái trên) để chuyển đổi: <span class="kbd">Complementary</span>, <span class="kbd">Analogous</span>, <span class="kbd">Triadic</span>.</CanvasPill>
+      <CanvasPill>            Chạm vào <strong>tên chế độ</strong> (góc trái trên) để chuyển đổi: <Kbd>Complementary</Kbd>, <Kbd>Analogous</Kbd>, <Kbd>Triadic</Kbd>.</CanvasPill>
     </SubBlock>
     
     <SubBlock title={"3. Lưu trực tiếp vào bảng màu (Palettes)"}>
-      <CanvasPill>            Chạm vào từng <strong>chấm màu gợi ý</strong> trên bánh xe Harmony rồi chạm vào ô trống để lưu vào <span class="kbd">Palettes</span>.</CanvasPill>
+      <CanvasPill>            Chạm vào từng <strong>chấm màu gợi ý</strong> trên bánh xe Harmony rồi chạm vào ô trống để lưu vào <Kbd>Palettes</Kbd>.</CanvasPill>
     </SubBlock>
     
     <SubBlock title={"4. Phân bổ nhanh theo tỷ lệ 60–30–10"}>
@@ -243,88 +241,3 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
   <Fragment slot="homework">Tô thêm <strong>2 phiên bản còn lại</strong> (<strong>Đơn sắc</strong> và <strong>Bộ ba</strong>) cho bản Line Art đó để so sánh hiệu quả thị giác.</Fragment>
 </LessonLayout>
 
-<style>
-  .still-life-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 6px;
-  }
-
-  .still-life-card {
-    background-color: #FFFFFF;
-    border: 1px solid color-mix(in srgb, var(--accent-peach) 30%, transparent);
-    border-radius: var(--radius-sm);
-    padding: 6px 8px;
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-    min-inline-size: 0;
-  }
-
-  .still-life-head {
-    display: flex;
-    align-items: center;
-    gap: 5px;
-  }
-
-  .still-life-tag {
-    font-family: var(--font-heading);
-    font-size: 0.575rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.25px;
-    color: var(--accent-peach-dark);
-    background-color: var(--accent-peach-light);
-    border: 1px solid var(--accent-peach-border);
-    border-radius: 999px;
-    padding: 1px 6px;
-    line-height: 1.3;
-  }
-
-  .still-life-title {
-    font-family: var(--font-heading);
-    font-size: 0.6875rem;
-    font-weight: 700;
-    color: var(--text-main);
-    line-height: 1.25;
-  }
-
-  .palette-bar {
-    display: flex;
-    gap: 2.5px;
-    block-size: 9px;
-    margin-block: 1px;
-  }
-
-  .palette-seg {
-    display: block;
-    block-size: 100%;
-    border-radius: 3px;
-    border: 1px solid rgba(43, 45, 66, 0.12);
-  }
-
-  .seg-60 {
-    flex: 6 1 0;
-  }
-
-  .seg-30 {
-    flex: 3 1 0;
-  }
-
-  .seg-10 {
-    flex: 1 1 0;
-    min-inline-size: 10px;
-  }
-
-  .still-life-palette {
-    font-size: 0.6rem;
-    color: var(--text-muted);
-    line-height: 1.28;
-  }
-
-  @media screen and (max-width: 460px) {
-    .still-life-grid {
-      grid-template-columns: 1fr;
-    }
-  }
-</style>

@@ -1,13 +1,13 @@
 ---
 import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
-import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, HeadGuide } from '../../components/lesson';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, HeadGuide, StepRow } from '../../components/lesson';
 ---
 
 <ChibiLessonLayout session={1} n={2} title="Khối đầu ở góc 1/2" goal="Hiểu tầm quan trọng của những nét rất đơn giản (thẳng và tròn); nắm vững công thức vẽ khối đầu và ngũ quan." sessionTitle="Làm quen, luyện nét – khối đầu nhân vật">
-  <Fragment slot="visual"><div class="header-visual"><HeadGuide view="half" size={100} /></div></Fragment>
+  <Fragment slot="visual"><HeadGuide view="half" size={100} /></Fragment>
 
     <SubBlock title="Khối đầu ở góc 1/2">
-      <div class="step-row">
+      <StepRow>
         <div>
           <BulletList>
             <li>Góc 1/2 là góc <strong>chỉ thấy đúng một nửa khuôn mặt</strong> (trái hoặc phải), tức góc nghiêng.</li>
@@ -17,7 +17,7 @@ import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, HeadGuide } 
           </BulletList>
         </div>
         <HeadGuide view="half" />
-      </div>
+      </StepRow>
     </SubBlock>
     <CompareGrid>
       <CompareCard kind="do"><Fragment slot="desc"><strong>Mắt gần mũi</strong>, chừa khoảng rộng phía tai.</Fragment></CompareCard>

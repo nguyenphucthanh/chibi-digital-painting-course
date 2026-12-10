@@ -4,37 +4,8 @@ interface Props {
 }
 ---
 
-<div class="visual-box">
-  <div class="visual-box-label">{Astro.props.label}</div>
+<div class="flex flex-col gap-2 rounded-md border border-peach-border bg-peach-light px-3 py-2.5">
+  <div class="font-heading text-[0.7188rem] font-bold tracking-[0.3px] text-peach-dark uppercase">{Astro.props.label}</div>
   <slot />
-  {Astro.slots.has('caption') && <div class="example-caption"><slot name="caption" /></div>}
+  {Astro.slots.has('caption') && <div class="mt-0.5 text-center text-[0.6562rem] font-medium text-muted"><slot name="caption" /></div>}
 </div>
-
-<style is:global>
-  .visual-box {
-    background-color: var(--accent-peach-light);
-    border: 1px solid var(--accent-peach-border);
-    border-radius: var(--radius-md);
-    padding: 10px 12px;
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
-
-  .visual-box-label {
-    font-family: var(--font-heading);
-    font-size: 0.7188rem;
-    font-weight: 700;
-    color: var(--accent-peach-dark);
-    text-transform: uppercase;
-    letter-spacing: 0.3px;
-  }
-
-  .example-caption {
-    font-size: 0.6562rem;
-    color: var(--text-muted);
-    text-align: center;
-    margin-top: 2px;
-    font-weight: 500;
-  }
-</style>

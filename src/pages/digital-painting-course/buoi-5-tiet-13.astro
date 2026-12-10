@@ -1,6 +1,6 @@
 ---
 import LessonLayout from '../../layouts/LessonLayout.astro';
-import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem } from '../../components/lesson';
+import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem, Kbd } from '../../components/lesson';
 ---
 
 <LessonLayout n={13}
@@ -10,8 +10,7 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
   brush={"Studio Pen"}
 >
   <Fragment slot="visual">
-    <div class="header-visual" aria-label="Minh họa bảng màu 60-30-10">
-                <svg viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <svg role="img" aria-label="Minh họa bảng màu 60-30-10" viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <!-- Bảng pha màu pastel -->
                   <path d="M55 16 C31 16 14 33 14 55 C14 76 31 92 52 92 C58 92 62 88 61 83 C60 79 63 75 68 75 H77 C88 75 96 66 96 55 C96 33 78 16 55 16 Z" fill="#FFF8EB" stroke="#C97010" stroke-width="2.4" />
                   <!-- Lỗ cầm tay -->
@@ -23,7 +22,6 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
                   <!-- Ngôi sao trang trí -->
                   <path d="M90 22 L92 26 L96 28 L92 30 L90 34 L88 30 L84 28 L88 26 Z" fill="#FFB74D" />
                 </svg>
-              </div>
   </Fragment>
 
   <Fragment slot="art">
@@ -112,11 +110,11 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
 
   <Fragment slot="tool">
     <SubBlock title={"1. Tạo bảng màu riêng (Palettes)"}>
-      <CanvasPill>            Mở <strong>Bảng Màu</strong> (góc trên phải) → tab <span class="kbd">Palettes</span> → bấm dấu <span class="kbd">+</span> để tạo bảng màu riêng cho nhân vật.</CanvasPill>
+      <CanvasPill>            Mở <strong>Bảng Màu</strong> (góc trên phải) → tab <Kbd>Palettes</Kbd> → bấm dấu <Kbd>+</Kbd> để tạo bảng màu riêng cho nhân vật.</CanvasPill>
     </SubBlock>
     
     <SubBlock title={"2. Gợi ý phối màu thông minh (Harmony)"}>
-      <CanvasPill>            Chuyển sang tab <span class="kbd">Harmony</span> → chọn chế độ <strong>Analogous</strong> (tương đồng) hoặc <strong>Complementary</strong> (bổ túc) để máy tự gợi ý bộ màu hài hòa.</CanvasPill>
+      <CanvasPill>            Chuyển sang tab <Kbd>Harmony</Kbd> → chọn chế độ <strong>Analogous</strong> (tương đồng) hoặc <strong>Complementary</strong> (bổ túc) để máy tự gợi ý bộ màu hài hòa.</CanvasPill>
     </SubBlock>
     
     <SubBlock title={"3. Hút màu nhanh (Eyedropper)"}>

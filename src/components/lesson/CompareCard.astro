@@ -5,10 +5,11 @@ interface Props {
   tag?: string;
 }
 const { kind, tag = kind === 'do' ? 'NÊN LÀM' : 'TRÁNH' } = Astro.props;
+const tone = kind === 'do' ? 'border-green-border bg-green-light text-green' : 'border-[#F6C5B8] bg-danger-light text-danger';
 ---
 
-<div class:list={['compare-card', `compare-${kind}`]}>
-  <div class="compare-tag">
+<div class:list={['flex flex-col items-center gap-[5px] rounded-md border-[1.2px] px-2.5 py-[9px] text-center', tone]}>
+  <div class="inline-flex items-center gap-1 font-heading text-[0.6875rem] font-bold">
     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
       {kind === 'do' ? (
         <polyline points="20 6 9 17 4 12" />
@@ -22,50 +23,5 @@ const { kind, tag = kind === 'do' ? 'NÊN LÀM' : 'TRÁNH' } = Astro.props;
     {tag}
   </div>
   <slot />
-  <div class="compare-desc"><slot name="desc" /></div>
+  <div class="text-[0.6562rem] leading-[1.35] text-ink"><slot name="desc" /></div>
 </div>
-
-<style is:global>
-  .compare-do {
-    background-color: var(--accent-green-light);
-    border: 1.2px solid var(--accent-green-border);
-  }
-
-  .compare-dont {
-    background-color: var(--danger-light);
-    border: 1.2px solid #F6C5B8;
-  }
-
-  .compare-do .compare-tag {
-    color: var(--accent-green);
-  }
-
-  .compare-dont .compare-tag {
-    color: var(--danger);
-  }
-
-  .compare-card {
-    border-radius: var(--radius-md);
-    padding: 9px 10px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    gap: 5px;
-  }
-
-  .compare-tag {
-    font-family: var(--font-heading);
-    font-size: 0.6875rem;
-    font-weight: 700;
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
-  }
-
-  .compare-desc {
-    font-size: 0.6562rem;
-    line-height: 1.35;
-    color: var(--text-main);
-  }
-</style>

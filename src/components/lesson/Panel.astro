@@ -7,11 +7,25 @@ interface Props {
 }
 const { kind, icon } = Astro.props;
 const title = kind === 'art' ? 'Lý thuyết Mỹ thuật' : 'Công cụ Procreate';
+const tone = {
+  art: {
+    panel: 'border-peach-border shadow-[0_4px_12px_color-mix(in_srgb,var(--accent-peach)_14%,transparent)]',
+    rule: 'border-peach-border',
+    icon: 'bg-peach-light text-peach-dark',
+    title: 'text-peach-dark',
+  },
+  tool: {
+    panel: 'border-primary-border shadow-[0_4px_12px_color-mix(in_srgb,var(--primary)_12%,transparent)]',
+    rule: 'border-primary-border',
+    icon: 'bg-primary-light text-primary',
+    title: 'text-primary',
+  },
+}[kind];
 ---
 
-<article class:list={['panel', `panel-${kind}`]}>
-  <div class="panel-header">
-    <div class="panel-icon">
+<article class:list={['flex flex-col gap-[11px] rounded-lg border-[1.5px] bg-white px-[15px] py-3.5', tone.panel]}>
+  <div class:list={['flex items-center gap-[9px] border-b-[1.5px] border-dashed pb-2', tone.rule]}>
+    <div class:list={['flex size-[30px] shrink-0 items-center justify-center rounded-[9px]', tone.icon]}>
       {icon ? <Fragment set:html={icon} /> : <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
         {kind === 'art' ? (
           <>
@@ -31,80 +45,7 @@ const title = kind === 'art' ? 'Lý thuyết Mỹ thuật' : 'Công cụ Procrea
         )}
       </svg>}
     </div>
-    <h2 class="panel-title">{title}</h2>
+    <h2 class:list={['font-heading text-[0.9062rem] font-bold tracking-[0.4px] uppercase', tone.title]}>{title}</h2>
   </div>
   <slot />
 </article>
-
-<style is:global>
-  .panel-header {
-    display: flex;
-    align-items: center;
-    gap: 9px;
-    padding-bottom: 8px;
-    border-bottom: 1.5px dashed;
-  }
-
-  .panel-art .panel-header {
-    border-color: var(--accent-peach-border);
-  }
-
-  .panel-tool .panel-header {
-    border-color: var(--primary-border);
-  }
-
-  .panel-icon {
-    width: 30px;
-    height: 30px;
-    border-radius: 9px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-  }
-
-  .panel-art .panel-icon {
-    background-color: var(--accent-peach-light);
-    color: var(--accent-peach-dark);
-  }
-
-  .panel-title {
-    font-family: var(--font-heading);
-    font-size: 0.9062rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.4px;
-  }
-
-  .panel-art .panel-title {
-    color: var(--accent-peach-dark);
-  }
-
-  .panel {
-    border-radius: var(--radius-lg);
-    padding: 14px 15px;
-    display: flex;
-    flex-direction: column;
-    gap: 11px;
-    background-color: #FFFFFF;
-  }
-
-  .panel-art {
-    border: 1.5px solid var(--accent-peach-border);
-    box-shadow: 0 4px 12px color-mix(in srgb, var(--accent-peach) 14%, transparent);
-  }
-
-  .panel-tool {
-    border: 1.5px solid var(--primary-border);
-    box-shadow: 0 4px 12px color-mix(in srgb, var(--primary) 12%, transparent);
-  }
-
-  .panel-tool .panel-icon {
-    background-color: var(--primary-light);
-    color: var(--primary);
-  }
-
-  .panel-tool .panel-title {
-    color: var(--primary);
-  }
-</style>
