@@ -1,0 +1,143 @@
+---
+import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, Steps } from '../../components/lesson';
+
+const l2 = {
+  course: 'Chibi Drawing Level 2',
+  back: '/chibi-drawing-level-2',
+  backLabel: 'Level 2',
+  level: 'Nâng cao',
+  sessionTitle: 'Góc máy, bố cục, storyboard',
+};
+---
+
+<ChibiLessonLayout
+  {...l2}
+  session={5}
+  n={1}
+  title="3 Góc máy cơ bản: Ngang tầm mắt – Góc thấp – Góc cao"
+  goal="Hiểu rõ tác động cảm xúc của 3 góc máy cơ bản (ngang tầm mắt, góc thấp, góc cao) và thực hành chọn góc máy kể chuyện qua cảnh Chúa Giêsu và người mù Giê-ri-khô."
+>
+  <Fragment slot="visual">
+    <svg viewBox="0 0 118 90" width="112" height="86" fill="none" role="img" aria-label="Ba góc đặt máy quay: cao, ngang và thấp hướng vào nhân vật">
+      <!-- Subject chibi on right -->
+      <circle cx="86" cy="34" r="11" fill="#FFF7E8" stroke="#2B2D42" stroke-width="2" />
+      <path d="M77 47 L95 47 L98 72 L74 72 Z" fill="#FFE0B2" stroke="#2B2D42" stroke-width="1.8" stroke-linejoin="round" />
+      <path d="M81 72 V82 M91 72 V82" stroke="#2B2D42" stroke-width="2" stroke-linecap="round" />
+      <!-- Sight rays from 3 cameras -->
+      <g stroke="#FFB74D" stroke-width="1.3" stroke-dasharray="3 2.5">
+        <line x1="28" y1="16" x2="74" y2="38" />
+        <line x1="28" y1="45" x2="72" y2="45" />
+        <line x1="28" y1="74" x2="74" y2="50" />
+      </g>
+      <!-- 3 Camera icons -->
+      <g fill="#FFFDF9" stroke="#C97010" stroke-width="1.5">
+        <rect x="8" y="10" width="16" height="11" rx="2.5" /><polygon points="24,13 30,10 30,21 24,18" fill="#FFE0B2" />
+        <rect x="8" y="39" width="16" height="11" rx="2.5" /><polygon points="24,42 30,39 30,50 24,47" fill="#FFE0B2" />
+        <rect x="8" y="68" width="16" height="11" rx="2.5" /><polygon points="24,71 30,68 30,79 24,76" fill="#FFE0B2" />
+      </g>
+      <g fill="#B86408" font-family="Be Vietnam Pro, sans-serif" font-size="6.8" font-weight="700">
+        <text x="16" y="7" text-anchor="middle">Cao</text>
+        <text x="16" y="36" text-anchor="middle">Ngang</text>
+        <text x="16" y="88" text-anchor="middle">Thấp</text>
+      </g>
+    </svg>
+  </Fragment>
+
+  <SubBlock title="3 Góc máy cơ bản &amp; Cảm xúc kể chuyện">
+    <VisualBox label="So sánh trực quan: Ngang tầm mắt • Góc thấp • Góc cao">
+      <svg viewBox="0 0 430 116" width="100%" height="108" fill="none" role="img" aria-label="Minh họa 3 góc máy: ngang tầm mắt, góc thấp ngước lên và góc cao nhìn xuống">
+        <!-- Panel 1: Eye Level -->
+        <rect x="6" y="6" width="132" height="90" rx="6" fill="#FFFDF9" stroke="#FFE0B2" stroke-width="1.4" />
+        <line x1="6" y1="44" x2="138" y2="44" stroke="#FFB74D" stroke-width="1.2" stroke-dasharray="4 3" />
+        <text x="12" y="40" fill="#B86408" font-family="Be Vietnam Pro, sans-serif" font-size="7" font-weight="700">HL ngang mắt</text>
+        <circle cx="72" cy="44" r="14" fill="#FFF7E8" stroke="#2B2D42" stroke-width="1.9" />
+        <circle cx="67" cy="44" r="1.6" fill="#2B2D42" /><circle cx="77" cy="44" r="1.6" fill="#2B2D42" />
+        <path d="M68 50 q4 3 8 0" stroke="#C97010" stroke-width="1.3" stroke-linecap="round" />
+        <path d="M61 59 L83 59 L86 84 L58 84 Z" fill="#FFE0B2" stroke="#2B2D42" stroke-width="1.7" stroke-linejoin="round" />
+        <text x="72" y="110" text-anchor="middle" fill="#2A9D8F" font-family="Be Vietnam Pro, sans-serif" font-size="8" font-weight="700">Ngang tầm mắt • Gần gũi, bình đẳng</text>
+
+        <!-- Panel 2: Low Angle -->
+        <rect x="149" y="6" width="132" height="90" rx="6" fill="#FFFDF9" stroke="#FFE0B2" stroke-width="1.4" />
+        <line x1="149" y1="84" x2="281" y2="84" stroke="#FFB74D" stroke-width="1.2" stroke-dasharray="4 3" />
+        <text x="155" y="80" fill="#B86408" font-family="Be Vietnam Pro, sans-serif" font-size="7" font-weight="700">HL thấp</text>
+        <!-- Rays behind emphasizing heroic stature -->
+        <path d="M215 18 L184 30 M215 18 L246 30 M215 14 V24" stroke="#FFD9A0" stroke-width="1.4" stroke-linecap="round" />
+        <circle cx="215" cy="31" r="11" fill="#FFF7E8" stroke="#2B2D42" stroke-width="1.8" />
+        <!-- Features pushed high, chin visible -->
+        <circle cx="211" cy="28" r="1.3" fill="#2B2D42" /><circle cx="219" cy="28" r="1.3" fill="#2B2D42" />
+        <path d="M209 38 Q215 41 221 38" stroke="#C97010" stroke-width="1.2" stroke-linecap="round" />
+        <path d="M204 43 L226 43 L234 74 L196 74 Z" fill="#FFE0B2" stroke="#2B2D42" stroke-width="1.9" stroke-linejoin="round" />
+        <path d="M201 74 L194 92 M229 74 L236 92" stroke="#2B2D42" stroke-width="2.6" stroke-linecap="round" />
+        <text x="215" y="110" text-anchor="middle" fill="#C97010" font-family="Be Vietnam Pro, sans-serif" font-size="8" font-weight="700">Góc thấp • Uy nghiêm, mạnh mẽ</text>
+
+        <!-- Panel 3: High Angle -->
+        <rect x="292" y="6" width="132" height="90" rx="6" fill="#FFFDF9" stroke="#FFE0B2" stroke-width="1.4" />
+        <line x1="292" y1="18" x2="424" y2="18" stroke="#FFB74D" stroke-width="1.2" stroke-dasharray="4 3" />
+        <text x="298" y="15" fill="#B86408" font-family="Be Vietnam Pro, sans-serif" font-size="7" font-weight="700">HL cao</text>
+        <ellipse cx="358" cy="84" rx="22" ry="6" fill="#FFF3E0" />
+        <path d="M348 56 L368 56 L363 82 L353 82 Z" fill="#FFE0B2" stroke="#2B2D42" stroke-width="1.6" stroke-linejoin="round" />
+        <!-- Big head near top looking up -->
+        <circle cx="358" cy="40" r="16" fill="#FFF7E8" stroke="#2B2D42" stroke-width="2.2" />
+        <path d="M346 34 C352 28 364 28 370 34" stroke="#C97010" stroke-width="1.4" stroke-linecap="round" />
+        <circle cx="353" cy="45" r="1.5" fill="#2B2D42" /><circle cx="363" cy="45" r="1.5" fill="#2B2D42" />
+        <path d="M355 51 q3 2 6 0" stroke="#C97010" stroke-width="1.2" stroke-linecap="round" />
+        <text x="358" y="110" text-anchor="middle" fill="#3B82A6" font-family="Be Vietnam Pro, sans-serif" font-size="8" font-weight="700">Góc cao • Nhỏ bé, khẩn cầu, bao quát</text>
+      </svg>
+    </VisualBox>
+    <BulletList>
+      <li><strong>Ngang tầm mắt (Eye Level)</strong>: đặt máy ngang ánh mắt nhân vật → tạo cảm giác <strong>tự nhiên, bình đẳng, thân mật</strong>, thích hợp cho cảnh trò chuyện hoặc giới thiệu nhân vật.</li>
+      <li><strong>Góc thấp (Low Angle)</strong>: đặt máy thấp ngước nhìn lên → nhân vật trông <strong>cao lớn, mạnh mẽ, uy nghiêm hoặc đáng tôn kính</strong> (áp dụng tốt đường tầm mắt thấp của 2VP/3VP).</li>
+      <li><strong>Góc cao (High Angle)</strong>: đặt máy trên cao nhìn xuống → nhân vật trông <strong>nhỏ bé, cô đơn, yếu thế cần nâng đỡ</strong>, đồng thời mở rộng mặt đất để kể rõ bối cảnh xung quanh.</li>
+    </BulletList>
+  </SubBlock>
+
+  <SubBlock title="Thực hành tại lớp: Cảnh “Chúa Giêsu và người mù Giê-ri-khô”">
+    <VisualBox label="Hai gợi ý chọn góc máy kể cùng 1 câu chuyện (chọn cảm xúc bạn muốn nhấn mạnh)">
+      <svg viewBox="0 0 430 100" width="100%" height="92" fill="none" role="img" aria-label="Hai gợi ý góc máy cho cảnh Chúa Giêsu và người mù Giê-ri-khô">
+        <!-- Option 1: High angle emphasizing blind man's plea -->
+        <rect x="6" y="6" width="202" height="76" rx="6" fill="#FFFDF9" stroke="#FFE0B2" stroke-width="1.3" />
+        <line x1="6" y1="20" x2="208" y2="20" stroke="#FFB74D" stroke-width="1" stroke-dasharray="3 2.5" />
+        <!-- Winding Jericho road -->
+        <path d="M6 72 Q98 48 164 20 H208 Q154 56 98 82 H6 Z" fill="#FFF7E8" />
+        <!-- Distant Jesus approaching -->
+        <circle cx="152" cy="30" r="6" fill="#FFFDF9" stroke="#C97010" stroke-width="1.5" />
+        <path d="M147 37 H157 L159 50 H145 Z" fill="#FFE0B2" stroke="#C97010" stroke-width="1.4" />
+        <!-- Blind man kneeling small at roadside (high angle) -->
+        <circle cx="64" cy="48" r="10.5" fill="#FFFDF9" stroke="#2B2D42" stroke-width="2" />
+        <path d="M56 59 L72 59 L70 76 L58 76 Z" fill="#E3E8F0" stroke="#2B2D42" stroke-width="1.7" />
+        <path d="M72 62 L92 52" stroke="#2B2D42" stroke-width="2" stroke-linecap="round" />
+        <text x="107" y="95" text-anchor="middle" fill="#3B82A6" font-family="Be Vietnam Pro, sans-serif" font-size="7.8" font-weight="700">Cách 1 (Góc cao) • Người mù nhỏ bé, khẩn thiết kêu gọi</text>
+
+        <!-- Option 2: Low angle from blind man looking up at Jesus -->
+        <rect x="222" y="6" width="202" height="76" rx="6" fill="#FFFDF9" stroke="#FFE0B2" stroke-width="1.3" />
+        <line x1="222" y1="70" x2="424" y2="70" stroke="#FFB74D" stroke-width="1" stroke-dasharray="3 2.5" />
+        <!-- Foreground shoulder/head of seated blind man (left-bottom) -->
+        <circle cx="256" cy="59" r="12" fill="#E3E8F0" stroke="#2B2D42" stroke-width="2" />
+        <path d="M236 82 Q256 68 276 82 Z" fill="#DCE2EC" stroke="#2B2D42" stroke-width="1.8" />
+        <!-- Jesus towering warmly from low angle (right) -->
+        <circle cx="352" cy="26" r="10.5" fill="#FFFDF9" stroke="#2B2D42" stroke-width="2" />
+        <path d="M342 37 L362 37 L368 78 L336 78 Z" fill="#FFF7E8" stroke="#2B2D42" stroke-width="1.9" stroke-linejoin="round" />
+        <path d="M340 44 L310 56" stroke="#C97010" stroke-width="2.2" stroke-linecap="round" />
+        <text x="323" y="95" text-anchor="middle" fill="#C97010" font-family="Be Vietnam Pro, sans-serif" font-size="7.8" font-weight="700">Cách 2 (Góc thấp) • Ngước lên Chúa Giêsu đầy từ ái</text>
+      </svg>
+    </VisualBox>
+    <Steps>
+      <li>Xác định <strong>cảm xúc chính</strong> cho cảnh <em>Chúa Giêsu và người mù Giê-ri-khô</em> (vd: nỗi khẩn cầu nhỏ bé của người mù hay khoảnh khắc Chúa dừng lại cúi xuống chữa lành).</li>
+      <li>Chọn <strong>1 góc máy phù hợp</strong> (thử ưu tiên <strong>góc cao</strong> hoặc <strong>góc thấp</strong> để tránh cảm giác phẳng đều) và đặt đường tầm mắt tương ứng.</li>
+      <li>Phác nhanh 3 lớp không gian (con đường Giê-ri-khô, đám đông mờ phía sau, hai nhân vật chính ở trung cảnh) rồi chốt tư thế và hướng tay kết nối hai nhân vật.</li>
+    </Steps>
+  </SubBlock>
+
+  <CompareGrid>
+    <CompareCard kind="do">
+      <Fragment slot="desc">Chọn <strong>góc máy theo cảm xúc nhân vật</strong>: góc thấp để tôn vinh/oai nghiêm, góc cao để tả sự bé nhỏ/khẩn cầu.</Fragment>
+    </CompareCard>
+    <CompareCard kind="dont">
+      <Fragment slot="desc">Quên chỉnh <strong>đường tầm mắt</strong> khi đổi góc máy (góc cao mà tầm mắt vẫn nằm giữa tranh) → không ra cảm giác góc máy.</Fragment>
+    </CompareCard>
+  </CompareGrid>
+
+  <Fragment slot="in-class">Vẽ tại lớp cảnh <strong>Chúa Giêsu và người mù Giê-ri-khô</strong> bằng 1 góc máy chủ đích (<strong>góc thấp</strong> hoặc <strong>góc cao</strong>), có đường tầm mắt và 3 lớp không gian rõ ràng.</Fragment>
+  <Fragment slot="homework">Hoàn thiện bài <strong>Chúa Giêsu và người mù Giê-ri-khô</strong>; ghi chú dự kiến <strong>góc máy (ngang / thấp / cao)</strong> vào từng panel trong storyboard đã lập ở Buổi 4.</Fragment>
+</ChibiLessonLayout>

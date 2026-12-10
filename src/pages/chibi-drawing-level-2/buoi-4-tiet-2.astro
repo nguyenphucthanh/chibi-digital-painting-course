@@ -1,0 +1,134 @@
+---
+import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, Steps } from '../../components/lesson';
+
+const l2 = {
+  course: 'Chibi Drawing Level 2',
+  back: '/chibi-drawing-level-2',
+  backLabel: 'Level 2',
+  level: 'Nâng cao',
+  sessionTitle: 'Cảnh nền đơn giản',
+};
+---
+
+<ChibiLessonLayout
+  {...l2}
+  session={4}
+  n={2}
+  title="Tiêu điểm (Focal Point): Phân cấp chi tiết & tương phản"
+  goal="Hiểu nguyên tắc tiêu điểm: tập trung chi tiết và tương phản vào lớp chứa đối tượng chính, giản lược chi tiết ở các lớp phụ và chỉnh sửa trực tiếp trên bài vẽ Tiết 1."
+>
+  <Fragment slot="visual">
+    <svg viewBox="0 0 116 90" width="110" height="86" fill="none" role="img" aria-label="Tiêu điểm nổi bật giữa nền giản lược">
+      <!-- Soft muted BG -->
+      <path d="M6 62 Q34 36 62 50 Q88 34 110 52 V82 H6 Z" fill="#F4F6F9" stroke="#D5DCE6" stroke-width="1" />
+      <!-- Focus target glow -->
+      <circle cx="58" cy="48" r="24" fill="#FFF0F5" stroke="#F06292" stroke-width="1.3" stroke-dasharray="4 3" />
+      <!-- Sharp focal figure in MG -->
+      <circle cx="58" cy="39" r="9.5" fill="#FFFDF9" stroke="#2B2D42" stroke-width="2.4" />
+      <path d="M47 51 L69 51 L72 68 L44 68 Z" fill="#FFF3E8" stroke="#2B2D42" stroke-width="2.4" stroke-linejoin="round" />
+      <!-- Simple muted FG corners -->
+      <path d="M6 82 V68 Q18 65 26 82 Z M110 82 V70 Q98 66 90 82 Z" fill="#9AA5B1" opacity="0.35" />
+      <text x="58" y="16" text-anchor="middle" fill="#E0487B" font-family="Be Vietnam Pro, sans-serif" font-size="8" font-weight="700">TIÊU ĐIỂM</text>
+    </svg>
+  </Fragment>
+
+  <SubBlock title="Nguyên lý Tiêu điểm: Tập trung lớp chính – Tiết chế lớp phụ">
+    <VisualBox label="Điều chỉnh bài vườn Cây Dầu: Chi tiết dàn trải (trái) vs Rõ tiêu điểm (phải)">
+      <svg viewBox="0 0 430 134" width="100%" height="124" fill="none" role="img" aria-label="So sánh tranh rối mắt vì mọi lớp đậm đều và tranh rõ tiêu điểm khi giản lược tiền cảnh hậu cảnh">
+        <defs>
+          <clipPath id="fp-bad"><rect x="6" y="6" width="198" height="108" rx="6" /></clipPath>
+          <clipPath id="fp-good"><rect x="226" y="6" width="198" height="108" rx="6" /></clipPath>
+        </defs>
+
+        <!-- LEFT: Cluttered / uniform contrast everywhere -->
+        <g clip-path="url(#fp-bad)">
+          <rect x="6" y="6" width="198" height="108" fill="#FFFDF9" />
+          <!-- Heavy busy BG clouds, hills, detailed bricks/windows -->
+          <path d="M18 20 Q30 12 42 20 Q52 14 62 22 M96 18 Q108 11 120 18 Q132 12 144 20" stroke="#2B2D42" stroke-width="1.6" />
+          <path d="M6 60 Q58 38 112 52 Q158 36 204 52 V114 H6 Z" fill="#EDF1F7" stroke="#2B2D42" stroke-width="1.6" />
+          <g stroke="#2B2D42" stroke-width="1.4" fill="#FFFDF9">
+            <rect x="142" y="34" width="16" height="18" /><line x1="142" y1="40" x2="158" y2="40" /><line x1="142" y1="46" x2="158" y2="46" />
+            <rect x="160" y="32" width="18" height="20" /><rect x="164" y="36" width="4" height="4" /><rect x="171" y="36" width="4" height="4" /><rect x="164" y="43" width="4" height="4" />
+            <rect x="180" y="36" width="16" height="16" /><line x1="180" y1="42" x2="196" y2="42" />
+          </g>
+          <!-- Busy MG tree + Jesus (gets lost!) -->
+          <path d="M36 92 V54 M24 44 Q38 26 58 36 Q72 44 60 56 Q34 60 24 44 Z" fill="#E8F7F5" stroke="#2B2D42" stroke-width="1.6" />
+          <path d="M30 42 L40 46 M44 38 L52 44 M34 50 L48 48" stroke="#2B2D42" stroke-width="1.3" />
+          <path d="M110 92 Q116 74 134 74 Q148 76 152 92 Z" fill="#FDE9DF" stroke="#2B2D42" stroke-width="1.5" />
+          <path d="M90 74 L105 74 L110 92 L87 92 Z" fill="#FFFDF9" stroke="#2B2D42" stroke-width="1.5" />
+          <circle cx="98" cy="65" r="8" fill="#FFFDF9" stroke="#2B2D42" stroke-width="1.5" />
+          <!-- Heavy distracting FG leaves & grass spikes -->
+          <g stroke="#2B2D42" stroke-width="1.8">
+            <path d="M6 12 Q28 18 46 32 M16 14 L24 28 M26 18 L38 26" />
+            <path d="M6 114 L14 92 L22 114 L32 94 L40 114 L50 98 L58 114" fill="#FFFDF9" />
+            <path d="M150 114 L158 92 L166 114 L176 90 L184 114 L194 94 L204 114" fill="#FFFDF9" />
+          </g>
+        </g>
+        <rect x="6" y="6" width="198" height="108" rx="6" stroke="#F6C5B8" stroke-width="1.4" />
+        <text x="105" y="128" text-anchor="middle" fill="#E76F51" font-family="Be Vietnam Pro, sans-serif" font-size="8" font-weight="700">Mọi lớp đậm &amp; chi tiết như nhau → Rối mắt</text>
+
+        <!-- Arrow -->
+        <path d="M209 60 H221 M217 56 L221 60 L217 64" stroke="#E0487B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+        <!-- RIGHT: Adjusted with clear Focal Point -->
+        <g clip-path="url(#fp-good)">
+          <rect x="226" y="6" width="198" height="108" fill="#F9FBFD" />
+          <!-- Simplified pale low-contrast BG -->
+          <path d="M226 62 Q278 46 332 56 Q378 44 424 54 V114 H226 Z" fill="#EDF1F7" stroke="#D1D8E3" stroke-width="0.9" />
+          <g fill="#E4E9F2" stroke="#C5CCD9" stroke-width="0.8">
+            <rect x="364" y="42" width="10" height="10" />
+            <path d="M376 52 V41 H388 V52 M378 41 A4 4 0 0 1 386 41" />
+            <rect x="390" y="44" width="10" height="8" />
+          </g>
+          <!-- Soft ground -->
+          <path d="M226 84 Q316 72 424 86 V114 H226 Z" fill="#FFF7FA" stroke="#F8BBD0" stroke-width="1" />
+          <!-- Soft olive tree (supporting MG, medium-low contrast) -->
+          <path d="M256 90 Q254 70 264 56" stroke="#B59E96" stroke-width="3" stroke-linecap="round" />
+          <path d="M242 46 Q254 30 278 36 Q288 44 276 54 Q252 56 242 46 Z" fill="#E8F7F5" stroke="#9CCAC4" stroke-width="1.1" />
+          <!-- Subtle warm glow behind Focal Point -->
+          <circle cx="326" cy="74" r="30" fill="#FFF0F5" />
+          <circle cx="326" cy="74" r="28" stroke="#F06292" stroke-width="1" stroke-dasharray="3 3" />
+          <!-- SHARP HIGH-CONTRAST FOCAL POINT: Jesus & rock -->
+          <path d="M332 94 Q338 73 356 73 Q371 75 375 94 Z" fill="#FDE9DF" stroke="#2B2D42" stroke-width="1.9" stroke-linejoin="round" />
+          <path d="M308 95 Q320 92 334 95 L334 98 H305 Z" fill="#F8BBD0" stroke="#2B2D42" stroke-width="1.7" />
+          <path d="M312 73 L329 73 L334 95 L309 95 Z" fill="#FFFDF9" stroke="#2B2D42" stroke-width="2.2" stroke-linejoin="round" />
+          <path d="M326 77 L340 74" stroke="#E0487B" stroke-width="2.2" stroke-linecap="round" />
+          <circle cx="322" cy="63" r="9.5" fill="#FFFDF9" stroke="#2B2D42" stroke-width="2.4" />
+          <path d="M313 61 C314 54 330 54 331 61 C331 66 329 71 327 73 M313 61 C312 67 313 71 315 73" stroke="#2B2D42" stroke-width="1.6" stroke-linecap="round" />
+          <!-- Simplified quiet FG silhouettes (low detail) -->
+          <path d="M226 6 H262 Q244 24 226 30 Z" fill="#5C6274" opacity="0.2" />
+          <path d="M226 114 V102 Q244 100 264 114 Z M382 114 Q398 98 424 102 V114 Z" fill="#5C6274" opacity="0.22" />
+        </g>
+        <rect x="226" y="6" width="198" height="108" rx="6" stroke="#B5E4DD" stroke-width="1.4" />
+        <text x="325" y="128" text-anchor="middle" fill="#2A9D8F" font-family="Be Vietnam Pro, sans-serif" font-size="8" font-weight="700">Giản lược FG &amp; BG • Đẩy rõ Tiêu điểm (MG)</text>
+      </svg>
+    </VisualBox>
+    <BulletList>
+      <li><strong>Tiêu điểm (Focal Point)</strong>: vùng quan trọng nhất thu hút ánh nhìn đầu tiên (thường nằm ở lớp chứa <strong>nhân vật &amp; hành động chính</strong>).</li>
+      <li><strong>Ở lớp có đối tượng chính (MG)</strong>: tập trung <strong>chi tiết rõ nhất</strong> (ngũ quan, bàn tay, nếp áo chính), đi <strong>nét đậm – sắc</strong> và giữ <strong>độ tương phản cao nhất</strong>.</li>
+      <li><strong>Ở các lớp phụ (FG &amp; BG)</strong>: chủ động <strong>giảm chi tiết vụn</strong> (chỉ giữ mảng dáng tổng thể) và <strong>hạ tương phản / giảm độ đậm nét</strong> — đặc biệt Hậu cảnh càng xa càng mảnh và nhạt dần.</li>
+    </BulletList>
+  </SubBlock>
+
+  <SubBlock title="Thực hành: Điều chỉnh Tiêu điểm trực tiếp lên bài vẽ Tiết 1">
+    <Steps>
+      <li>Khoanh nhẹ xác định <strong>tiêu điểm chính</strong> trên bài *Chúa Giêsu cầu nguyện trong vườn Cây Dầu*: cụm <strong>Chúa Giêsu và tảng đá</strong>.</li>
+      <li><strong>Giản lược Hậu cảnh (BG)</strong>: xóa bớt gạch ngói, cửa sổ nhỏ ở thành Do Thái xa và nét rậm trên núi/mây — chỉ giữ lại <strong>đường bao mảnh, nét nhạt</strong>.</li>
+      <li><strong>Gom mảng Tiền cảnh (FG)</strong>: gom các cành lá, bụi cỏ sát góc khung thành <strong>mảng lớn gọn gàng</strong>, tránh tỉa từng chiếc lá sắc cạnh gây hút mắt nhầm.</li>
+      <li><strong>Tăng tương phản &amp; chi tiết cho Tiêu điểm (MG)</strong>: nhấn <strong>line weight</strong> (Buổi 1) đậm chắc quanh nhân vật chính, làm rõ tư thế (<strong>line of action</strong>) và cảm xúc cầu nguyện.</li>
+    </Steps>
+  </SubBlock>
+
+  <CompareGrid>
+    <CompareCard kind="do">
+      <Fragment slot="desc">Nheo mắt kiểm tra: thấy ngay <strong>nhân vật chính bật ra đầu tiên</strong>, hai lớp phụ chỉ đóng vai trò <strong>đỡ nền và mở chiều sâu</strong>.</Fragment>
+    </CompareCard>
+    <CompareCard kind="dont">
+      <Fragment slot="desc">Tiếc công nên vẽ <strong>mọi cái cây, mái nhà xa và ngọn cỏ đều rõ nét như nhau</strong> → người xem không biết nhìn vào đâu.</Fragment>
+    </CompareCard>
+  </CompareGrid>
+
+  <Fragment slot="in-class">Chỉnh sửa trực tiếp vào <strong>bài vẽ vườn Cây Dầu (Tiết 1)</strong>: hạ chi tiết và độ đậm ở FG &amp; BG, đẩy rõ chi tiết và tương phản cho <strong>tiêu điểm Chúa Giêsu</strong>.</Fragment>
+  <Fragment slot="homework">Hoàn thiện sạch sẽ bài <strong>vườn Cây Dầu</strong> (áp dụng đầy đủ <strong>line weight, line of action</strong> đã học ở Buổi 1) sao cho tiêu điểm nổi bật rõ ràng.</Fragment>
+</ChibiLessonLayout>

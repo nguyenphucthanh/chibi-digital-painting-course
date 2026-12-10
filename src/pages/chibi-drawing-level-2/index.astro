@@ -66,6 +66,72 @@ const lessons3 = [
     tags: ['3VP + Foreshortening', 'Góc cao & thấp'],
   },
 ].map((l) => ({ ...l, href: `/chibi-drawing-level-2/buoi-3-tiet-${l.n}`, duration: '60 phút' }));
+
+const sessionTitle4 = 'Cảnh nền đơn giản';
+const lessons4 = [
+  {
+    n: 1,
+    title: 'Không gian 3 lớp: Foreground – Midground – Background',
+    goal: 'Nắm định nghĩa 3 lớp không gian FG – MG – BG và vẽ bản nháp tranh 3 lớp: Chúa Giêsu cầu nguyện trong vườn Cây Dầu.',
+    tags: ['FG – MG – BG', 'Vườn Cây Dầu'],
+  },
+  {
+    n: 2,
+    title: 'Tiêu điểm (Focal Point): Phân cấp chi tiết & tương phản',
+    goal: 'Tập trung chi tiết và độ tương phản vào lớp có đối tượng chính, giảm chi tiết ở các lớp phụ và điều chỉnh trực tiếp vào bài Tiết 1.',
+    tags: ['Tiêu điểm', 'Chi tiết & Tương phản'],
+  },
+  {
+    n: 3,
+    title: 'Bố cục & Phân bố tỉ lệ không gian (1/2 – 1/3 – 2/3)',
+    goal: 'Phân bố không gian cho 3 lớp theo tỉ lệ 1/2, 1/3, 2/3 khung tranh và phác nháp: Chúa Giêsu và ông Phê-rô nướng cá trên bờ biển.',
+    tags: ['Bố cục 1/2 – 1/3 – 2/3', 'Bờ biển'],
+  },
+].map((l) => ({ ...l, href: `/chibi-drawing-level-2/buoi-4-tiet-${l.n}`, duration: '60 phút' }));
+
+const sessionTitle5 = 'Góc máy, bố cục, storyboard';
+const lessons5 = [
+  {
+    n: 1,
+    title: '3 Góc máy cơ bản: Ngang tầm mắt – Góc thấp – Góc cao',
+    goal: 'Hiểu cảm xúc của 3 góc máy cơ bản (ngang tầm mắt, góc thấp, góc cao) và vẽ tại lớp cảnh Chúa Giêsu và người mù Giê-ri-khô.',
+    tags: ['Góc máy', 'Người mù Giê-ri-khô'],
+  },
+  {
+    n: 2,
+    title: 'Khoảng cách (Cỡ cảnh): Wide Shot – Medium Shot – Close Up',
+    goal: 'Phân biệt 3 cỡ cảnh Toàn – Trung – Cận, phối hợp đổi cỡ cảnh trong comic/storyboard và vẽ 2 panel Chúa Giêsu chịu phép rửa.',
+    tags: ['Wide / Medium / Close Up', 'Comic 2 panel'],
+  },
+  {
+    n: 3,
+    title: 'Các dạng Bố cục phổ biến & Triển khai Storyboard',
+    goal: 'Nắm tổng quan các kiểu bố cục, trọng tâm 3 bố cục phổ biến (1/3, đường dẫn, đường cong S/C), vẽ Chúa Giêsu bên bờ giếng và hoàn thiện storyboard.',
+    tags: ['Bố cục 1/3', 'Đường dẫn', 'Storyboard'],
+  },
+].map((l) => ({ ...l, href: `/chibi-drawing-level-2/buoi-5-tiet-${l.n}`, duration: '60 phút' }));
+
+const sessionTitle6 = 'Tranh hoàn thiện';
+const lessons6 = [
+  {
+    n: 1,
+    title: 'Ôn tổng hợp: Các yếu tố tạo nên bức tranh hoàn thiện',
+    goal: 'Ôn lại toàn bộ kiến thức trọng tâm Buổi 1–5: câu chuyện, bố cục, góc máy, phối cảnh, khung cảnh 2–3 lớp, nhân vật và ánh sáng/màu sắc.',
+    tags: ['Ôn tổng hợp', 'Checklist'],
+  },
+  {
+    n: 2,
+    title: 'Sửa bài triển khai từ Storyboard',
+    goal: 'Nhận góp ý và chỉnh sửa trực tiếp các lỗi bố cục, góc máy, phối cảnh, 2–3 lớp và nét vẽ trên chuỗi tranh triển khai từ storyboard.',
+    tags: ['Sửa bài', 'Storyboard'],
+  },
+  {
+    n: 3,
+    title: 'Vẽ bản sao thứ 2 cho tranh ưng ý nhất & Lên màu hoàn thiện',
+    goal: 'Chọn 1 bức tranh ưng ý nhất từ chuỗi minh họa, vẽ thành bản sao thứ 2 sạch nét để lên màu và nộp trọn bộ sản phẩm cuối khóa.',
+    tags: ['Bản sao lên màu', 'Sản phẩm cuối khóa'],
+  },
+].map((l) => ({ ...l, href: `/chibi-drawing-level-2/buoi-6-tiet-${l.n}`, duration: '60 phút' }));
 ---
 
 <CourseIndex
@@ -74,14 +140,17 @@ const lessons3 = [
   badge="Giáo án chuẩn A4 • 210 × 297 mm"
   meta={[{ label: 'Đối tượng', value: 'Đã hoàn thành Level 1' }]}
   stats={[
-    { num: 3, label: 'Buổi học' },
-    { num: 9, label: 'Tiết giáo án' },
+    { num: 6, label: 'Buổi học' },
+    { num: 18, label: 'Tiết giáo án' },
     { num: "60'", label: 'Mỗi tiết' },
   ]}
   sessions={[
     { n: 1, title: sessionTitle1, accent: '#FF8A65', lessons: lessons1 },
     { n: 2, title: sessionTitle2, accent: '#4DB6AC', lessons: lessons2 },
     { n: 3, title: sessionTitle3, accent: '#7986CB', lessons: lessons3 },
+    { n: 4, title: sessionTitle4, accent: '#F06292', lessons: lessons4 },
+    { n: 5, title: sessionTitle5, accent: '#FFB74D', lessons: lessons5 },
+    { n: 6, title: sessionTitle6, accent: '#9575CD', lessons: lessons6 },
   ]}
   footer="Giáo trình Chibi Drawing Level 2"
 />

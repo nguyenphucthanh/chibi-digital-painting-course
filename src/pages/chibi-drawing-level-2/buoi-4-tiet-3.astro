@@ -1,0 +1,177 @@
+---
+import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, Steps } from '../../components/lesson';
+
+const l2 = {
+  course: 'Chibi Drawing Level 2',
+  back: '/chibi-drawing-level-2',
+  backLabel: 'Level 2',
+  level: 'Nâng cao',
+  sessionTitle: 'Cảnh nền đơn giản',
+};
+---
+
+<ChibiLessonLayout
+  {...l2}
+  session={4}
+  n={3}
+  title="Bố cục & Phân bố tỉ lệ không gian (1/2 – 1/3 – 2/3)"
+  goal="Biết cách chia tỉ lệ khung tranh 1/2, 1/3 hay 2/3 cho các lớp FG – MG – BG theo cảm xúc câu chuyện, và dựng bản nháp: Chúa Giêsu và ông Phê-rô nướng cá trên bờ biển."
+>
+  <Fragment slot="visual">
+    <svg viewBox="0 0 116 90" width="110" height="86" fill="none" role="img" aria-label="Bố cục tỉ lệ 1/3 và 2/3 khung tranh">
+      <rect x="8" y="10" width="100" height="70" rx="6" fill="#FFFDF9" stroke="#2B2D42" stroke-width="1.6" />
+      <!-- 1/3 sky & sea (BG) -->
+      <rect x="8" y="10" width="100" height="23" rx="5" fill="#EBF5FA" />
+      <!-- 2/3 beach (MG + FG) -->
+      <rect x="8" y="33" width="100" height="47" rx="5" fill="#FFF3E8" />
+      <!-- 1/3 grid lines -->
+      <g stroke="#F06292" stroke-width="1.1" stroke-dasharray="3 2.5">
+        <line x1="8" y1="33" x2="108" y2="33" />
+        <line x1="8" y1="56" x2="108" y2="56" />
+        <line x1="41" y1="10" x2="41" y2="80" />
+        <line x1="75" y1="10" x2="75" y2="80" />
+      </g>
+      <!-- Focal dots at intersections -->
+      <circle cx="41" cy="56" r="3" fill="#E0487B" />
+      <circle cx="75" cy="56" r="3" fill="#E0487B" />
+      <!-- Mini campfire -->
+      <path d="M58 55 Q62 62 58 67 Q54 62 58 55 Z" fill="#F4A261" stroke="#D97736" stroke-width="1.2" />
+      <text x="15" y="25" fill="#3B82A6" font-family="Be Vietnam Pro, sans-serif" font-size="7.5" font-weight="700">1/3</text>
+      <text x="15" y="68" fill="#D97736" font-family="Be Vietnam Pro, sans-serif" font-size="7.5" font-weight="700">2/3</text>
+    </svg>
+  </Fragment>
+
+  <SubBlock title="Phân bố tỉ lệ cho FG – MG – BG: Dùng 1/2, 1/3 hay 2/3 khung tranh?">
+    <VisualBox label="So sánh 3 cách chia tỉ lệ không gian khung tranh">
+      <svg viewBox="0 0 430 106" width="100%" height="96" fill="none" role="img" aria-label="So sánh bố cục chia đôi 1/2, bố cục 2/3 hậu cảnh và bố cục 2/3 trung tiền cảnh">
+        <!-- Panel 1: 1/2 - 1/2 -->
+        <rect x="6" y="6" width="132" height="80" rx="5" fill="#F4F8FB" stroke="#F8BBD0" stroke-width="1.3" />
+        <rect x="6" y="46" width="132" height="40" rx="4" fill="#FFF3E8" />
+        <line x1="6" y1="46" x2="138" y2="46" stroke="#E0487B" stroke-width="1.3" stroke-dasharray="4 3" />
+        <circle cx="72" cy="34" r="6" fill="#FFFDF9" stroke="#F4A261" stroke-width="1.2" />
+        <path d="M58 46 Q72 41 86 46" stroke="#B0BAC9" stroke-width="1.1" />
+        <circle cx="72" cy="60" r="5" fill="#FFFDF9" stroke="#2B2D42" stroke-width="1.4" />
+        <path d="M67 66 H77 L79 76 H65 Z" fill="#F8BBD0" stroke="#2B2D42" stroke-width="1.3" />
+        <g font-family="Be Vietnam Pro, sans-serif" font-weight="700">
+          <text x="14" y="20" fill="#7B8794" font-size="7.2">1/2 BG</text>
+          <text x="14" y="79" fill="#D97736" font-size="7.2">1/2 MG+FG</text>
+          <text x="72" y="100" text-anchor="middle" fill="#5C6274" font-size="7.8">1/2 – 1/2 • Cân bằng, tĩnh lặng</text>
+        </g>
+
+        <!-- Panel 2: 2/3 BG - 1/3 MG+FG -->
+        <rect x="149" y="6" width="132" height="80" rx="5" fill="#F4F8FB" stroke="#F8BBD0" stroke-width="1.3" />
+        <rect x="149" y="59" width="132" height="27" rx="4" fill="#FFF3E8" />
+        <line x1="149" y1="59" x2="281" y2="59" stroke="#E0487B" stroke-width="1.3" stroke-dasharray="4 3" />
+        <path d="M174 28 Q186 20 198 28 Q208 23 218 29 M236 22 Q246 16 256 22" stroke="#B0BAC9" stroke-width="1.2" stroke-linecap="round" />
+        <path d="M149 59 Q196 42 238 54 Q264 46 281 55 V59 H149 Z" fill="#E6ECF4" />
+        <circle cx="215" cy="65" r="3.5" fill="#FFFDF9" stroke="#2B2D42" stroke-width="1.3" />
+        <path d="M212 69 H218 L219 77 H211 Z" fill="#F8BBD0" stroke="#2B2D42" stroke-width="1.2" />
+        <g font-family="Be Vietnam Pro, sans-serif" font-weight="700">
+          <text x="157" y="20" fill="#3B82A6" font-size="7.2">2/3 BG (trời/biển)</text>
+          <text x="157" y="80" fill="#D97736" font-size="7.2">1/3 MG</text>
+          <text x="215" y="100" text-anchor="middle" fill="#2A9D8F" font-size="7.8">2/3 BG – 1/3 MG • Bao la, rộng mở</text>
+        </g>
+
+        <!-- Panel 3: 1/3 BG - 2/3 MG+FG -->
+        <rect x="292" y="6" width="132" height="80" rx="5" fill="#F4F8FB" stroke="#E0487B" stroke-width="1.5" />
+        <rect x="292" y="33" width="132" height="53" rx="4" fill="#FFF3E8" />
+        <line x1="292" y1="33" x2="424" y2="33" stroke="#E0487B" stroke-width="1.3" stroke-dasharray="4 3" />
+        <circle cx="388" cy="26" r="5" fill="#FFFDF9" stroke="#F4A261" stroke-width="1.1" />
+        <circle cx="338" cy="52" r="6" fill="#FFFDF9" stroke="#2B2D42" stroke-width="1.5" />
+        <path d="M331 59 H345 L347 73 H329 Z" fill="#FFFDF9" stroke="#2B2D42" stroke-width="1.4" />
+        <circle cx="378" cy="52" r="6" fill="#FFFDF9" stroke="#2B2D42" stroke-width="1.5" />
+        <path d="M371 59 H385 L387 73 H369 Z" fill="#F8BBD0" stroke="#2B2D42" stroke-width="1.4" />
+        <path d="M358 63 Q362 69 358 73 Q354 69 358 63 Z" fill="#F4A261" stroke="#D97736" stroke-width="1.2" />
+        <g font-family="Be Vietnam Pro, sans-serif" font-weight="700">
+          <text x="300" y="19" fill="#3B82A6" font-size="7.2">1/3 BG</text>
+          <text x="300" y="80" fill="#E0487B" font-size="7.2">2/3 MG + FG</text>
+          <text x="358" y="100" text-anchor="middle" fill="#E0487B" font-size="7.8">1/3 BG – 2/3 MG • Gần gũi, kể chuyện</text>
+        </g>
+      </svg>
+    </VisualBox>
+    <BulletList>
+      <li><strong>Tỉ lệ 1/2 – 1/2</strong>: đường chân trời cắt giữa khung → tạo cảm giác <strong>cân bằng, trang nghiêm hoặc phản chiếu</strong> (tránh xếp mọi vật đối xứng cứng nhắc).</li>
+      <li><strong>Tỉ lệ 2/3 Background – 1/3 Mid/Fore</strong>: hạ thấp đường chân trời để trời/biển chiếm <strong>2/3 khung</strong> → nhấn mạnh sự <strong>bao la, thoáng đãng, bình yên</strong>.</li>
+      <li><strong>Tỉ lệ 1/3 Background – 2/3 Mid/Fore</strong>: nâng đường chân trời lên 1/3 trên để mặt đất &amp; nhân vật chiếm <strong>2/3 khung</strong> → tạo không khí <strong>ấm cúng, gần gũi</strong>, ưu tiên tương tác giữa các nhân vật.</li>
+    </BulletList>
+  </SubBlock>
+
+  <SubBlock title="Thực hành: Bản nháp “Chúa Giêsu &amp; ông Phê-rô nướng cá trên bờ biển”">
+    <VisualBox label="Gợi ý bố cục 1/3 BG (biển trời) – 2/3 MG &amp; FG (bờ cát, bếp lửa nướng cá &amp; 2 nhân vật)">
+      <svg viewBox="0 0 430 110" width="100%" height="102" fill="none" role="img" aria-label="Bản nháp bố cục Chúa Giêsu và ông Phê-rô nướng cá trên bờ biển với tỉ lệ 1/3 và 2/3">
+        <!-- Left proportion ruler -->
+        <rect x="8" y="6" width="88" height="32" rx="4" fill="#EBF5FA" stroke="#B0D4E8" stroke-width="1.2" />
+        <text x="52" y="20" text-anchor="middle" fill="#3B82A6" font-family="Be Vietnam Pro, sans-serif" font-size="8" font-weight="700">1/3 trên (BG)</text>
+        <text x="52" y="31" text-anchor="middle" fill="#5C6274" font-family="Be Vietnam Pro, sans-serif" font-size="6.8">Biển, bình minh, thuyền</text>
+
+        <rect x="8" y="40" width="88" height="62" rx="4" fill="#FFF0F5" stroke="#F8BBD0" stroke-width="1.2" />
+        <text x="52" y="62" text-anchor="middle" fill="#E0487B" font-family="Be Vietnam Pro, sans-serif" font-size="8" font-weight="700">2/3 dưới (MG+FG)</text>
+        <text x="52" y="74" text-anchor="middle" fill="#5C6274" font-family="Be Vietnam Pro, sans-serif" font-size="6.8">Bờ cát, bếp lửa,</text>
+        <text x="52" y="84" text-anchor="middle" fill="#5C6274" font-family="Be Vietnam Pro, sans-serif" font-size="6.8">Chúa &amp; Phê-rô, lưới cá</text>
+
+        <!-- Right sketch frame -->
+        <defs>
+          <clipPath id="sea-frame"><rect x="110" y="6" width="312" height="96" rx="6" /></clipPath>
+        </defs>
+        <g clip-path="url(#sea-frame)">
+          <!-- BG: 1/3 top sky & sea -->
+          <rect x="110" y="6" width="312" height="32" fill="#F2F8FC" />
+          <path d="M110 38 Q154 27 196 34 Q224 30 248 38 Z" fill="#E4ECF4" />
+          <!-- Rising sun -->
+          <path d="M322 38 A11 11 0 0 1 344 38" fill="#FFF3E8" stroke="#F4A261" stroke-width="1.2" />
+          <!-- Distant boat silhouette -->
+          <path d="M362 36 H386 L382 40 H366 Z M374 36 V21 L383 34 H374 Z" fill="#DCE4EE" stroke="#9AA5B1" stroke-width="0.9" stroke-linejoin="round" />
+          <!-- Sea ripples & shoreline -->
+          <rect x="110" y="38" width="312" height="14" fill="#E4F2F8" />
+          <path d="M110 52 Q208 46 302 53 Q368 57 422 50 V102 H110 Z" fill="#FFF6EC" stroke="#FAD4B4" stroke-width="1.2" />
+          <line x1="110" y1="38" x2="422" y2="38" stroke="#E0487B" stroke-width="1" stroke-dasharray="4 3" />
+
+          <!-- MG: Campfire & grilling fish (center focal) -->
+          <ellipse cx="266" cy="84" rx="18" ry="5.5" fill="#FDE2CE" stroke="#D97736" stroke-width="1.2" />
+          <path d="M254 84 L278 78 M254 78 L278 84" stroke="#8C6D62" stroke-width="2" stroke-linecap="round" />
+          <path d="M266 66 Q273 74 266 82 Q259 74 266 66 Z" fill="#F4A261" stroke="#D97736" stroke-width="1.3" />
+          <!-- Grilling fish -->
+          <path d="M255 76 Q266 71 276 76 Q266 81 255 76 Z M276 76 L281 73 V79 Z" fill="#E8F7F5" stroke="#2B2D42" stroke-width="1.2" stroke-linejoin="round" />
+
+          <!-- MG: Jesus (left of fire) -->
+          <circle cx="220" cy="54" r="9.5" fill="#FFFDF9" stroke="#2B2D42" stroke-width="2" />
+          <path d="M211 52 C212 44 228 44 229 52 C230 58 228 63 226 65 M211 52 C210 58 211 63 213 65" stroke="#2B2D42" stroke-width="1.4" stroke-linecap="round" />
+          <path d="M211 65 L229 65 L234 86 L206 86 Z" fill="#FFFDF9" stroke="#2B2D42" stroke-width="1.9" stroke-linejoin="round" />
+          <path d="M227 70 L246 74" stroke="#E0487B" stroke-width="2" stroke-linecap="round" />
+
+          <!-- MG: Peter (right of fire) -->
+          <circle cx="312" cy="55" r="9.5" fill="#FFFDF9" stroke="#2B2D42" stroke-width="2" />
+          <path d="M303 52 Q306 44 313 45 Q320 45 321 52" stroke="#2B2D42" stroke-width="1.7" stroke-linecap="round" />
+          <path d="M307 62 Q312 65 317 62" stroke="#5C6274" stroke-width="1.4" stroke-linecap="round" />
+          <path d="M303 66 L321 66 L325 86 L298 86 Z" fill="#F8BBD0" stroke="#2B2D42" stroke-width="1.9" stroke-linejoin="round" />
+          <path d="M304 71 L287 74" stroke="#2B2D42" stroke-width="2" stroke-linecap="round" />
+
+          <!-- FG: Quiet rock & fishing net in bottom corners -->
+          <path d="M110 102 V82 Q132 76 154 90 Q168 96 178 102 Z" fill="#5C6274" opacity="0.2" stroke="#5C6274" stroke-width="1.2" />
+          <path d="M120 94 L144 86 M126 99 L152 91 M130 85 L146 98" stroke="#5C6274" stroke-width="0.9" opacity="0.5" />
+          <path d="M380 102 Q396 86 422 90 V102 Z" fill="#5C6274" opacity="0.18" />
+        </g>
+        <rect x="110" y="6" width="312" height="96" rx="6" stroke="#F8BBD0" stroke-width="1.4" />
+      </svg>
+    </VisualBox>
+    <Steps>
+      <li>Chọn tỉ lệ khung tranh phù hợp (gợi ý: <strong>1/3 trên cho BG biển trời</strong> và <strong>2/3 dưới cho MG + FG bờ cát</strong> để tăng cảm giác ấm cúng, thân tình).</li>
+      <li>Đặt <strong>tiêu điểm</strong> ở cụm <strong>Chúa Giêsu – bếp lửa nướng cá – ông Phê-rô</strong> trong lớp Midground (canh gần giao điểm 1/3 để bố cục tự nhiên).</li>
+      <li>Phác mờ <strong>BG đơn giản</strong> (đường chân trời biển, mặt trời bình minh, chiếc thuyền nhỏ từ xa) và chấm gọn <strong>FG ở góc dưới</strong> (tảng đá, vạt lưới cá).</li>
+      <li>Giữ ở <strong>mức độ bản nháp</strong>; tự kiểm tra đủ 3 yếu tố của Buổi 4: <strong>3 lớp không gian → rõ tiêu điểm → tỉ lệ 1/3 – 2/3 hợp lý</strong>.</li>
+    </Steps>
+  </SubBlock>
+
+  <CompareGrid>
+    <CompareCard kind="do">
+      <Fragment slot="desc">Ưu tiên <strong>2/3 khung tranh cho lớp mang cảm xúc chính</strong> (trời biển hay nhân vật), tránh chia đều phẳng lặng.</Fragment>
+    </CompareCard>
+    <CompareCard kind="dont">
+      <Fragment slot="desc">Chia cả 3 lớp FG – MG – BG <strong>dày đều 1/3 bằng nhau</strong> khiến bức tranh rời rạc và không rõ ý đồ kể chuyện.</Fragment>
+    </CompareCard>
+  </CompareGrid>
+
+  <Fragment slot="in-class">Vẽ <strong>bản nháp</strong> bức tranh <strong>Chúa Giêsu và ông Phê-rô nướng cá trên bờ biển</strong>, áp dụng rõ bố cục tỉ lệ <strong>1/3 – 2/3</strong> (hoặc 1/2), đủ 3 lớp và rõ tiêu điểm.</Fragment>
+  <Fragment slot="homework"><strong>(1)</strong> Hoàn thiện các bài vẽ trên lớp, áp dụng <strong>line weight, line of action…</strong> ở Buổi 1. <strong>(2)</strong> Lựa <strong>1 câu chuyện hoặc dụ ngôn trong Kinh Thánh</strong>, dựng <strong>storyboard khoảng 6–8–10–12 panel</strong> tùy sức để chuẩn bị cho các buổi sau.</Fragment>
+</ChibiLessonLayout>

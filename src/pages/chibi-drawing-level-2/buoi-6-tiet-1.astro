@@ -1,0 +1,128 @@
+---
+import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, Steps } from '../../components/lesson';
+
+const l2 = {
+  course: 'Chibi Drawing Level 2',
+  back: '/chibi-drawing-level-2',
+  backLabel: 'Level 2',
+  level: 'Nâng cao',
+  sessionTitle: 'Tranh hoàn thiện',
+};
+---
+
+<ChibiLessonLayout
+  {...l2}
+  session={6}
+  n={1}
+  title="Ôn tổng hợp: Các yếu tố tạo nên bức tranh hoàn thiện"
+  goal="Hệ thống lại toàn bộ kiến thức trọng tâm từ Buổi 1 đến Buổi 5 và nắm rõ các yếu tố cấu thành một bức tranh hoàn chỉnh: câu chuyện, bố cục, góc máy, phối cảnh, khung cảnh 2–3 lớp, nhân vật và ánh sáng/màu sắc."
+>
+  <Fragment slot="visual">
+    <svg viewBox="0 0 116 90" width="110" height="86" fill="none" role="img" aria-label="Bức tranh hoàn thiện kết hợp câu chuyện, bố cục, phối cảnh và 3 lớp">
+      <!-- Outer picture frame -->
+      <rect x="14" y="10" width="88" height="68" rx="7" fill="#FFFDF9" stroke="#6E4EB0" stroke-width="2" />
+      <!-- Rule of thirds subtle lines -->
+      <g stroke="#D5C6EE" stroke-width="1" stroke-dasharray="3 2">
+        <line x1="43" y1="10" x2="43" y2="78" /><line x1="73" y1="10" x2="73" y2="78" />
+        <line x1="14" y1="33" x2="102" y2="33" /><line x1="14" y1="56" x2="102" y2="56" />
+      </g>
+      <!-- Simple 3-layer scene inside -->
+      <path d="M15 56 Q44 38 72 48 Q88 40 101 48 V77 H15 Z" fill="#F3EFFB" />
+      <circle cx="82" cy="24" r="6" fill="#FFF3E8" stroke="#F4A261" stroke-width="1.3" />
+      <!-- Chibi focal at 1/3 -->
+      <circle cx="43" cy="40" r="8.5" fill="#FFFDF9" stroke="#2B2D42" stroke-width="2" />
+      <path d="M35 50 L51 50 L53 68 L33 68 Z" fill="#D5C6EE" stroke="#2B2D42" stroke-width="1.8" stroke-linejoin="round" />
+      <!-- Subtle FG corner -->
+      <path d="M15 77 V66 Q26 64 34 77 Z M84 77 Q92 64 101 66 V77 Z" fill="#6E4EB0" opacity="0.22" />
+      <!-- Star badge -->
+      <circle cx="98" cy="14" r="9" fill="#F4A261" stroke="#FFFDF9" stroke-width="1.5" />
+      <path d="M94 14 L97 17 L102 11" stroke="#FFFDF9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  </Fragment>
+
+  <SubBlock title="4 Nhóm yếu tố làm nên một bức tranh hoàn thiện">
+    <VisualBox label="Tổng hợp kiến thức Buổi 1 → Buổi 5 thành bức tranh hoàn chỉnh">
+      <svg viewBox="0 0 430 120" width="100%" height="110" fill="none" role="img" aria-label="Sơ đồ 4 trụ cột hội tụ tạo nên bức tranh hoàn thiện">
+        <!-- 4 Pillar cards -->
+        <!-- 1. Story -->
+        <rect x="6" y="8" width="94" height="86" rx="6" fill="#FFFDF9" stroke="#D5C6EE" stroke-width="1.4" />
+        <rect x="6" y="8" width="94" height="20" rx="5" fill="#F3EFFB" />
+        <text x="53" y="21" text-anchor="middle" fill="#6E4EB0" font-family="Be Vietnam Pro, sans-serif" font-size="7.5" font-weight="700">1. Câu chuyện</text>
+        <path d="M32 42 H74 M32 50 H68 M32 58 H60" stroke="#9575CD" stroke-width="1.6" stroke-linecap="round" />
+        <circle cx="72" cy="58" r="4" fill="#F4A261" />
+        <text x="53" y="74" text-anchor="middle" fill="#5C6274" font-family="Be Vietnam Pro, sans-serif" font-size="6.8">Nội dung rõ ràng</text>
+        <text x="53" y="84" text-anchor="middle" fill="#5C6274" font-family="Be Vietnam Pro, sans-serif" font-size="6.8">Cảm xúc dễ đọc</text>
+
+        <!-- 2. Composition + Camera + Perspective -->
+        <rect x="114" y="8" width="94" height="86" rx="6" fill="#FFFDF9" stroke="#D5C6EE" stroke-width="1.4" />
+        <rect x="114" y="8" width="94" height="20" rx="5" fill="#F3EFFB" />
+        <text x="161" y="21" text-anchor="middle" fill="#6E4EB0" font-family="Be Vietnam Pro, sans-serif" font-size="7.5" font-weight="700">2. Bố cục &amp; Phối cảnh</text>
+        <rect x="136" y="34" width="50" height="28" rx="3" fill="#FFF3E8" stroke="#D97736" stroke-width="1.2" />
+        <line x1="152" y1="34" x2="152" y2="62" stroke="#FAD4B4" stroke-width="1" stroke-dasharray="2 2" />
+        <line x1="136" y1="44" x2="186" y2="44" stroke="#FAD4B4" stroke-width="1" stroke-dasharray="2 2" />
+        <path d="M136 62 L161 44 L186 62" stroke="#D97736" stroke-width="1.1" />
+        <circle cx="152" cy="44" r="2.6" fill="#6E4EB0" />
+        <text x="161" y="74" text-anchor="middle" fill="#5C6274" font-family="Be Vietnam Pro, sans-serif" font-size="6.8">Góc máy • Cỡ cảnh</text>
+        <text x="161" y="84" text-anchor="middle" fill="#5C6274" font-family="Be Vietnam Pro, sans-serif" font-size="6.8">1/3, S/C • 2VP/3VP</text>
+
+        <!-- 3. Character + 2-3 Layers -->
+        <rect x="222" y="8" width="94" height="86" rx="6" fill="#FFFDF9" stroke="#D5C6EE" stroke-width="1.4" />
+        <rect x="222" y="8" width="94" height="20" rx="5" fill="#F3EFFB" />
+        <text x="269" y="21" text-anchor="middle" fill="#6E4EB0" font-family="Be Vietnam Pro, sans-serif" font-size="7.5" font-weight="700">3. Nhân vật &amp; 3 lớp</text>
+        <path d="M242 60 Q256 46 272 52 Q284 44 296 52 V62 H242 Z" fill="#E8F7F5" stroke="#B5E4DD" stroke-width="1" />
+        <circle cx="269" cy="42" r="6" fill="#FFFDF9" stroke="#2B2D42" stroke-width="1.6" />
+        <path d="M263 49 H275 L277 61 H261 Z" fill="#D5C6EE" stroke="#2B2D42" stroke-width="1.5" />
+        <text x="269" y="74" text-anchor="middle" fill="#5C6274" font-family="Be Vietnam Pro, sans-serif" font-size="6.8">Chibi 3 đầu • Line weight</text>
+        <text x="269" y="84" text-anchor="middle" fill="#5C6274" font-family="Be Vietnam Pro, sans-serif" font-size="6.8">FG – MG – BG • Tiêu điểm</text>
+
+        <!-- 4. Light & Color (Optional) -->
+        <rect x="330" y="8" width="94" height="86" rx="6" fill="#FFFDF9" stroke="#FAD4B4" stroke-width="1.4" stroke-dasharray="4 2.5" />
+        <rect x="330" y="8" width="94" height="20" rx="5" fill="#FFF3E8" />
+        <text x="377" y="21" text-anchor="middle" fill="#D97736" font-family="Be Vietnam Pro, sans-serif" font-size="7.5" font-weight="700">4. Sáng &amp; Màu (Tùy chọn)</text>
+        <circle cx="364" cy="48" r="10" fill="#F4A261" opacity="0.28" />
+        <circle cx="364" cy="48" r="6" fill="#F4A261" />
+        <circle cx="386" cy="43" r="5" fill="#9575CD" />
+        <circle cx="394" cy="54" r="5" fill="#2A9D8F" />
+        <text x="377" y="74" text-anchor="middle" fill="#5C6274" font-family="Be Vietnam Pro, sans-serif" font-size="6.8">1 hướng sáng chính</text>
+        <text x="377" y="84" text-anchor="middle" fill="#5C6274" font-family="Be Vietnam Pro, sans-serif" font-size="6.8">Màu sắc tôn tiêu điểm</text>
+
+        <!-- Plus signs & bottom banner -->
+        <g fill="#6E4EB0" font-family="Be Vietnam Pro, sans-serif" font-size="11" font-weight="700">
+          <text x="107" y="55" text-anchor="middle">+</text>
+          <text x="215" y="55" text-anchor="middle">+</text>
+          <text x="323" y="55" text-anchor="middle">+</text>
+        </g>
+        <rect x="86" y="100" width="258" height="16" rx="8" fill="#6E4EB0" />
+        <text x="215" y="111" text-anchor="middle" fill="#FFFDF9" font-family="Be Vietnam Pro, sans-serif" font-size="7.8" font-weight="700">→ MỘT BỨC TRANH HOÀN THIỆN &amp; GIÀU CẢM XÚC</text>
+      </svg>
+    </VisualBox>
+    <BulletList>
+      <li><strong>Nội dung câu chuyện</strong>: nhìn vào tranh hiểu ngay <strong>nhân vật đang làm gì, tương tác ra sao và mang cảm xúc gì</strong> (không cần chú thích dài).</li>
+      <li><strong>Bố cục, góc máy &amp; phối cảnh</strong>: góc máy (ngang/thấp/cao) và cỡ cảnh (Toàn/Trung/Cận) phục vụ đúng cảm xúc; chọn rõ <strong>1 bố cục chủ đạo</strong> (1/3, đường dẫn, S/C…) và <strong>đường tầm mắt / điểm tụ (1VP–2VP–3VP)</strong> nhất quán.</li>
+      <li><strong>Nhân vật &amp; Khung cảnh 2–3 lớp</strong>: giữ vững <strong>tỉ lệ chibi 3 đầu, line of action, squash &amp; stretch, foreshortening</strong> và <strong>line weight</strong> (Buổi 1); tách bạch <strong>FG – MG – BG</strong>, tập trung chi tiết vào <strong>tiêu điểm</strong> (Buổi 4).</li>
+      <li><strong>Ánh sáng &amp; Màu sắc <em>(optional)</em></strong>: dùng 1 hướng sáng chính và bảng màu tiết chế giúp tách lớp không gian và tăng bầu không khí cho câu chuyện.</li>
+    </BulletList>
+  </SubBlock>
+
+  <SubBlock title="Checklist tự rà soát bài trước khi sửa (Chuẩn bị cho Tiết 2)">
+    <Steps>
+      <li><strong>Đọc lướt toàn bộ storyboard</strong>: kiểm tra mạch truyện có trôi chảy không, các panel liền nhau đã có sự <strong>thay đổi cỡ cảnh / góc máy</strong> để tránh đơn điệu chưa?</li>
+      <li><strong>Kiểm tra không gian 2–3 lớp &amp; Tiêu điểm</strong>: nheo mắt nhìn từng tranh — <strong>nhân vật chính có nổi bật ngay lập tức</strong> hay đang bị cảnh nền rối làm chìm?</li>
+      <li><strong>Kiểm tra phối cảnh &amp; nhân vật</strong>: chân nhân vật có bám đúng mặt đất theo <strong>đường tầm mắt</strong> không? Kiểu tóc, trang phục và tỉ lệ 3 đầu có <strong>đồng nhất</strong> qua các panel không?</li>
+      <li><strong>Đánh dấu 2–3 điểm cần ưu tiên sửa</strong> trên mỗi tranh bằng bút chì nhạt để xử lý nhanh và hiệu quả trong Tiết 2.</li>
+    </Steps>
+  </SubBlock>
+
+  <CompareGrid>
+    <CompareCard kind="do">
+      <Fragment slot="desc">Rà lỗi theo thứ tự <strong>Tổng thể (câu chuyện, bố cục, phối cảnh) → Nhân vật → Chi tiết nét</strong>.</Fragment>
+    </CompareCard>
+    <CompareCard kind="dont">
+      <Fragment slot="desc">Chỉ chăm chăm sửa tiểu tiết (mắt, nếp áo) trong khi <strong>bố cục lệch hoặc nhân vật không khớp phối cảnh nền</strong>.</Fragment>
+    </CompareCard>
+  </CompareGrid>
+
+  <Fragment slot="in-class">Ôn nhanh kiến thức 5 buổi và tự rà soát <strong>bộ tranh triển khai từ storyboard</strong> theo checklist 4 yếu tố; đánh dấu các điểm cần sửa ở mỗi panel.</Fragment>
+  <Fragment slot="homework">Tiếp tục rà soát và bổ sung các panel còn dang dở trong <strong>chuỗi tranh storyboard</strong> để đủ bộ nộp cuối khóa.</Fragment>
+</ChibiLessonLayout>

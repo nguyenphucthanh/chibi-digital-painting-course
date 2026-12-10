@@ -1,0 +1,150 @@
+---
+import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, Steps } from '../../components/lesson';
+
+const l2 = {
+  course: 'Chibi Drawing Level 2',
+  back: '/chibi-drawing-level-2',
+  backLabel: 'Level 2',
+  level: 'Nâng cao',
+  sessionTitle: 'Góc máy, bố cục, storyboard',
+};
+---
+
+<ChibiLessonLayout
+  {...l2}
+  session={5}
+  n={3}
+  title="Các dạng Bố cục phổ biến & Triển khai Storyboard"
+  goal="Nắm tổng quan các kiểu bố cục kinh điển, vận dụng thành thạo 3 bố cục phổ biến nhất (1/3, đường dẫn, đường cong S/C) vào cảnh Chúa Giêsu bên bờ giếng và hoàn thiện storyboard."
+>
+  <Fragment slot="visual">
+    <svg viewBox="0 0 116 90" width="110" height="86" fill="none" role="img" aria-label="Bố cục 1/3 kết hợp đường cong chữ S dẫn về tiêu điểm">
+      <rect x="8" y="10" width="100" height="70" rx="6" fill="#FFFDF9" stroke="#2B2D42" stroke-width="1.6" />
+      <!-- Rule of thirds grid -->
+      <g stroke="#FFE0B2" stroke-width="1.2" stroke-dasharray="3 2">
+        <line x1="41" y1="10" x2="41" y2="80" /><line x1="75" y1="10" x2="75" y2="80" />
+        <line x1="8" y1="33" x2="108" y2="33" /><line x1="8" y1="57" x2="108" y2="57" />
+      </g>
+      <!-- S-curve leading to focal point -->
+      <path d="M18 78 C24 54 62 66 75 33 C82 18 96 16 104 16" stroke="#2A9D8F" stroke-width="2.2" stroke-linecap="round" />
+      <!-- Focal point at 1/3 intersection -->
+      <circle cx="75" cy="33" r="8" fill="#FFF7E8" stroke="#C97010" stroke-width="2" />
+      <circle cx="75" cy="33" r="3" fill="#C97010" />
+    </svg>
+  </Fragment>
+
+  <SubBlock title="3 Bố cục phổ biến nhất: 1/3 • Đường dẫn • Đường cong S/C">
+    <VisualBox label="Trọng tâm thực hành: 3 kiểu bố cục dễ dùng và hiệu quả nhất">
+      <svg viewBox="0 0 430 114" width="100%" height="104" fill="none" role="img" aria-label="Ba bố cục phổ biến nhất: bố cục 1/3 cảnh Chúa Giêsu bên bờ giếng, đường dẫn và đường cong S/C">
+        <!-- Panel 1: Rule of Thirds (Jesus by the well) -->
+        <rect x="6" y="6" width="132" height="88" rx="6" fill="#FFFDF9" stroke="#FFB74D" stroke-width="1.5" />
+        <rect x="6" y="6" width="132" height="30" rx="5" fill="#F2F8FC" />
+        <rect x="6" y="36" width="132" height="58" rx="5" fill="#FFF8EB" />
+        <!-- 1/3 grid -->
+        <g stroke="#FFD9A0" stroke-width="1" stroke-dasharray="3 2">
+          <line x1="50" y1="6" x2="50" y2="94" /><line x1="94" y1="6" x2="94" y2="94" />
+          <line x1="6" y1="35" x2="138" y2="35" /><line x1="6" y1="65" x2="138" y2="65" />
+        </g>
+        <!-- Stone well & Jesus seated at left 1/3 focal point -->
+        <ellipse cx="54" cy="70" rx="22" ry="7" fill="#E3E8F0" stroke="#2B2D42" stroke-width="1.4" />
+        <path d="M32 70 V84 Q54 91 76 84 V70" fill="#EDF1F7" stroke="#2B2D42" stroke-width="1.4" />
+        <circle cx="50" cy="48" r="8.5" fill="#FFFDF9" stroke="#2B2D42" stroke-width="1.9" />
+        <path d="M42 57 L58 57 L60 72 L40 72 Z" fill="#FFFDF9" stroke="#2B2D42" stroke-width="1.7" />
+        <!-- Woman approaching small on right 1/3 -->
+        <circle cx="106" cy="54" r="4.5" fill="#FFFDF9" stroke="#5C6274" stroke-width="1.2" />
+        <path d="M102 59 H110 L111 70 H101 Z" fill="#FFE0B2" stroke="#5C6274" stroke-width="1.1" />
+        <circle cx="50" cy="65" r="3" fill="#C97010" />
+        <text x="72" y="108" text-anchor="middle" fill="#C97010" font-family="Be Vietnam Pro, sans-serif" font-size="8" font-weight="700">1. Bố cục 1/3 (VD: Bên bờ giếng)</text>
+
+        <!-- Panel 2: Leading Lines -->
+        <rect x="149" y="6" width="132" height="88" rx="6" fill="#FFFDF9" stroke="#FFE0B2" stroke-width="1.4" />
+        <path d="M149 94 L218 46 L281 94 Z" fill="#FFF7E8" />
+        <!-- Converging leading lines (road, walls, rays) -->
+        <g stroke="#C97010" stroke-width="1.5" stroke-linecap="round">
+          <line x1="154" y1="92" x2="213" y2="50" />
+          <line x1="276" y1="92" x2="223" y2="50" />
+          <line x1="149" y1="22" x2="211" y2="44" stroke="#FFB74D" stroke-dasharray="3 2" />
+          <line x1="281" y1="22" x2="225" y2="44" stroke="#FFB74D" stroke-dasharray="3 2" />
+        </g>
+        <circle cx="218" cy="40" r="6.5" fill="#FFFDF9" stroke="#2B2D42" stroke-width="1.8" />
+        <path d="M213 47 H223 L225 60 H211 Z" fill="#FFE0B2" stroke="#2B2D42" stroke-width="1.6" />
+        <text x="215" y="108" text-anchor="middle" fill="#2A9D8F" font-family="Be Vietnam Pro, sans-serif" font-size="8" font-weight="700">2. Đường dẫn (Leading Lines)</text>
+
+        <!-- Panel 3: S / C Curve -->
+        <rect x="292" y="6" width="132" height="88" rx="6" fill="#FFFDF9" stroke="#FFE0B2" stroke-width="1.4" />
+        <path d="M300 92 C310 66 362 74 374 48 C382 30 398 20 416 18" stroke="#3B82A6" stroke-width="9" stroke-linecap="round" opacity="0.2" />
+        <path d="M300 92 C310 66 362 74 374 48 C382 30 398 20 416 18" stroke="#2A9D8F" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3" />
+        <circle cx="370" cy="46" r="7.5" fill="#FFF7E8" stroke="#2B2D42" stroke-width="1.9" />
+        <path d="M364 54 H376 L378 68 H362 Z" fill="#FFE0B2" stroke="#2B2D42" stroke-width="1.6" />
+        <text x="358" y="108" text-anchor="middle" fill="#3B82A6" font-family="Be Vietnam Pro, sans-serif" font-size="8" font-weight="700">3. Đường cong chữ S / C</text>
+      </svg>
+    </VisualBox>
+    <BulletList>
+      <li><strong>Bố cục 1/3 (Rule of Thirds)</strong>: chia khung theo lưới 3 × 3 và đặt <strong>nhân vật/tiêu điểm tại giao điểm 1/3</strong> → hài hòa, thoáng mắt, dễ kể chuyện nhất (<em>vd: Chúa Giêsu ngồi bên bờ giếng đặt lệch 1/3</em>).</li>
+      <li><strong>Đường dẫn (Leading Lines)</strong>: tận dụng con đường, tường nhà, ánh nắng hay hướng nhìn để <strong>kéo thẳng mắt người xem</strong> về phía tiêu điểm.</li>
+      <li><strong>Đường cong chữ S / C</strong>: sắp xếp lối đi, dòng sông, tán cây hoặc dáng người theo đường cong uyển chuyển giúp ánh nhìn <strong>trôi êm ái</strong> qua các lớp tranh.</li>
+    </BulletList>
+  </SubBlock>
+
+  <SubBlock title="Các bố cục mở rộng khác &amp; Triển khai Storyboard thành tranh">
+    <VisualBox label="6 bố cục mở rộng tham khảo nhanh">
+      <svg viewBox="0 0 430 62" width="100%" height="56" fill="none" role="img" aria-label="Sáu dạng bố cục mở rộng: đường chéo, tam giác, đối xứng, bất đối xứng, khung trong khung và tỉ lệ vàng">
+        <!-- 1. Diagonal -->
+        <rect x="4" y="4" width="66" height="40" rx="4" fill="#FFFDF9" stroke="#FFE0B2" stroke-width="1.2" />
+        <line x1="8" y1="40" x2="66" y2="8" stroke="#C97010" stroke-width="1.8" />
+        <circle cx="48" cy="18" r="4" fill="#FFB74D" stroke="#2B2D42" stroke-width="1.2" />
+        <text x="37" y="56" text-anchor="middle" fill="#5C6274" font-family="Be Vietnam Pro, sans-serif" font-size="7.2" font-weight="700">Đường chéo</text>
+
+        <!-- 2. Triangle -->
+        <rect x="75" y="4" width="66" height="40" rx="4" fill="#FFFDF9" stroke="#FFE0B2" stroke-width="1.2" />
+        <polygon points="108,10 86,38 130,38" fill="#FFF7E8" stroke="#C97010" stroke-width="1.5" stroke-linejoin="round" />
+        <circle cx="108" cy="16" r="3.2" fill="#2B2D42" />
+        <text x="108" y="56" text-anchor="middle" fill="#5C6274" font-family="Be Vietnam Pro, sans-serif" font-size="7.2" font-weight="700">Tam giác</text>
+
+        <!-- 3. Symmetry -->
+        <rect x="146" y="4" width="66" height="40" rx="4" fill="#FFFDF9" stroke="#FFE0B2" stroke-width="1.2" />
+        <line x1="179" y1="6" x2="179" y2="42" stroke="#FFB74D" stroke-width="1.1" stroke-dasharray="2.5 2" />
+        <rect x="156" y="14" width="12" height="24" rx="2" fill="#E8F7F5" stroke="#2A9D8F" stroke-width="1.2" />
+        <rect x="190" y="14" width="12" height="24" rx="2" fill="#E8F7F5" stroke="#2A9D8F" stroke-width="1.2" />
+        <circle cx="179" cy="24" r="4.5" fill="#FFF7E8" stroke="#C97010" stroke-width="1.4" />
+        <text x="179" y="56" text-anchor="middle" fill="#5C6274" font-family="Be Vietnam Pro, sans-serif" font-size="7.2" font-weight="700">Đối xứng</text>
+
+        <!-- 4. Asymmetry -->
+        <rect x="217" y="4" width="66" height="40" rx="4" fill="#FFFDF9" stroke="#FFE0B2" stroke-width="1.2" />
+        <circle cx="236" cy="24" r="9" fill="#FFE0B2" stroke="#C97010" stroke-width="1.5" />
+        <circle cx="266" cy="18" r="3" fill="#2A9D8F" /><circle cx="272" cy="28" r="4" fill="#3B82A6" />
+        <text x="250" y="56" text-anchor="middle" fill="#5C6274" font-family="Be Vietnam Pro, sans-serif" font-size="7.2" font-weight="700">Bất đối xứng</text>
+
+        <!-- 5. Frame within Frame -->
+        <rect x="288" y="4" width="66" height="40" rx="4" fill="#FFF7E8" stroke="#FFE0B2" stroke-width="1.2" />
+        <path d="M298 44 V20 A23 14 0 0 1 344 20 V44 Z" fill="#FFFDF9" stroke="#2B2D42" stroke-width="1.5" />
+        <circle cx="321" cy="26" r="4.5" fill="#FFB74D" stroke="#2B2D42" stroke-width="1.3" />
+        <text x="321" y="56" text-anchor="middle" fill="#5C6274" font-family="Be Vietnam Pro, sans-serif" font-size="7.2" font-weight="700">Khung trong khung</text>
+
+        <!-- 6. Golden Ratio -->
+        <rect x="359" y="4" width="66" height="40" rx="4" fill="#FFFDF9" stroke="#FFE0B2" stroke-width="1.2" />
+        <path d="M362 42 C362 12 384 6 404 6 C418 6 423 16 423 26 C423 36 414 40 407 40 C401 40 398 35 398 30 C398 26 402 24 405 26" stroke="#C97010" stroke-width="1.6" stroke-linecap="round" />
+        <circle cx="405" cy="28" r="2.6" fill="#2B2D42" />
+        <text x="392" y="56" text-anchor="middle" fill="#5C6274" font-family="Be Vietnam Pro, sans-serif" font-size="7.2" font-weight="700">Tỉ lệ vàng</text>
+      </svg>
+    </VisualBox>
+    <Steps>
+      <li><strong>Rà soát Storyboard (từ Buổi 4)</strong>: gán rõ cho từng panel <strong>Góc máy</strong> (ngang/thấp/cao) + <strong>Cỡ cảnh</strong> (Wide/Medium/Close Up) + <strong>1 bố cục chủ đạo</strong> (ưu tiên 1/3, đường dẫn hoặc chữ S/C).</li>
+      <li><strong>Dựng không gian &amp; nhân vật</strong>: áp dụng lại <strong>3 lớp FG – MG – BG</strong>, phối cảnh <strong>2VP/3VP</strong> và <strong>tỉ lệ 3 đầu, line of action, foreshortening</strong>.</li>
+      <li><strong>Hoàn thiện nét &amp; tiêu điểm</strong>: nhấn <strong>line weight</strong> ở đối tượng chính, tiết chế chi tiết lớp phụ để từng panel đọc rõ nội dung chỉ trong 1 ánh nhìn.</li>
+    </Steps>
+  </SubBlock>
+
+  <CompareGrid>
+    <CompareCard kind="do">
+      <Fragment slot="desc">Mỗi khung tranh chỉ chọn <strong>1 bố cục chính rõ ràng</strong> (1/3, đường dẫn hoặc chữ S/C) phục vụ đúng cảm xúc phân cảnh.</Fragment>
+    </CompareCard>
+    <CompareCard kind="dont">
+      <Fragment slot="desc">Đặt nhân vật <strong>chính giữa đều tăm tắp ở mọi panel</strong> hoặc nhồi quá nhiều đường dẫn ngược chiều nhau gây rối mắt.</Fragment>
+    </CompareCard>
+  </CompareGrid>
+
+  <Fragment slot="in-class">Vẽ cảnh <strong>Chúa Giêsu ngồi bên bờ giếng</strong> áp dụng <strong>bố cục 1/3</strong> (có thể kết hợp thêm đường dẫn nhẹ); rà soát và chốt bố cục cho các panel trong storyboard.</Fragment>
+  <Fragment slot="homework"><strong>(1)</strong> Hoàn thiện cảnh <strong>Chúa Giêsu ngồi bên bờ giếng</strong> (bố cục 1/3). <strong>(2)</strong> Áp dụng toàn bộ kiến thức Buổi 1–5 để <strong>triển khai các panel trong storyboard</strong> (từ BTVN Buổi 4) thành tranh hoàn chỉnh.</Fragment>
+</ChibiLessonLayout>
