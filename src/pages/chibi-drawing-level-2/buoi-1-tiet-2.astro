@@ -1,0 +1,132 @@
+---
+import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard } from '../../components/lesson';
+
+const l2 = {
+  course: 'Chibi Drawing Level 2',
+  back: '/chibi-drawing-level-2',
+  backLabel: 'Level 2',
+  level: 'Nâng cao',
+  sessionTitle: 'Ôn tập vẽ nhân vật chibi 3 đầu. Tư thế phức tạp và chuyển động',
+};
+---
+
+<ChibiLessonLayout
+  {...l2}
+  session={1}
+  n={2}
+  title="Line weight, Line of action & Squash and Stretch"
+  goal="Làm chủ phân cấp độ dày nét (weight hierarchy) khi đi line art; vận dụng Line of action và Squash & Stretch để cường điệu tư thế và biểu cảm cơ thể."
+>
+  <Fragment slot="visual">
+    <div class="header-visual">
+      <svg viewBox="0 0 100 100" width="96" height="96" fill="none" role="img" aria-label="Line of action và phân cấp nét">
+        <path d="M22 14 C72 28 74 68 28 88" stroke="#FF8A65" stroke-width="2.4" stroke-dasharray="4 3" stroke-linecap="round" />
+        <path d="M24 83 L28 88 L35 85" stroke="#FF8A65" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+        <ellipse cx="46" cy="30" rx="15" ry="18" transform="rotate(-14 46 30)" fill="#FFF3EE" stroke="#2B2D42" stroke-width="3" />
+        <path d="M40 28 q3 -3 6 0 M51 26 q3 -3 6 0 M45 36 q4 4 8 0" stroke="#3B82A6" stroke-width="1.3" stroke-linecap="round" />
+        <path d="M51 47 C60 58 58 72 44 82" stroke="#2B2D42" stroke-width="2.8" stroke-linecap="round" />
+        <path d="M52 54 L72 42 M54 58 L30 58" stroke="#3B82A6" stroke-width="2" stroke-linecap="round" />
+      </svg>
+    </div>
+  </Fragment>
+
+  <SubBlock title="Tiết 2a: Line art – Phân cấp độ dày nét (Weight Hierarchy)">
+    <div class="step-row">
+      <BulletList>
+        <li><strong>Nét đậm</strong>: viền ngoài nhân vật (silhouette), <strong>chỗ hai khối chồng lên nhau (overlap)</strong>, điểm giao chữ T và vùng khuất sáng (dưới cằm, nếp sâu).</li>
+        <li><strong>Nét vừa</strong>: đường chia khối chính (mảng tóc lớn, cổ áo, tay áo).</li>
+        <li><strong>Nét mảnh</strong>: chi tiết nhỏ bên trong (sợi tóc con, nếp vải phụ, mắt mũi nhỏ) và vùng đón sáng.</li>
+      </BulletList>
+      <VisualBox label="3 cấp độ nét">
+        <svg viewBox="0 0 230 88" width="220" height="84" fill="none" role="img" aria-label="So sánh nét đậm vừa mảnh">
+          <line x1="8" y1="16" x2="88" y2="16" stroke="#2B2D42" stroke-width="3.8" stroke-linecap="round" />
+          <line x1="8" y1="43" x2="88" y2="43" stroke="#3B82A6" stroke-width="2.1" stroke-linecap="round" />
+          <line x1="8" y1="70" x2="88" y2="70" stroke="#3B82A6" stroke-width="1" stroke-linecap="round" />
+          <g fill="#2B2D42" font-family="Be Vietnam Pro, sans-serif" font-size="8.5" font-weight="600">
+            <text x="8" y="30">Đậm • Viền ngoài</text>
+            <text x="8" y="57">Vừa • Khối chính</text>
+            <text x="8" y="83">Mảnh • Chi tiết nhỏ</text>
+          </g>
+          <circle cx="174" cy="40" r="24" fill="#FFF3EE" stroke="#2B2D42" stroke-width="3.2" />
+          <path d="M153 34 C162 24 186 24 195 34" stroke="#3B82A6" stroke-width="1.9" stroke-linecap="round" />
+          <path d="M164 42 q3 -3 6 0 M178 42 q3 -3 6 0 M170 50 q4 3 8 0" stroke="#3B82A6" stroke-width="1" stroke-linecap="round" />
+          <path d="M159 59 C168 65 180 65 189 59" stroke="#2B2D42" stroke-width="4" stroke-linecap="round" />
+          <circle cx="156" cy="57" r="3" fill="#FF8A65" />
+          <text x="174" y="82" text-anchor="middle" fill="#D85C37" font-family="Be Vietnam Pro, sans-serif" font-size="8" font-weight="700">Nhấn đậm gầm &amp; giao nét</text>
+        </svg>
+      </VisualBox>
+    </div>
+  </SubBlock>
+
+  <SubBlock title="Tiết 2b: Line of Action (Đường chuyển động)">
+    <div class="step-row">
+      <BulletList>
+        <li>Là <strong>1 đường cong tưởng tượng duy nhất</strong> chạy xuyên từ đầu qua cột sống xuống chân, quyết định năng lượng của cả tư thế.</li>
+        <li>Ưu tiên đường cong <strong>chữ C</strong> (mạnh mẽ, dứt khoát) hoặc <strong>chữ S</strong> (mềm mại, uyển chuyển); tránh trục thẳng đứng đơ cứng.</li>
+        <li>Mọi chi tiết (vai, tay chân, tóc, vạt áo) đều <strong>chạy nương theo</strong> đường chuyển động chính.</li>
+      </BulletList>
+      <VisualBox label="Thẳng vs Chữ C vs Chữ S">
+        <svg viewBox="0 0 230 88" width="220" height="84" fill="none" role="img" aria-label="So sánh trục thẳng chữ C và chữ S">
+          <!-- Thẳng -->
+          <line x1="34" y1="10" x2="34" y2="70" stroke="#9AA5B1" stroke-width="2" stroke-dasharray="3 3" />
+          <circle cx="34" cy="20" r="8" fill="#FFF" stroke="#9AA5B1" stroke-width="1.6" />
+          <path d="M26 32 H42 V54 H26 Z M29 54 V69 M39 54 V69" stroke="#9AA5B1" stroke-width="1.6" />
+          <text x="34" y="83" text-anchor="middle" fill="#7B8794" font-family="Be Vietnam Pro, sans-serif" font-size="8" font-weight="700">Thẳng (cứng)</text>
+          <!-- Chữ C -->
+          <path d="M104 10 C130 26 130 52 104 70" stroke="#FF8A65" stroke-width="2.8" stroke-linecap="round" />
+          <circle cx="110" cy="20" r="8" fill="#FFF3EE" stroke="#2B2D42" stroke-width="1.8" />
+          <path d="M114 28 C122 40 120 52 108 66 M115 36 L94 30 M117 38 L134 32" stroke="#3B82A6" stroke-width="1.9" stroke-linecap="round" />
+          <text x="114" y="83" text-anchor="middle" fill="#D85C37" font-family="Be Vietnam Pro, sans-serif" font-size="8" font-weight="700">Chữ C</text>
+          <!-- Chữ S -->
+          <path d="M188 10 C208 24 174 48 196 70" stroke="#2A9D8F" stroke-width="2.8" stroke-linecap="round" />
+          <circle cx="192" cy="19" r="8" fill="#FFF3EE" stroke="#2B2D42" stroke-width="1.8" />
+          <path d="M194 27 C196 38 182 48 194 66 M190 36 L172 42 M194 36 L212 28" stroke="#3B82A6" stroke-width="1.9" stroke-linecap="round" />
+          <text x="192" y="83" text-anchor="middle" fill="#2A9D8F" font-family="Be Vietnam Pro, sans-serif" font-size="8" font-weight="700">Chữ S</text>
+        </svg>
+      </VisualBox>
+    </div>
+  </SubBlock>
+
+  <SubBlock title="Tiết 2c: Squash and Stretch (Nén &amp; Giãn – cường điệu biểu cảm)">
+    <div class="step-row">
+      <BulletList>
+        <li><strong>Squash (Nén)</strong>: khối đầu hoặc cơ thể <strong>bẹt ngang, thấp xuống</strong> khi tiếp đất, co lấy đà, cười tít mắt hoặc nhăn nhó giận dữ.</li>
+        <li><strong>Stretch (Giãn)</strong>: khối <strong>kéo dài, thon lại</strong> khi bật nhảy, vươn người hoặc ngạc nhiên há hốc miệng.</li>
+        <li><strong>Nguyên tắc vàng</strong>: luôn <strong>giữ nguyên thể tích</strong> (ép ngắn lại thì phải phình ngang ra và ngược lại) để nhân vật đàn hồi, sinh động.</li>
+      </BulletList>
+      <VisualBox label="Nén • Bình thường • Giãn">
+        <svg viewBox="0 0 230 88" width="220" height="84" fill="none" role="img" aria-label="Minh họa Squash và Stretch">
+          <!-- Squash -->
+          <ellipse cx="38" cy="48" rx="26" ry="15" fill="#FFF3EE" stroke="#2B2D42" stroke-width="2.2" />
+          <path d="M26 46 l5 2 -5 2 M50 46 l-5 2 5 2 M32 54 q6 -3 12 0" stroke="#3B82A6" stroke-width="1.6" stroke-linecap="round" />
+          <path d="M38 16 V28 M34 24 L38 28 L42 24" stroke="#D85C37" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          <text x="38" y="82" text-anchor="middle" fill="#D85C37" font-family="Be Vietnam Pro, sans-serif" font-size="8" font-weight="700">Squash (Nén)</text>
+          <!-- Normal -->
+          <circle cx="115" cy="42" r="20" fill="#FFF3EE" stroke="#2B2D42" stroke-width="2" />
+          <circle cx="108" cy="41" r="2" fill="#2B2D42" /><circle cx="122" cy="41" r="2" fill="#2B2D42" />
+          <path d="M110 49 q5 4 10 0" stroke="#3B82A6" stroke-width="1.6" stroke-linecap="round" />
+          <text x="115" y="82" text-anchor="middle" fill="#3B82A6" font-family="Be Vietnam Pro, sans-serif" font-size="8" font-weight="700">Bình thường</text>
+          <!-- Stretch -->
+          <ellipse cx="192" cy="39" rx="14" ry="26" fill="#FFF3EE" stroke="#2B2D42" stroke-width="2.2" />
+          <circle cx="187" cy="32" r="2.2" fill="#2B2D42" /><circle cx="197" cy="32" r="2.2" fill="#2B2D42" />
+          <ellipse cx="192" cy="48" rx="4.5" ry="6.5" fill="#FFCAB8" stroke="#3B82A6" stroke-width="1.5" />
+          <path d="M192 5 V11 M189 8 L192 5 L195 8 M192 67 V72 M189 69 L192 72 L195 69" stroke="#2A9D8F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+          <text x="192" y="82" text-anchor="middle" fill="#2A9D8F" font-family="Be Vietnam Pro, sans-serif" font-size="8" font-weight="700">Stretch (Giãn)</text>
+        </svg>
+      </VisualBox>
+    </div>
+  </SubBlock>
+
+  <CompareGrid>
+    <CompareCard kind="do">
+      <Fragment slot="desc">Nét <strong>đậm – mảnh có chủ đích</strong>, tư thế bám rõ <strong>1 đường C/S</strong>, biết nén – giãn để đẩy mạnh cảm xúc.</Fragment>
+    </CompareCard>
+    <CompareCard kind="dont">
+      <Fragment slot="desc">Mọi nét <strong>dày đều nhau</strong>, thân đứng thẳng đơ và nén/giãn làm <strong>méo mất thể tích</strong> đầu – thân.</Fragment>
+    </CompareCard>
+  </CompareGrid>
+
+  <Fragment slot="in-class">Đi lại <strong>line weight</strong> cho 1 nhân vật chibi; vẽ <strong>2 tư thế</strong> theo đường C &amp; S kết hợp <strong>1 cặp biểu cảm Squash – Stretch</strong>.</Fragment>
+  <Fragment slot="homework">Áp dụng <strong>line weight, line of action</strong> và <strong>squash &amp; stretch</strong> vào bản vẽ nhân vật chibi hoàn thiện (vd: <strong>Chúa Giêsu, Đức Mẹ, hoặc một vị Thánh</strong>).</Fragment>
+</ChibiLessonLayout>

@@ -7,9 +7,32 @@ import LessonHeader from '../components/LessonHeader.astro';
 import TaskCard from '../components/TaskCard.astro';
 import PageFootnote from '../components/lesson/PageFootnote.astro';
 
-interface Props { session: number; n: number; title: string; goal: string; sessionTitle: string; total?: number; duration?: string }
-const { session, n, title, goal, sessionTitle, total = 3, duration = '60 phút' } = Astro.props;
-const course = 'Chibi Drawing Level 1';
+interface Props {
+  session: number;
+  n: number;
+  title: string;
+  goal: string;
+  sessionTitle: string;
+  total?: number;
+  duration?: string;
+  course?: string;
+  back?: string;
+  backLabel?: string;
+  level?: string;
+}
+const {
+  session,
+  n,
+  title,
+  goal,
+  sessionTitle,
+  total = 3,
+  duration = '60 phút',
+  course = 'Chibi Drawing Level 1',
+  back = '/chibi-drawing-level-1',
+  backLabel = 'Level 1',
+  level = 'Người mới bắt đầu',
+} = Astro.props;
 ---
 <!doctype html>
 <html lang="vi" data-session={session}>
@@ -22,9 +45,9 @@ const course = 'Chibi Drawing Level 1';
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Quicksand:wght@600;700&display=swap" rel="stylesheet" />
   </head>
   <body>
-    <AppBar session={session} n={n} back="/chibi-drawing-level-1" backLabel="Level 1" />
+    <AppBar session={session} n={n} back={back} backLabel={backLabel} />
     <main class="a4-page">
-      <LessonHeader badge={course} session={session} n={n} title={title} duration={duration} level="Người mới bắt đầu" goal={goal}>
+      <LessonHeader badge={course} session={session} n={n} title={title} duration={duration} level={level} goal={goal}>
         <slot name="visual" slot="visual" />
       </LessonHeader>
       <section class="lesson-body"><slot /></section>

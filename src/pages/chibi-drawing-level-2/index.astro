@@ -1,0 +1,41 @@
+---
+import CourseIndex from '../../components/CourseIndex.astro';
+
+const sessionTitle = 'Ôn tập vẽ nhân vật chibi 3 đầu. Tư thế phức tạp và chuyển động';
+const lessons1 = [
+  {
+    n: 1,
+    title: 'Ôn tỉ lệ khung xương chibi 3 đầu & đắp thịt',
+    goal: 'Ôn vững tỉ lệ khung xương chibi 3 đầu (kiến thức đầu vào); thực hành quy trình ký họa nhanh → khung xương → nhân vật hoàn thiện.',
+    tags: ['Chibi 3 đầu', 'Ký họa → Đắp thịt'],
+  },
+  {
+    n: 2,
+    title: 'Line weight, Line of action & Squash and Stretch',
+    goal: 'Phân cấp độ dày nét (weight hierarchy) khi đi line art; dùng Line of action và Squash & Stretch để cường điệu tư thế, biểu cảm.',
+    tags: ['Line weight', 'Line of action', 'Squash & Stretch'],
+  },
+  {
+    n: 3,
+    title: 'Foreshortening (rút ngắn phối cảnh) cơ bản',
+    goal: 'Hiểu nguyên lý rút ngắn phối cảnh ở mức độ đơn giản nhất; vẽ được cánh tay đưa về phía người xem đúng cảm giác gần – xa.',
+    tags: ['Foreshortening', 'Overlap'],
+  },
+].map((l) => ({ ...l, href: `/chibi-drawing-level-2/buoi-1-tiet-${l.n}`, duration: '60 phút' }));
+---
+
+<CourseIndex
+  pageTitle="Chibi Drawing Level 2"
+  title="Chibi Drawing Level 2"
+  badge="Giáo án chuẩn A4 • 210 × 297 mm"
+  meta={[{ label: 'Đối tượng', value: 'Đã hoàn thành Level 1' }]}
+  stats={[
+    { num: 1, label: 'Buổi học' },
+    { num: 3, label: 'Tiết giáo án' },
+    { num: "60'", label: 'Mỗi tiết' },
+  ]}
+  sessions={[
+    { n: 1, title: sessionTitle, accent: '#FF8A65', lessons: lessons1 },
+  ]}
+  footer="Giáo trình Chibi Drawing Level 2"
+/>

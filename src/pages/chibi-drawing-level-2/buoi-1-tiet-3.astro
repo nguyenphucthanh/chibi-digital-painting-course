@@ -1,0 +1,121 @@
+---
+import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard } from '../../components/lesson';
+
+const l2 = {
+  course: 'Chibi Drawing Level 2',
+  back: '/chibi-drawing-level-2',
+  backLabel: 'Level 2',
+  level: 'Nâng cao',
+  sessionTitle: 'Ôn tập vẽ nhân vật chibi 3 đầu. Tư thế phức tạp và chuyển động',
+};
+---
+
+<ChibiLessonLayout
+  {...l2}
+  session={1}
+  n={3}
+  title="Foreshortening (rút ngắn phối cảnh) cơ bản"
+  goal="Hiểu nguyên lý rút ngắn phối cảnh ở mức độ đơn giản nhất; vẽ được cánh tay / bàn tay đưa thẳng ra phía trước đúng cảm giác gần – xa."
+>
+  <Fragment slot="visual">
+    <div class="header-visual">
+      <svg viewBox="0 0 104 96" width="100" height="92" fill="none" role="img" aria-label="Vòng tròn chồng nhau tạo hiệu ứng foreshortening">
+        <circle cx="28" cy="30" r="10" fill="#EBF5FA" stroke="#3B82A6" stroke-width="1.4" stroke-dasharray="3 2" />
+        <circle cx="42" cy="40" r="14" fill="#EBF5FA" stroke="#3B82A6" stroke-width="1.8" />
+        <circle cx="56" cy="52" r="18" fill="#FFF3EE" stroke="#2B2D42" stroke-width="2.2" />
+        <circle cx="70" cy="64" r="22" fill="#FFF3EE" stroke="#2B2D42" stroke-width="3" />
+        <path d="M58 56 q5 -4 10 0 M68 62 q4 -4 8 0" stroke="#FF8A65" stroke-width="1.6" stroke-linecap="round" />
+        <text x="20" y="16" fill="#3B82A6" font-family="Be Vietnam Pro, sans-serif" font-size="8" font-weight="700">Xa</text>
+        <text x="72" y="93" fill="#D85C37" font-family="Be Vietnam Pro, sans-serif" font-size="8" font-weight="700">Gần</text>
+      </svg>
+    </div>
+  </Fragment>
+
+  <SubBlock title="Foreshortening là gì? (mức độ đơn giản nhất)">
+    <VisualBox label="Cùng một cánh tay: nhìn ngang vs đưa thẳng ra trước">
+      <svg viewBox="0 0 380 96" width="100%" height="90" fill="none" role="img" aria-label="So sánh cánh tay nhìn ngang và cánh tay foreshortening đưa ra trước">
+        <!-- Left: Side view -->
+        <circle cx="38" cy="24" r="13" fill="#FFF3EE" stroke="#2B2D42" stroke-width="1.8" />
+        <path d="M28 40 L48 40 L52 72 L24 72 Z" fill="#FFF3EE" stroke="#2B2D42" stroke-width="1.8" stroke-linejoin="round" />
+        <rect x="46" y="42" width="46" height="12" rx="6" fill="#FFF3EE" stroke="#2B2D42" stroke-width="1.8" />
+        <rect x="88" y="43" width="42" height="10" rx="5" fill="#FFF3EE" stroke="#2B2D42" stroke-width="1.8" />
+        <ellipse cx="138" cy="48" rx="10" ry="7" fill="#FFF3EE" stroke="#2B2D42" stroke-width="1.8" />
+        <path d="M46 66 H148 M46 62 V70 M148 62 V70" stroke="#3B82A6" stroke-width="1.3" />
+        <text x="97" y="84" text-anchor="middle" fill="#3B82A6" font-family="Be Vietnam Pro, sans-serif" font-size="9" font-weight="700">Nhìn ngang • Đủ chiều dài</text>
+
+        <line x1="186" y1="8" x2="186" y2="88" stroke="#FFCAB8" stroke-width="1.4" stroke-dasharray="4 3" />
+
+        <!-- Right: Foreshortened reaching forward -->
+        <circle cx="242" cy="24" r="14" fill="#FFF3EE" stroke="#2B2D42" stroke-width="1.6" />
+        <path d="M230 40 L254 40 L258 72 L226 72 Z" fill="#FFF3EE" stroke="#2B2D42" stroke-width="1.6" stroke-linejoin="round" />
+        <!-- Overlapping segments toward viewer -->
+        <circle cx="256" cy="46" r="8" fill="#EBF5FA" stroke="#3B82A6" stroke-width="1.4" />
+        <circle cx="272" cy="48" r="12" fill="#FFF3EE" stroke="#2B2D42" stroke-width="2" />
+        <circle cx="290" cy="50" r="16" fill="#FFF3EE" stroke="#2B2D42" stroke-width="2.4" />
+        <!-- Big near palm -->
+        <path d="M294 36 C306 24 328 28 328 48 C328 66 308 72 296 64 C288 58 286 44 294 36 Z" fill="#FFF3EE" stroke="#2B2D42" stroke-width="3" />
+        <path d="M300 44 C308 42 316 44 322 48" stroke="#FF8A65" stroke-width="1.5" stroke-linecap="round" />
+        <text x="236" y="84" text-anchor="middle" fill="#3B82A6" font-family="Be Vietnam Pro, sans-serif" font-size="8.5" font-weight="700">Vai xa (nhỏ)</text>
+        <text x="324" y="84" text-anchor="middle" fill="#D85C37" font-family="Be Vietnam Pro, sans-serif" font-size="8.5" font-weight="700">Tay gần (to, che sau)</text>
+      </svg>
+      <Fragment slot="caption">Khi cánh tay hướng thẳng về người xem, chiều dài bị rút ngắn và các khối xếp chồng từ xa tới gần</Fragment>
+    </VisualBox>
+    <BulletList>
+      <li><strong>Foreshortening</strong> (rút ngắn phối cảnh) xảy ra khi một bộ phận (cánh tay, bàn chân…) <strong>chĩa thẳng về phía mắt người xem</strong> nên trông ngắn hơn bình thường.</li>
+      <li>Hai chìa khóa dễ áp dụng nhất: <strong>gần to – xa nhỏ</strong> (bàn tay đưa ra lớn rõ so với vai) và <strong>chồng lớp (overlap)</strong> — khối ở gần luôn <strong>che khuất</strong> một phần khối phía sau.</li>
+    </BulletList>
+  </SubBlock>
+
+  <SubBlock title="Cách vẽ cánh tay đưa ra trước bằng chuỗi vòng tròn chồng nhau">
+    <VisualBox label="3 bước thực hành (ví dụ: đưa cánh tay ra trước)">
+      <svg viewBox="0 0 390 94" width="100%" height="88" fill="none" role="img" aria-label="Ba bước vẽ foreshortening cánh tay bằng vòng tròn chồng nhau">
+        <!-- Step 1 -->
+        <circle cx="24" cy="36" r="8" fill="#EBF5FA" stroke="#3B82A6" stroke-width="1.4" stroke-dasharray="3 2" />
+        <circle cx="42" cy="40" r="12" fill="#EBF5FA" stroke="#3B82A6" stroke-width="1.5" stroke-dasharray="3 2" />
+        <circle cx="62" cy="44" r="16" fill="#EBF5FA" stroke="#3B82A6" stroke-width="1.7" stroke-dasharray="3 2" />
+        <circle cx="84" cy="48" r="21" fill="#FFF3EE" stroke="#FF8A65" stroke-width="2" />
+        <text x="56" y="84" text-anchor="middle" fill="#3B82A6" font-family="Be Vietnam Pro, sans-serif" font-size="8.5" font-weight="700">1. Xếp vòng tròn nhỏ → lớn</text>
+
+        <path d="M116 46 H130 M126 42 L130 46 L126 50" stroke="#FF8A65" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+        <!-- Step 2 -->
+        <circle cx="154" cy="36" r="8" fill="#FFF3EE" stroke="#3B82A6" stroke-width="1.4" />
+        <circle cx="172" cy="40" r="12" fill="#FFF3EE" stroke="#2B2D42" stroke-width="1.8" />
+        <circle cx="192" cy="44" r="16" fill="#FFF3EE" stroke="#2B2D42" stroke-width="2.2" />
+        <circle cx="214" cy="48" r="21" fill="#FFF3EE" stroke="#2B2D42" stroke-width="2.6" />
+        <path d="M161 32 A12 12 0 0 0 161 48 M177 32 A16 16 0 0 0 177 56 M195 32 A21 21 0 0 0 195 64" stroke="#FF8A65" stroke-width="2.2" stroke-linecap="round" />
+        <text x="188" y="84" text-anchor="middle" fill="#D85C37" font-family="Be Vietnam Pro, sans-serif" font-size="8.5" font-weight="700">2. Giữ nét chồng lớp (overlap)</text>
+
+        <path d="M244 46 H258 M254 42 L258 46 L254 50" stroke="#FF8A65" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+        <!-- Step 3 -->
+        <path d="M276 30 C286 24 300 26 312 30" stroke="#2B2D42" stroke-width="1.4" stroke-linecap="round" />
+        <path d="M274 44 C284 52 298 56 310 58" stroke="#2B2D42" stroke-width="1.5" stroke-linecap="round" />
+        <path d="M294 27 C304 34 304 52 294 57" stroke="#3B82A6" stroke-width="1.8" stroke-linecap="round" />
+        <!-- Chibi hand/palm forward -->
+        <path d="M316 32 C320 18 334 18 334 32 C340 20 350 26 346 38 C354 34 358 46 348 54 C346 66 326 70 314 62 C304 54 306 38 316 32 Z" fill="#FFF3EE" stroke="#2B2D42" stroke-width="3" stroke-linejoin="round" />
+        <path d="M320 46 q8 4 16 0" stroke="#3B82A6" stroke-width="1.2" stroke-linecap="round" />
+        <text x="322" y="84" text-anchor="middle" fill="#2A9D8F" font-family="Be Vietnam Pro, sans-serif" font-size="8.5" font-weight="700">3. Bo nét &amp; nhấn đậm phần gần</text>
+      </svg>
+    </VisualBox>
+    <ol class="steps">
+      <li>Xác định <strong>điểm vai</strong> (ở xa, nhỏ) và <strong>vị trí bàn tay</strong> đưa ra trước (ở gần, vẽ to rõ hơn bình thường).</li>
+      <li>Xếp <strong>3–4 vòng tròn / khối trụ chồng đè lên nhau</strong> nối từ vai ra bàn tay, kích thước <strong>tăng dần</strong> về phía người xem.</li>
+      <li>Chốt <strong>đường chồng lớp (overlap)</strong>: bàn tay che cổ tay, cổ tay che cẳng tay, cẳng tay che bắp tay/vai.</li>
+      <li>Bo thành tay áo, bàn tay chibi và áp dụng <strong>line weight</strong>: nhấn <strong>nét đậm ở bàn tay gần</strong>, mảnh dần về phía vai.</li>
+    </ol>
+  </SubBlock>
+
+  <CompareGrid>
+    <CompareCard kind="do">
+      <Fragment slot="desc">Cho các khối <strong>chồng lấn rõ ràng</strong>, bàn tay gần <strong>to hơn vai</strong> và nhấn <strong>nét đậm</strong> để đẩy chiều sâu.</Fragment>
+    </CompareCard>
+    <CompareCard kind="dont">
+      <Fragment slot="desc">Vẽ bàn tay <strong>nhỏ bằng vai</strong> hoặc nối các đoạn rời nhau → tay trông bị <strong>ngắn cụt</strong> chứ không hướng ra trước.</Fragment>
+    </CompareCard>
+  </CompareGrid>
+
+  <Fragment slot="in-class">Luyện vẽ cánh tay chibi <strong>đưa ra trước</strong> (vd: vẫy tay, chỉ tay, giơ tay chào / ban phép lành) bằng kỹ thuật xếp vòng tròn chồng nhau.</Fragment>
+  <Fragment slot="homework">Vẽ <strong>một nhân vật chibi hoàn thiện</strong> (vd: <strong>Chúa Giêsu, Đức Mẹ, hoặc một vị Thánh</strong>) và áp dụng đầy đủ các lý thuyết vừa học trong Buổi 1.</Fragment>
+</ChibiLessonLayout>
