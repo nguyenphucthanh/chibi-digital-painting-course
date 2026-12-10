@@ -115,6 +115,21 @@
 }
 
 :root[data-session="9"] {
+  --accent: #607D8B;
+  --primary: #455A64;
+  --primary-light: #EEF3F6;
+  --primary-border: #C5D5DE;
+  --accent-peach: #E6A817;
+  --accent-peach-dark: #B57F0B;
+  --accent-peach-light: #FFF8E6;
+  --accent-peach-border: #F4DCA0;
+  --accent-green: #2A9D8F;
+  --accent-green-light: #E8F7F5;
+  --accent-green-border: #B5E4DD;
+  --primary-dark: #37474F;
+}
+
+:root[data-session="10"] {
   --accent: #E57373;
   --primary: #C84B4B;
   --primary-light: #FFF1F1;
@@ -128,7 +143,7 @@
   --accent-green-border: #B5E4DD;
 }
 
-:root[data-session="10"] {
+:root[data-session="11"] {
   --accent: #5C6BC0;
   --primary: #3F51B5;
   --primary-light: #EEF0FA;

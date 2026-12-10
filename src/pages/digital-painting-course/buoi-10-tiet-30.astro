@@ -4,167 +4,178 @@ import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, 
 ---
 
 <LessonLayout n={30}
-  footer="Chuyên đề Màu sắc & Blending Mode trên Procreate (12+) • Buổi 10: Làm chủ Blending Mode trong Digital Painting"
+  footer="Chuyên đề Màu sắc & Blending Mode (12+) • Buổi 10: Lý thuyết Màu sắc & Công thức phối màu"
   level="12+ (Tiếp nối Chibi cơ bản)"
-  brush={"Soft Brush • Studio Pen"}
+  brush={"Studio Pen & Soft Brush"}
 >
   <Fragment slot="visual">
-    <div class="header-visual" aria-label="Minh họa đồng bộ ánh sáng môi trường và đổi màu">
+    <div class="header-visual" aria-label="Minh họa trích xuất màu Color Study">
                 <svg viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <defs>
-                    <clipPath id="hdrSplitCircle">
-                      <circle cx="55" cy="48" r="34" />
-                    </clipPath>
+                    <linearGradient id="hdr-sunset" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#6B5B95" />
+                      <stop offset="55%" stop-color="#E57373" />
+                      <stop offset="100%" stop-color="#FFD166" />
+                    </linearGradient>
                   </defs>
-                  <!-- Hình tròn chia đôi Hoàng hôn / Ban đêm -->
-                  <g clip-path="url(#hdrSplitCircle)">
-                    <!-- Nửa trái: Hoàng hôn cam vàng -->
-                    <rect x="20" y="14" width="35" height="68" fill="#FFE0B2" />
-                    <circle cx="38" cy="37" r="9" fill="#FF9800" />
-                    <!-- Nửa phải: Ban đêm xanh chàm -->
-                    <rect x="55" y="14" width="36" height="68" fill="#283593" />
-                    <path d="M73 28 A8 8 0 1 0 79 41 A6.5 6.5 0 1 1 73 28 Z" fill="#FFF176" />
-                    <circle cx="66" cy="54" r="1.8" fill="#FFFFFF" />
-                    <circle cx="77" cy="58" r="1.4" fill="#FFF59D" />
+                  <!-- Khung ảnh mẫu nhỏ -->
+                  <rect x="12" y="14" width="66" height="54" rx="9" fill="url(#hdr-sunset)" stroke="#C84B4B" stroke-width="2" />
+                  <circle cx="45" cy="40" r="9" fill="#FFF3B0" />
+                  <path d="M12 58 L30 44 L47 56 L62 46 L78 58 V59 C78 64 74 68 69 68 H21 C16 68 12 64 12 59 Z" fill="#463759" />
+                  <!-- Ống hút Eyedropper -->
+                  <g transform="rotate(-42 78 46)">
+                    <rect x="74" y="24" width="10" height="28" rx="3" fill="#FFFFFF" stroke="#2B2D42" stroke-width="2" />
+                    <rect x="72" y="18" width="14" height="8" rx="4" fill="#E57373" stroke="#2B2D42" stroke-width="2" />
+                    <path d="M76 52 L79 62 L82 52 Z" fill="#FFD166" stroke="#2B2D42" stroke-width="1.8" stroke-linejoin="round" />
                   </g>
-                  <circle cx="55" cy="48" r="34" stroke="#3F51B5" stroke-width="2.2" />
-                  <line x1="55" y1="14" x2="55" y2="82" stroke="#FFFFFF" stroke-width="2" />
-                  <!-- 3 chấm đổi màu Hue/Color phía dưới -->
-                  <circle cx="35" cy="95" r="7" fill="#FF8A80" stroke="#FFFFFF" stroke-width="1.6" />
-                  <circle cx="55" cy="95" r="7" fill="#80CBC4" stroke="#FFFFFF" stroke-width="1.6" />
-                  <circle cx="75" cy="95" r="7" fill="#7986CB" stroke="#FFFFFF" stroke-width="1.6" />
+                  <!-- 4 chấm màu trích xuất bên dưới -->
+                  <circle cx="24" cy="90" r="8" fill="#6B5B95" stroke="#FFFFFF" stroke-width="1.6" />
+                  <circle cx="44" cy="90" r="8" fill="#E57373" stroke="#FFFFFF" stroke-width="1.6" />
+                  <circle cx="64" cy="90" r="8" fill="#F4A261" stroke="#FFFFFF" stroke-width="1.6" />
+                  <circle cx="84" cy="90" r="8" fill="#FFD166" stroke="#FFFFFF" stroke-width="1.6" />
                 </svg>
               </div>
   </Fragment>
 
   <Fragment slot="art">
     <BulletList>
-                <li><strong>Overlay / Soft Light:</strong> Tăng tương phản nhẹ và phủ 1 lớp màu môi trường (vàng nắng, xanh đêm) giúp nhân vật hòa vào nền.</li>
-                <li><strong>Hue / Color:</strong> Đổi màu quần áo, mái tóc tức thì mà vẫn giữ nguyên hoàn toàn khối sáng tối đã vẽ.</li>
+                <li><strong>Màu sắc kể cảm xúc:</strong> Xanh/pastel (bình an), Cam vàng (ấm áp/hoàng hôn), Xanh đậm/tím (ban đêm/huyền bí).</li>
+                <li><strong>Kỹ thuật Color Study:</strong> Quan sát và <strong>'mượn' bảng màu + tỷ lệ màu</strong> từ ảnh chụp hoặc phim hoạt hình đẹp thay vì tự đoán.</li>
     </BulletList>
     
-    <VisualBox label={"Biến đổi 1 tranh Ban ngày → Hoàng hôn & Ban đêm"}>
+    <VisualBox label={"Color Study: Trích xuất bảng màu hoàng hôn"}>
       <ExampleRow>
-                    <svg viewBox="0 0 278 124" width="100%" height="120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <svg viewBox="0 0 280 124" width="100%" height="120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <defs>
+                        <linearGradient id="sunset-sky" x1="0%" y1="0%" x2="0%" y2="100%">
+                          <stop offset="0%" stop-color="#5E548E"></stop>
+                          <stop offset="38%" stop-color="#E57373"></stop>
+                          <stop offset="72%" stop-color="#F4A261"></stop>
+                          <stop offset="100%" stop-color="#FFD166"></stop>
+                        </linearGradient>
+                        <clipPath id="clip-photo">
+                          <rect x="8" y="10" width="124" height="90" rx="10"></rect>
+                        </clipPath>
+                      </defs>
+        
                       
-                      <g transform="translate(3, 4)">
-                        <rect x="0" y="0" width="80" height="78" rx="9" fill="#E1F5FE" stroke="#90CAF9" stroke-width="1.4"></rect>
+                      <g>
+                        <rect x="8" y="10" width="124" height="90" rx="10" fill="url(#sunset-sky)"></rect>
+                        <g clip-path="url(#clip-photo)">
+                          
+                          <circle cx="72" cy="60" r="14" fill="#FFF3B0"></circle>
+                          
+                          <rect x="20" y="25" width="32" height="6" rx="3" fill="#F9B4AB" opacity="0.7"></rect>
+                          <rect x="86" y="34" width="28" height="5" rx="2.5" fill="#FFD6A5" opacity="0.75"></rect>
+                          
+                          <path d="M8 76 L34 55 L58 72 L86 52 L114 68 L132 58 V100 H8 Z" fill="#6D4C6E" opacity="0.82"></path>
+                          
+                          <path d="M8 84 L28 68 L54 83 L92 66 L132 82 V100 H8 Z" fill="#3D3456"></path>
+                          
+                          <rect x="8" y="88" width="124" height="12" fill="#3D3456"></rect>
+                          <line x1="58" y1="93" x2="86" y2="93" stroke="#FFD166" stroke-width="2" stroke-linecap="round" opacity="0.85"></line>
+                          <line x1="64" y1="97" x2="80" y2="97" stroke="#F4A261" stroke-width="1.6" stroke-linecap="round" opacity="0.75"></line>
+                        </g>
                         
-                        <circle cx="62" cy="17" r="7" fill="#FFE082"></circle>
-                        
-                        <path d="M0 58 Q40 44 80 58 V70 C80 74.4 76.4 78 72 78 H8 C3.6 78 0 74.4 0 70 Z" fill="#A5D6A7"></path>
-                        
-                        <circle cx="40" cy="46" r="12" fill="#FFE8D6" stroke="#2B2D42" stroke-width="1.5"></circle>
-                        <path d="M28 45 C28 34, 52 34, 52 45 C47 40, 33 40, 28 45 Z" fill="#5C6BC0"></path>
-                        <circle cx="36" cy="47" r="1.4" fill="#2B2D42"></circle>
-                        <circle cx="44" cy="47" r="1.4" fill="#2B2D42"></circle>
-                        <rect x="33" y="58" width="14" height="12" rx="4" fill="#FF8A80" stroke="#2B2D42" stroke-width="1.3"></rect>
-                        
-                        <text x="40" y="92" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="8.8" font-weight="700" fill="#2B2D42">Ban ngày (Gốc)</text>
-                        <rect x="14" y="97" width="52" height="15" rx="7.5" fill="#E3F2FD" stroke="#90CAF9" stroke-width="1"></rect>
-                        <text x="40" y="107.2" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="7.2" font-weight="600" fill="#1976D2">Normal</text>
+                        <rect x="8" y="10" width="124" height="90" rx="10" stroke="#C84B4B" stroke-width="1.6"></rect>
+                        <text x="70" y="114" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="8.6" font-weight="700" fill="#B93E3E">Ảnh mẫu hoàng hôn</text>
                       </g>
         
                       
-                      <path d="M86 43 H94 M91.5 40 L94.5 43 L91.5 46" stroke="#5C6BC0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
-        
-                      
-                      <g transform="translate(99, 4)">
-                        <rect x="0" y="0" width="80" height="78" rx="9" fill="#FFD180" stroke="#FFAB40" stroke-width="1.4"></rect>
-                        <rect x="0" y="0" width="80" height="45" rx="9" fill="#FFAB91" opacity="0.55"></rect>
-                        
-                        <circle cx="62" cy="36" r="8" fill="#FF7043" opacity="0.9"></circle>
-                        
-                        <path d="M0 58 Q40 44 80 58 V70 C80 74.4 76.4 78 72 78 H8 C3.6 78 0 74.4 0 70 Z" fill="#C0A062"></path>
-                        
-                        <circle cx="40" cy="46" r="12" fill="#FFD5B4" stroke="#4E342E" stroke-width="1.5"></circle>
-                        <path d="M28 45 C28 34, 52 34, 52 45 C47 40, 33 40, 28 45 Z" fill="#7E5782"></path>
-                        <circle cx="36" cy="47" r="1.4" fill="#4E342E"></circle>
-                        <circle cx="44" cy="47" r="1.4" fill="#4E342E"></circle>
-                        <rect x="33" y="58" width="14" height="12" rx="4" fill="#F07855" stroke="#4E342E" stroke-width="1.3"></rect>
-                        
-                        <rect x="0" y="0" width="80" height="78" rx="9" fill="#FF9800" opacity="0.18"></rect>
-                        
-                        <text x="40" y="92" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="8.8" font-weight="700" fill="#D84315">Hoàng hôn</text>
-                        <rect x="10" y="97" width="60" height="15" rx="7.5" fill="#FFF3E0" stroke="#FFB74D" stroke-width="1"></rect>
-                        <text x="40" y="107.2" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="7.2" font-weight="600" fill="#E65100">Cam Soft Light</text>
+                      <g>
+                        <line x1="138" y1="55" x2="161" y2="55" stroke="#C84B4B" stroke-width="2.2" stroke-linecap="round"></line>
+                        <polyline points="155,49 162,55 155,61" stroke="#C84B4B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"></polyline>
+                        <text x="149" y="44" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="7" font-weight="700" fill="#B93E3E">Hút màu</text>
                       </g>
         
                       
-                      <path d="M182 43 H190 M187.5 40 L190.5 43 L187.5 46" stroke="#5C6BC0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                      <g>
+                        <rect x="168" y="10" width="104" height="90" rx="10" fill="#FFF8F8" stroke="#F6CACA" stroke-width="1.3"></rect>
         
-                      
-                      <g transform="translate(195, 4)">
-                        <rect x="0" y="0" width="80" height="78" rx="9" fill="#283593" stroke="#5C6BC0" stroke-width="1.4"></rect>
                         
-                        <path d="M62 12 A6.5 6.5 0 1 0 67 22 A5.2 5.2 0 1 1 62 12 Z" fill="#FFF59D"></path>
-                        <circle cx="18" cy="18" r="1.5" fill="#FFF59D"></circle>
-                        <circle cx="32" cy="13" r="1.2" fill="#FFFFFF"></circle>
+                        <circle cx="190" cy="34" r="12" fill="#5E548E" stroke="#FFFFFF" stroke-width="2"></circle>
+                        <text x="190" y="54" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="6.8" fill="#5C6274">Tím trời</text>
+        
+                        <circle cx="220" cy="34" r="12" fill="#E57373" stroke="#FFFFFF" stroke-width="2"></circle>
+                        <text x="220" y="54" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="6.8" fill="#5C6274">San hô</text>
+        
+                        <circle cx="250" cy="34" r="12" fill="#F4A261" stroke="#FFFFFF" stroke-width="2"></circle>
+                        <text x="250" y="54" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="6.8" fill="#5C6274">Cam ấm</text>
+        
                         
-                        <path d="M0 58 Q40 44 80 58 V70 C80 74.4 76.4 78 72 78 H8 C3.6 78 0 74.4 0 70 Z" fill="#2E4B5E"></path>
-                        
-                        <circle cx="40" cy="46" r="12" fill="#B6BBD9" stroke="#1A237E" stroke-width="1.5"></circle>
-                        <path d="M28 45 C28 34, 52 34, 52 45 C47 40, 33 40, 28 45 Z" fill="#303F9F"></path>
-                        <circle cx="36" cy="47" r="1.4" fill="#1A237E"></circle>
-                        <circle cx="44" cy="47" r="1.4" fill="#1A237E"></circle>
-                        <rect x="33" y="58" width="14" height="12" rx="4" fill="#79688E" stroke="#1A237E" stroke-width="1.3"></rect>
-                        
-                        <circle cx="19" cy="42" r="5" fill="#FFF176" opacity="0.35"></circle>
-                        <circle cx="19" cy="42" r="2" fill="#FFFFFF"></circle>
-                        <circle cx="62" cy="52" r="4.5" fill="#FFF176" opacity="0.35"></circle>
-                        <circle cx="62" cy="52" r="1.8" fill="#FFFFFF"></circle>
-                        
-                        <text x="40" y="92" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="8.8" font-weight="700" fill="#283593">Ban đêm</text>
-                        <rect x="6" y="97" width="68" height="15" rx="7.5" fill="#EEF0FA" stroke="#7986CB" stroke-width="1"></rect>
-                        <text x="40" y="107.2" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="7.1" font-weight="600" fill="#283593">Multiply + Add</text>
+                        <circle cx="204" cy="74" r="12" fill="#FFD166" stroke="#FFFFFF" stroke-width="2"></circle>
+                        <text x="204" y="94" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="6.8" fill="#5C6274">Vàng nắng</text>
+        
+                        <circle cx="236" cy="74" r="12" fill="#3D3456" stroke="#FFFFFF" stroke-width="2"></circle>
+                        <text x="236" y="94" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="6.8" fill="#5C6274">Tím tối</text>
+        
+                        <text x="220" y="114" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="8.6" font-weight="700" fill="#B93E3E">5 màu Palette trích xuất</text>
                       </g>
                     </svg>
       </ExampleRow>
-      <Fragment slot="caption">Chỉ cần 1–2 lớp Blending Mode là đổi hoàn toàn không khí thời gian cho cả bức tranh</Fragment>
+      <Fragment slot="caption">Trích 5 sắc độ từ sáng nhất (vàng nắng) đến tối nhất (tím núi) để tô đủ khối</Fragment>
     </VisualBox>
     
     <CompareGrid>
       <CompareCard kind="do">
-        <svg viewBox="0 0 94 46" width="88" height="42" fill="none">
-                      <rect x="6" y="5" width="36" height="36" rx="7" fill="#FFE0B2" stroke="#2A9D8F" stroke-width="1.5"></rect>
-                      <circle cx="24" cy="23" r="10" fill="#FFD1B3" stroke="#2B2D42" stroke-width="1.4"></circle>
-                      <path d="M47 23 H55 M52.5 20 L55.5 23 L52.5 26" stroke="#2A9D8F" stroke-width="1.8" stroke-linecap="round"></path>
-                      <rect x="60" y="5" width="28" height="36" rx="7" fill="#B2DFDB" stroke="#2A9D8F" stroke-width="1.5"></rect>
-                      <text x="74" y="26" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="8.5" font-weight="700" fill="#00695C">20%</text>
+        <svg viewBox="0 0 94 38" width="88" height="36" fill="none">
+                      <circle cx="15" cy="19" r="7.5" fill="#5E548E"></circle>
+                      <circle cx="31" cy="19" r="7.5" fill="#E57373"></circle>
+                      <circle cx="47" cy="19" r="7.5" fill="#F4A261"></circle>
+                      <circle cx="63" cy="19" r="7.5" fill="#FFD166"></circle>
+                      <circle cx="79" cy="19" r="7.5" fill="#3D3456"></circle>
                     </svg>
-        <Fragment slot="desc"><strong>Phủ Soft Light 15–25%</strong> và bật Clipping Mask khi đổi màu.</Fragment>
+        <Fragment slot="desc">Chọn lọc <strong>4–5 màu chủ đạo</strong> có đủ sáng – trung – tối.</Fragment>
       </CompareCard>
       <CompareCard kind="dont">
-        <svg viewBox="0 0 94 46" width="88" height="42" fill="none">
-                      <rect x="6" y="5" width="82" height="36" rx="7" fill="#FF7043" stroke="#E76F51" stroke-width="1.5"></rect>
-                      <circle cx="34" cy="23" r="10" fill="#E65100" opacity="0.65"></circle>
-                      <text x="65" y="26" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="8.5" font-weight="700" fill="#FFFFFF">85%</text>
+        <svg viewBox="0 0 94 38" width="88" height="36" fill="none">
+                      <circle cx="14" cy="12" r="5" fill="#FF3B30"></circle>
+                      <circle cx="28" cy="12" r="5" fill="#00C7BE"></circle>
+                      <circle cx="42" cy="12" r="5" fill="#FFCC00"></circle>
+                      <circle cx="56" cy="12" r="5" fill="#AF52DE"></circle>
+                      <circle cx="70" cy="12" r="5" fill="#34C759"></circle>
+                      <circle cx="82" cy="12" r="5" fill="#FF9500"></circle>
+                      <circle cx="21" cy="26" r="5" fill="#007AFF"></circle>
+                      <circle cx="35" cy="26" r="5" fill="#FF2D55"></circle>
+                      <circle cx="49" cy="26" r="5" fill="#5856D6"></circle>
+                      <circle cx="63" cy="26" r="5" fill="#A2845E"></circle>
+                      <circle cx="77" cy="26" r="5" fill="#30B0C7"></circle>
                     </svg>
-        <Fragment slot="desc"><strong>Phủ Overlay quá đậm</strong> làm bệt màu, mất hết độ chuyển sắc.</Fragment>
+        <Fragment slot="desc"><strong>Tự đoán quá nhiều màu</strong> rời rạc, lệch tâm trạng bối cảnh.</Fragment>
       </CompareCard>
     </CompareGrid>
   </Fragment>
 
   <Fragment slot="tool">
-    <SubBlock title={"1. Đồng bộ ánh sáng môi trường toàn tranh"}>
-      <CanvasPill>            Tạo <span class="kbd">Layer trên cùng</span> → tô màu ánh sáng môi trường (vàng cam / xanh đêm) → chọn <span class="kbd">Soft Light</span> hoặc <span class="kbd">Overlay</span> (<strong>Opacity 15–25%</strong>).</CanvasPill>
+    <SubBlock title={"1. Tự động tạo bảng màu từ ảnh"}>
+      <CanvasPill>            Mở <span class="kbd">Color Panel</span> → <span class="kbd">Palettes</span> → bấm dấu <span class="kbd">+</span> → chọn <span class="kbd">New from Photos</span> để Procreate tự động tạo bảng màu từ ảnh.</CanvasPill>
     </SubBlock>
     
-    <SubBlock title={"2. Đổi màu nhanh giữ nguyên khối sáng tối"}>
-      <CanvasPill>            Tạo <span class="kbd">Layer Clipping Mask</span> phía trên vùng màu (áo, tóc) → chọn chế độ <span class="kbd">Color</span> hoặc <span class="kbd">Hue</span> rồi tô màu mới đè lên.</CanvasPill>
+    <SubBlock title={"2. Hút màu chọn lọc từ ảnh mẫu"}>
+      <CanvasPill>            Mở ảnh mẫu trong <span class="kbd">Reference Window</span> và dùng <span class="kbd">Eyedropper</span> (chạm giữ 1 ngón) để hút màu chọn lọc.</CanvasPill>
     </SubBlock>
     
-    <SubBlock title={"3. Tổng kết bộ 3 nhóm Blending Mode chuẩn"}>
+    <SubBlock title={"3. Từ điển tâm lý màu sắc theo bối cảnh"}>
       <BrushBox>
-        <Fragment slot="note">              Thứ tự phối hợp trọn bộ Blending Mode khi hoàn thiện tác phẩm:</Fragment>
-        <BrushItem name={"Lighten (Screen / Add)"}>Hào quang, tia nắng, đom đóm</BrushItem>
-        <BrushItem name={"Contrast (Soft Light / Overlay)"}>Phủ màu môi trường (15–25%)</BrushItem>
-        <BrushItem name={"Color / Hue"}>Đổi màu trang phục, mái tóc nhanh</BrushItem>
-        <BrushItem name={"Darken (Multiply / Linear Burn)"}>Đổ bóng 2 tầng sâu &amp; trong</BrushItem>
+        <Fragment slot="note">              Chọn đúng nhóm màu chủ đạo giúp người xem cảm nhận ngay không khí bức tranh:</Fragment>
+        <BrushItem name={"<span class=\"swatch-dot\" style=\"background:#81D4FA;\"></span>Xanh / Pastel"}>Bình an, trong trẻo, nhẹ nhàng</BrushItem>
+        <BrushItem name={"<span class=\"swatch-dot\" style=\"background:#F4A261;\"></span>Cam / Vàng"}>Ấm áp, hoàng hôn, năng lượng vui</BrushItem>
+        <BrushItem name={"<span class=\"swatch-dot\" style=\"background:#5E548E;\"></span>Xanh đậm / Tím"}>Ban đêm, huyền bí, tĩnh lặng</BrushItem>
+        <BrushItem name={"<span class=\"swatch-dot\" style=\"background:#E57373;\"></span>Hồng san hô"}>Ngọt ngào, dễ thương, gần gũi</BrushItem>
       </BrushBox>
     </SubBlock>
   </Fragment>
 
-  <Fragment slot="in-class">Lấy 1 tranh chibi ban ngày, dùng trọn bộ 3 nhóm Blending Mode (<strong>Multiply + Add + Soft Light</strong>) để biến đổi sang khung cảnh <strong>Hoàng hôn hoặc Ban đêm</strong>.</Fragment>
-  <Fragment slot="homework">Dùng chế độ <strong>Color/Hue</strong> để tạo <strong>2 phiên bản màu trang phục</strong> khác nhau cho nhân vật và xuất ảnh so sánh Trước – Sau.</Fragment>
+  <Fragment slot="in-class">Chọn <strong>1 ảnh phong cảnh yêu thích</strong>, trích xuất <strong>5 màu chủ đạo</strong> và áp dụng tô cho <strong>1 nhân vật chibi + nền đơn giản</strong>.</Fragment>
+  <Fragment slot="homework">Thực hiện <strong>2 bài Color Study nhỏ</strong> với <strong>2 tâm trạng đối lập</strong> (Vui tươi ban ngày vs Bình yên ban đêm).</Fragment>
 </LessonLayout>
+
+<style is:global>
+.swatch-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+</style>

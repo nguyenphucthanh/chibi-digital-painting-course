@@ -1,0 +1,150 @@
+---
+import LessonLayout from '../../layouts/LessonLayout.astro';
+import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem } from '../../components/lesson';
+---
+
+<LessonLayout n={32}
+  footer="Chuyên đề Màu sắc & Blending Mode trên Procreate (12+) • Buổi 11: Làm chủ Blending Mode trong Digital Painting"
+  level="12+ (Tiếp nối Chibi cơ bản)"
+  brush={"Soft Brush • Studio Pen"}
+>
+  <Fragment slot="visual">
+    <div class="header-visual" aria-label="Minh họa hiệu ứng phát sáng nhóm Lighten">
+                <svg viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <radialGradient id="hdrGlow" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1" />
+                      <stop offset="32%" stop-color="#FFF176" stop-opacity="0.92" />
+                      <stop offset="68%" stop-color="#FF9E80" stop-opacity="0.45" />
+                      <stop offset="100%" stop-color="#1E2342" stop-opacity="0" />
+                    </radialGradient>
+                  </defs>
+                  <rect x="8" y="8" width="94" height="94" rx="16" fill="#1E2342" />
+                  <circle cx="55" cy="55" r="38" fill="url(#hdrGlow)" />
+                  <!-- Ngôi sao 4 cánh tâm sáng -->
+                  <path d="M55 24 L59 49 L84 55 L59 61 L55 86 L51 61 L26 55 L51 49 Z" fill="#FFFFFF" />
+                  <!-- Các đốm sáng nhỏ -->
+                  <circle cx="28" cy="30" r="3" fill="#B3E5FC" opacity="0.85" />
+                  <circle cx="82" cy="32" r="2.5" fill="#FFF59D" opacity="0.9" />
+                  <circle cx="78" cy="80" r="3.2" fill="#FFCC80" opacity="0.85" />
+                  <circle cx="30" cy="78" r="2" fill="#FFFFFF" opacity="0.7" />
+                </svg>
+              </div>
+  </Fragment>
+
+  <Fragment slot="art">
+    <BulletList>
+                <li><strong>Nhóm Làm Sáng (Lighten)</strong> làm bật độ sáng lớp dưới (<strong>màu đen</strong> sẽ trở nên trong suốt).</li>
+                <li><strong>Screen:</strong> Ánh sáng dịu nhẹ, êm mắt (sương mù, khói, ánh sáng khuếch tán).</li>
+                <li><strong>Add &amp; Color Dodge:</strong> Ánh sáng mạnh, rực rỡ (vòng hào quang, tia nắng, đốm sáng lấp lánh).</li>
+    </BulletList>
+    
+    <VisualBox label={"So sánh 3 quầng sáng trên nền tối"}>
+      <ExampleRow style={"background-color: #1B203B; border-color: #3F51B5;"}>
+                    <svg viewBox="0 0 276 122" width="100%" height="118" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <defs>
+                        
+                        <radialGradient id="glowScreen" cx="50%" cy="50%" r="50%">
+                          <stop offset="0%" stop-color="#E1F5FE" stop-opacity="0.82"></stop>
+                          <stop offset="48%" stop-color="#90CAF9" stop-opacity="0.45"></stop>
+                          <stop offset="100%" stop-color="#1B203B" stop-opacity="0"></stop>
+                        </radialGradient>
+                        
+                        <radialGradient id="glowDodge" cx="50%" cy="50%" r="50%">
+                          <stop offset="0%" stop-color="#FFF59D" stop-opacity="0.98"></stop>
+                          <stop offset="35%" stop-color="#FF9800" stop-opacity="0.88"></stop>
+                          <stop offset="70%" stop-color="#EC407A" stop-opacity="0.48"></stop>
+                          <stop offset="100%" stop-color="#1B203B" stop-opacity="0"></stop>
+                        </radialGradient>
+                        
+                        <radialGradient id="glowAdd" cx="50%" cy="50%" r="50%">
+                          <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"></stop>
+                          <stop offset="28%" stop-color="#FFFFFF" stop-opacity="0.95"></stop>
+                          <stop offset="56%" stop-color="#FFF176" stop-opacity="0.72"></stop>
+                          <stop offset="82%" stop-color="#64B5F6" stop-opacity="0.30"></stop>
+                          <stop offset="100%" stop-color="#1B203B" stop-opacity="0"></stop>
+                        </radialGradient>
+                      </defs>
+        
+                      
+                      <g transform="translate(6, 4)">
+                        <rect x="0" y="0" width="82" height="114" rx="10" fill="#23294A" stroke="#3949AB" stroke-width="1.2"></rect>
+                        <circle cx="41" cy="44" r="32" fill="url(#glowScreen)"></circle>
+                        <circle cx="41" cy="44" r="10" fill="#E3F2FD" opacity="0.55"></circle>
+                        <rect x="13" y="80" width="56" height="16" rx="8" fill="#5C6BC0"></rect>
+                        <text x="41" y="91" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">Screen</text>
+                        <text x="41" y="108" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="7.6" fill="#C5CAE9">Mờ dịu, khuếch tán</text>
+                      </g>
+        
+                      
+                      <g transform="translate(97, 4)">
+                        <rect x="0" y="0" width="82" height="114" rx="10" fill="#23294A" stroke="#3949AB" stroke-width="1.2"></rect>
+                        <circle cx="41" cy="44" r="33" fill="url(#glowDodge)"></circle>
+                        <circle cx="41" cy="44" r="9" fill="#FFF176" opacity="0.92"></circle>
+                        <rect x="7" y="80" width="68" height="16" rx="8" fill="#EF6C00"></rect>
+                        <text x="41" y="91" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="8.6" font-weight="700" fill="#FFFFFF">Color Dodge</text>
+                        <text x="41" y="108" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="7.6" fill="#FFCC80">Rực màu, bão hòa</text>
+                      </g>
+        
+                      
+                      <g transform="translate(188, 4)">
+                        <rect x="0" y="0" width="82" height="114" rx="10" fill="#23294A" stroke="#3949AB" stroke-width="1.2"></rect>
+                        <circle cx="41" cy="44" r="34" fill="url(#glowAdd)"></circle>
+                        
+                        <path d="M41 21 L43.5 41.5 L62 44 L43.5 46.5 L41 67 L38.5 46.5 L20 44 L38.5 41.5 Z" fill="#FFFFFF"></path>
+                        <circle cx="41" cy="44" r="7.5" fill="#FFFFFF"></circle>
+                        <rect x="17" y="80" width="48" height="16" rx="8" fill="#FFB300"></rect>
+                        <text x="41" y="91" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="9" font-weight="700" fill="#1B203B">Add</text>
+                        <text x="41" y="108" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="7.6" fill="#FFF59D">Chói trắng ở tâm</text>
+                      </g>
+                    </svg>
+      </ExampleRow>
+      <Fragment slot="caption">Cường độ ánh sáng tăng dần từ trái sang phải: Screen → Color Dodge → Add</Fragment>
+    </VisualBox>
+    
+    <CompareGrid>
+      <CompareCard kind="do">
+        <svg viewBox="0 0 94 46" width="88" height="42" fill="none">
+                      <rect x="4" y="3" width="86" height="40" rx="7" fill="#1E2342"></rect>
+                      <circle cx="47" cy="23" r="15" fill="#FFF176" opacity="0.32"></circle>
+                      <circle cx="47" cy="23" r="6" fill="#FFF59D" opacity="0.75"></circle>
+                      <circle cx="47" cy="23" r="2.8" fill="#FFFFFF"></circle>
+                    </svg>
+        <Fragment slot="desc"><strong>Giảm Opacity (30–70%)</strong> để ánh sáng êm dịu, có quầng rõ nét.</Fragment>
+      </CompareCard>
+      <CompareCard kind="dont">
+        <svg viewBox="0 0 94 46" width="88" height="42" fill="none">
+                      <rect x="4" y="3" width="86" height="40" rx="7" fill="#1E2342"></rect>
+                      <circle cx="47" cy="23" r="19" fill="#FFFFFF" opacity="0.96"></circle>
+                    </svg>
+        <Fragment slot="desc"><strong>Để Add 100% quá rộng</strong> khiến vùng sáng bị cháy trắng, mất chi tiết.</Fragment>
+      </CompareCard>
+    </CompareGrid>
+  </Fragment>
+
+  <Fragment slot="tool">
+    <SubBlock title={"1. Tạo Layer phát sáng trên cùng"}>
+      <CanvasPill>            Tạo <span class="kbd">Layer mới</span> trên cùng → chạm chữ <span class="kbd">N</span> → chọn <span class="kbd">Screen</span>, <span class="kbd">Add</span> hoặc <span class="kbd">Color Dodge</span>.</CanvasPill>
+    </SubBlock>
+    
+    <SubBlock title={"2. Kết hợp 2 cọ tạo Quầng &amp; Tâm sáng"}>
+      <CanvasPill>            Dùng <span class="kbd">Soft Brush</span> đi 1 nét lớn làm quầng sáng (<strong>Glow</strong>), sau đó dùng <span class="kbd">Studio Pen</span> chấm tâm sáng sắc nét ở giữa.</CanvasPill>
+    </SubBlock>
+    
+    <SubBlock title={"3. Tinh chỉnh độ sáng tự nhiên"}>
+      <CanvasPill>            Kéo giảm <span class="kbd">Opacity (30–70%)</span> nếu ánh sáng bị chói gắt để giữ màu tranh hài hòa.</CanvasPill>
+    </SubBlock>
+    
+    <SubBlock title={"Chọn nhanh chế độ theo hiệu ứng"}>
+      <BrushBox>
+        <Fragment slot="note">              Gợi ý chọn đúng chế độ trong nhóm Lighten cho từng chi tiết:</Fragment>
+        <BrushItem name={"Screen"}>Sương mù, khói, ánh sáng dịu nhẹ</BrushItem>
+        <BrushItem name={"Color Dodge"}>Tia nắng, ánh phép thuật rực màu</BrushItem>
+        <BrushItem name={"Add"}>Vòng hào quang, đom đóm, tia lấp lánh</BrushItem>
+      </BrushBox>
+    </SubBlock>
+  </Fragment>
+
+  <Fragment slot="in-class">Thêm <strong>hiệu ứng phát sáng</strong> (vòng hào quang, tia nắng xiên hoặc đom đóm) lên tranh nhân vật có sẵn.</Fragment>
+  <Fragment slot="homework">Vẽ <strong>1 vật thể phát sáng trong bóng tối</strong> (cây nến, ngôi sao hoặc lọ đom đóm) kết hợp <strong>Screen và Add</strong>.</Fragment>
+</LessonLayout>

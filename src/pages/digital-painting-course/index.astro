@@ -3,10 +3,15 @@ import CourseIndex from '../../components/CourseIndex.astro';
 import { course, lessons, sessions } from '../../data/lessons';
 
 const short = (b: string) => b.replace(/ \(.*\)/, ''); // "Tẩy (Monoline)" -> "Tẩy"
+const sessionNote = (courseTitle: string) => {
+  if (courseTitle === course.title) return undefined;
+  if (courseTitle.includes('Sắc độ')) return 'Chuyên đề Sắc độ & Ánh sáng';
+  return 'Chuyên đề Màu sắc';
+};
 ---
 
 <CourseIndex
-  pageTitle={`Giáo trình Vẽ Chibi Digital Cơ Bản & Chuyên đề Màu sắc — Procreate (${lessons.length} Tiết)`}
+  pageTitle={`Giáo trình Vẽ Chibi Digital Cơ Bản & Chuyên đề Sắc độ, Màu sắc — Procreate (${lessons.length} Tiết)`}
   title={course.title}
   badge="Giáo án Infographic chuẩn A4 • 210 × 297 mm"
   meta={[
@@ -24,7 +29,7 @@ const short = (b: string) => b.replace(/ \(.*\)/, ''); // "Tẩy (Monoline)" -> 
     n: s.n,
     title: s.title,
     accent: s.accent,
-    note: s.lessons[0].courseTitle !== course.title ? 'Chuyên đề Màu sắc' : undefined,
+    note: sessionNote(s.lessons[0].courseTitle),
     lessons: s.lessons.map((l) => ({ n: l.n, href: `/digital-painting-course/${l.slug}`, title: l.title, goal: l.goal, duration: l.duration, tags: l.brushes.map(short) })),
   }))}
   footer="Giáo trình Vẽ Chibi Digital Procreate (Cơ bản 12+)"

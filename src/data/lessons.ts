@@ -1,9 +1,13 @@
 import course1 from './course.json';
+import courseValueLighting from './course-value-lighting.json';
 import course2 from './course-2.json';
 
-// Course 2 (colour / blending) continues course 1: sessions 9-10, lessons 25-30.
-const SESSION_OFFSET = course1.lessons.at(-1)!.session;
-const LESSON_OFFSET = course1.lessons.at(-1)!.lesson;
+// Course Value & Lighting: session 9, lessons 25-27.
+// Course 2 (colour / blending) continues after it: sessions 10-11, lessons 28-33.
+const SESSION_OFFSET_VL = course1.lessons.at(-1)!.session;
+const LESSON_OFFSET_VL = course1.lessons.at(-1)!.lesson;
+const SESSION_OFFSET_C2 = SESSION_OFFSET_VL + courseValueLighting.lessons.at(-1)!.session;
+const LESSON_OFFSET_C2 = LESSON_OFFSET_VL + courseValueLighting.lessons.at(-1)!.lesson;
 
 export interface Lesson {
   n: number; // global lesson number (tiết)
@@ -42,7 +46,11 @@ const from = (c: typeof course1, so: number, lo: number): Lesson[] =>
     };
   });
 
-export const lessons: Lesson[] = [...from(course1, 0, 0), ...from(course2 as typeof course1, SESSION_OFFSET, LESSON_OFFSET)];
+export const lessons: Lesson[] = [
+  ...from(course1, 0, 0),
+  ...from(courseValueLighting as typeof course1, SESSION_OFFSET_VL, LESSON_OFFSET_VL),
+  ...from(course2 as typeof course1, SESSION_OFFSET_C2, LESSON_OFFSET_C2),
+];
 
 export const getLesson = (n: number) => lessons.find((l) => l.n === n)!;
 

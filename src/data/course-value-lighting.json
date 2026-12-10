@@ -1,0 +1,111 @@
+{
+  "course_title": "Chuyên đề Sắc độ & Ánh sáng trên Procreate",
+  "target_audience": "12+ (Tiếp nối khóa Chibi Digital cơ bản)",
+  "style": "Chibi 2.5 - 3 đầu, Sắc độ (Value) & Ánh sáng khối",
+  "brush_kit": [
+    "6B Pencil (Sketching)",
+    "Monoline (Calligraphy)",
+    "Technical Pen (Inking)",
+    "Studio Pen (Inking)",
+    "Soft Brush (Airbrushing)"
+  ],
+  "lessons": [
+    {
+      "session": 1,
+      "session_title": "Sắc độ & Ánh sáng (Value & Lighting)",
+      "accent_color": "#607D8B",
+      "lesson": 1,
+      "title": "Thang sắc độ (Value Scale) & Phân tách mảng sáng – tối",
+      "duration": "60 phút",
+      "goal": "Làm chủ thang sắc độ 5 bậc và gom nhóm sắc độ (Value Grouping) để tranh luôn rõ khối, có tiêu điểm ngay cả khi vẽ trắng đen.",
+      "art_theory": {
+        "points": [
+          "Thang sắc độ 5 bậc (Trắng sáng → Sáng → Trung gian → Tối → Đen sâu): chủ động chọn tông High-key (sáng dịu), Mid-key (cân bằng) hoặc Low-key (kịch tính).",
+          "Gom nhóm sắc độ & Tiêu điểm (Focal Point): đặt mảng sáng nhất cạnh mảng tối nhất ở nơi cần hút mắt (gương mặt chibi); giữ nền ít chênh lệch sắc độ.",
+          "Kiểm tra 'Nheo mắt' (Squint Test): thu nhỏ tranh lại — nếu vẫn tách rõ 3–4 mảng lớn (Tiền cảnh – Nhân vật – Hậu cảnh) là đạt."
+        ],
+        "visual_spec": "Minh họa thang 5 sắc độ từ sáng đến tối kết hợp 3 ô thumbnail cùng 1 cảnh chibi theo 3 tông High-key, Mid-key và Low-key."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Tạo bảng màu Thang 5 sắc độ xám chuẩn (từ 90% sáng đến 15% tối, tránh 100% trắng tinh và 0% đen tuyền).",
+          "Mở Actions → Canvas → Reference (tab Canvas) thu nhỏ góc màn hình để soi tổng thể sắc độ theo thời gian thực.",
+          "Dùng Adjustments → Hue, Saturation, Brightness (kéo thanh Brightness) trên từng Layer mảng để cân nhanh độ tương phản."
+        ],
+        "brushes_used": [
+          "Studio Pen",
+          "Soft Brush"
+        ]
+      },
+      "exercises": {
+        "in_class": "Vẽ 2 bản Thumbnail sắc độ đen trắng (chỉ dùng đúng 4 bậc xám, không vẽ chi tiết nhỏ) cho cùng 1 cảnh chibi + nền: 1 bản Ban ngày (High-key) và 1 bản Ban đêm (Low-key).",
+        "homework": "Chuyển 1 khung hình phim hoạt hình hoặc ảnh chụp yêu thích sang trắng đen và vẽ lại 1 bài Value Study rút gọn thành 4 mảng sắc độ."
+      }
+    },
+    {
+      "session": 1,
+      "session_title": "Sắc độ & Ánh sáng (Value & Lighting)",
+      "accent_color": "#607D8B",
+      "lesson": 2,
+      "title": "Giải phẫu ánh sáng trên khối 3D & Độ cứng – mềm của bóng",
+      "duration": "60 phút",
+      "goal": "Nâng cấp từ mảng bóng phẳng lên tư duy khối 3D, nắm đủ 5 vùng sáng tối và kiểm soát chính xác cạnh cứng – cạnh mềm.",
+      "art_theory": {
+        "points": [
+          "5 vùng sáng tối trên khối: Vùng sáng (Light), Điểm sáng (Highlight), Đường chuyển tối (Core Shadow), Ánh sáng phản xạ (Reflected Light), Bóng đổ (Cast Shadow) & Bóng kẽ (Ambient Occlusion).",
+          "Cạnh cứng vs Cạnh mềm: bóng đổ sát vật & góc gãy (dưới tóc mái, dưới cằm, nếp áo) dùng cạnh cứng; mặt cong tròn (má chibi, khối cầu) & bóng đổ xa vật dùng cạnh mềm.",
+          "Nguyên tắc vàng: Ánh sáng phản xạ nằm trong vùng tối nên không bao giờ được sáng hơn vùng đón sáng (Light) để khối không bị phẳng."
+        ],
+        "visual_spec": "Sơ đồ quả cầu 3D trắng đen chú thích đủ các vùng sáng tối (Highlight, Light, Core Shadow, Reflected Light, Ambient Occlusion, Cast Shadow) kèm ứng dụng cạnh cứng/mềm lên đầu chibi."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Tạo 2 Layer Clipping Mask riêng cho Bóng thân (Form Shadow) và Bóng đổ (Cast Shadow) để dễ kiểm soát độ sắc nét.",
+          "Kết hợp Studio Pen (khóa mảng cạnh cứng), Soft Brush (chuyển khối êm & nhấn Ambient Occlusion) và Smudge (Soft Brush, Opacity 30–50%) làm mềm đúng vùng mặt cong.",
+          "Hoặc dùng Selection (Freehand) → Feather (5–15%) để tạo ranh giới chuyển sáng mượt nhanh."
+        ],
+        "brushes_used": [
+          "Studio Pen",
+          "Soft Brush"
+        ]
+      },
+      "exercises": {
+        "in_class": "Tả sáng tối trắng đen hoàn chỉnh (đủ vùng sáng tối + cạnh cứng/mềm) cho 2 khối cơ bản (Khối cầu + Khối trụ), sau đó áp dụng lên 1 khuôn mặt & mái tóc chibi.",
+        "homework": "Tả sáng tối trắng đen cho 3 đồ vật chibi đơn giản (chiếc cốc, chiếc mũ, quả táo) có kèm bóng đổ xuống mặt bàn."
+      }
+    },
+    {
+      "session": 1,
+      "session_title": "Sắc độ & Ánh sáng (Value & Lighting)",
+      "accent_color": "#607D8B",
+      "lesson": 3,
+      "title": "Hướng sáng kể chuyện & Ánh sáng cảm xúc",
+      "duration": "60 phút",
+      "goal": "Làm chủ 4 góc chiếu sáng kinh điển và biết phối hợp nguồn sáng chính – phụ để truyền tải cảm xúc câu chuyện cho nhân vật chibi.",
+      "art_theory": {
+        "points": [
+          "4 hướng sáng kể chuyện: Chéo 3/4 (tự nhiên, rõ khối), Từ trên (rạng rỡ, nắng trưa), Ngược sáng / Backlight (lung linh, nổi bật viền), Từ dưới (kịch tính, ánh đèn/nến).",
+          "Thiết lập nguồn sáng chính – phụ: chốt 1 Key Light (quyết định hướng bóng) + Fill Light (làm dịu bóng tối) + Rim Light (viền sáng tách nhân vật khỏi nền).",
+          "Cường độ nguồn sáng: đèn rọi/nắng gắt tạo tương phản cao, bóng sắc; trời râm/trong phòng tạo tương phản dịu, bóng mềm."
+        ],
+        "visual_spec": "4 khung chân dung chibi trắng đen cùng 1 nhân vật dưới 4 hướng đèn (Chéo 3/4, Từ trên, Ngược sáng, Từ dưới) kèm mũi tên hướng sáng và nhãn cảm xúc."
+      },
+      "procreate_tools": {
+        "steps": [
+          "Dùng Duplicate Group nhân bản 1 nhân vật chibi (nền xám trung tính) thành 3 ô trên cùng Canvas để thử nghiệm nhanh 3 hướng sáng.",
+          "Dùng Clipping Mask + Soft Brush (cọ lớn) tạo quầng sáng Key Light, kết hợp Studio Pen / Tẩy (Monoline) cắt viền sáng Rim Light sắc nét.",
+          "Dùng Adjustments → Curves kéo nhẹ đường cong chữ S để tăng độ tương phản kịch tính cho toàn khung tranh."
+        ],
+        "brushes_used": [
+          "Studio Pen",
+          "Soft Brush",
+          "Tẩy (Monoline)"
+        ]
+      },
+      "exercises": {
+        "in_class": "Trên cùng 1 bản vẽ chibi bán thân (trắng đen), thực hiện 3 phương án chiếu sáng: (1) Sáng chéo 3/4, (2) Ngược sáng (Backlight), (3) Sáng từ dưới (ánh đèn/nến).",
+        "homework": "Chọn 1 hướng sáng yêu thích, hoàn thiện 1 bức tranh sắc độ trắng đen (Grayscale) đầy đủ nhân vật chibi + nền đơn giản để chuẩn bị lên màu ở Buổi 10–11."
+      }
+    }
+  ]
+}
