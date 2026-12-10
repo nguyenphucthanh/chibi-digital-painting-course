@@ -1,0 +1,24 @@
+---
+import CourseIndex from '../../components/CourseIndex.astro';
+
+const goal = 'Hiểu tầm quan trọng của nét đơn giản (thẳng và tròn); nắm vững công thức vẽ khối đầu và ngũ quan.';
+const lessons = [
+  { n: 1, title: 'Quy hình, luyện nét & khối đầu góc thẳng', tags: ['Nét thẳng', 'Nét tròn'] },
+  { n: 2, title: 'Khối đầu ở góc 1/2', tags: ['Góc 1/2'] },
+  { n: 3, title: 'Khối đầu ở góc 3/4', tags: ['Góc 3/4'] },
+].map((l) => ({ ...l, href: `/chibi-drawing-level-1/buoi-1-tiet-${l.n}`, goal, duration: '60 phút' }));
+---
+
+<CourseIndex
+  pageTitle="Chibi Drawing Level 1"
+  title="Chibi Drawing Level 1"
+  badge="Giáo án chuẩn A4 • 210 × 297 mm"
+  meta={[{ label: 'Đối tượng', value: 'Người mới bắt đầu' }]}
+  stats={[
+    { num: 1, label: 'Buổi học' },
+    { num: 3, label: 'Tiết giáo án' },
+    { num: "60'", label: 'Mỗi tiết' },
+  ]}
+  sessions={[{ n: 1, title: 'Làm quen, luyện nét – khối đầu nhân vật', accent: '#FF8A65', lessons }]}
+  footer="Giáo trình Chibi Drawing Level 1"
+/>

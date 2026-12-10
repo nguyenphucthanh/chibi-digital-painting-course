@@ -1,94 +1,31 @@
 ---
-import '../../styles/index.css';
+import CourseIndex from '../../components/CourseIndex.astro';
 import { course, lessons, sessions } from '../../data/lessons';
 
-const pad = (n: number) => String(n).padStart(2, '0');
 const short = (b: string) => b.replace(/ \(.*\)/, ''); // "Tẩy (Monoline)" -> "Tẩy"
-const minutes = parseInt(lessons[0].duration); // "60 phút" -> 60
 ---
 
-<!doctype html>
-<html lang="vi">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Giáo trình Vẽ Chibi Digital Cơ Bản & Chuyên đề Màu sắc — Procreate ({lessons.length} Tiết)</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Quicksand:wght@600;700&display=swap"
-      rel="stylesheet"
-    />
-  </head>
-  <body>
-    <div class="container">
-      <a class="back-home" href="/" aria-label="Về trang chủ">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
-        <span>Trang chủ</span>
-      </a>
-
-      <header class="hero">
-        <div class="hero-content">
-          <div class="hero-badge">Giáo án Infographic chuẩn A4 • 210 × 297 mm</div>
-          <h1>{course.title}</h1>
-          <div class="hero-meta">
-            <span>Đối tượng: <strong>{course.audience}</strong></span>
-            <span>Phong cách: <strong>{course.style.replace(' - ', ' – ')}</strong></span>
-          </div>
-          <div class="brush-kit">
-            <span class="brush-kit-label">Bộ {course.brushKit.length} cọ chuẩn:</span>
-            {course.brushKit.map((b) => <span class="brush-pill">{short(b)}</span>)}
-          </div>
-        </div>
-
-        <div class="hero-stats">
-          <div class="stat-box"><div class="stat-num">{sessions.length}</div><div class="stat-label">Buổi học</div></div>
-          <div class="stat-box"><div class="stat-num">{lessons.length}</div><div class="stat-label">Tiết giáo án</div></div>
-          <div class="stat-box"><div class="stat-num">{minutes}'</div><div class="stat-label">Mỗi tiết</div></div>
-        </div>
-      </header>
-
-      <nav class="session-nav" aria-label="Điều hướng nhanh theo buổi">
-        {sessions.map((s) => (
-          <a href={`#buoi-${s.n}`} style={`--dot-color: ${s.accent};`}><span class="nav-dot"></span>Buổi {s.n}</a>
-        ))}
-      </nav>
-
-      <main class="sessions-list">
-        {sessions.map((s) => (
-          <section class="session-block" id={`buoi-${s.n}`} style={`--accent: ${s.accent};`}>
-            <div class="session-header">
-              <div class="session-title-group">
-                <span class="session-badge">Buổi {s.n}</span>
-                <h2 class="session-title">{s.title}</h2>
-              </div>
-              <span class="session-count">
-                Tiết {pad(s.lessons[0].n)} – {pad(s.lessons.at(-1)!.n)}{s.lessons[0].courseTitle !== course.title && ' • Chuyên đề Màu sắc'}
-              </span>
-            </div>
-            <div class="lessons-grid">
-              {s.lessons.map((l) => (
-                <a class="lesson-card" href={`/digital-painting-course/${l.slug}`}>
-                  <div class="lesson-card-top">
-                    <span class="lesson-num">Tiết {pad(l.n)}</span>
-                    <span class="lesson-duration">{l.duration}</span>
-                  </div>
-                  <h3 class="lesson-name">{l.title}</h3>
-                  <p class="lesson-goal">{l.goal}</p>
-                  <div class="lesson-footer">
-                    <div class="lesson-brushes">{l.brushes.map((b) => <span class="brush-tag">{short(b)}</span>)}</div>
-                    <span class="open-link">Mở giáo án →</span>
-                  </div>
-                </a>
-              ))}
-            </div>
-          </section>
-        ))}
-      </main>
-
-      <footer class="page-footer">
-        Giáo trình Vẽ Chibi Digital Procreate (Cơ bản 12+)
-      </footer>
-    </div>
-  </body>
-</html>
+<CourseIndex
+  pageTitle={`Giáo trình Vẽ Chibi Digital Cơ Bản & Chuyên đề Màu sắc — Procreate (${lessons.length} Tiết)`}
+  title={course.title}
+  badge="Giáo án Infographic chuẩn A4 • 210 × 297 mm"
+  meta={[
+    { label: 'Đối tượng', value: course.audience },
+    { label: 'Phong cách', value: course.style.replace(' - ', ' – ') },
+  ]}
+  stats={[
+    { num: sessions.length, label: 'Buổi học' },
+    { num: lessons.length, label: 'Tiết giáo án' },
+    { num: `${parseInt(lessons[0].duration)}'`, label: 'Mỗi tiết' },
+  ]}
+  kitLabel={`Bộ ${course.brushKit.length} cọ chuẩn:`}
+  kit={course.brushKit.map(short)}
+  sessions={sessions.map((s) => ({
+    n: s.n,
+    title: s.title,
+    accent: s.accent,
+    note: s.lessons[0].courseTitle !== course.title ? 'Chuyên đề Màu sắc' : undefined,
+    lessons: s.lessons.map((l) => ({ n: l.n, href: `/digital-painting-course/${l.slug}`, title: l.title, goal: l.goal, duration: l.duration, tags: l.brushes.map(short) })),
+  }))}
+  footer="Giáo trình Vẽ Chibi Digital Procreate (Cơ bản 12+)"
+/>

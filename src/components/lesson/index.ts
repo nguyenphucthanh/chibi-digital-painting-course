@@ -10,3 +10,4 @@ export { default as GestureGrid } from './GestureGrid.astro';
 export { default as GestureCard } from './GestureCard.astro';
 export { default as BrushBox } from './BrushBox.astro';
 export { default as BrushItem } from './BrushItem.astro';
+export { default as HeadGuide } from './HeadGuide.astro';

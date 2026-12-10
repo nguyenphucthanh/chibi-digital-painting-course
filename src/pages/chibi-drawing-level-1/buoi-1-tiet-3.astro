@@ -1,0 +1,24 @@
+---
+import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, HeadGuide } from '../../components/lesson';
+---
+
+<ChibiLessonLayout session={1} n={3} title="Khối đầu ở góc 3/4" goal="Hiểu tầm quan trọng của những nét rất đơn giản (thẳng và tròn); nắm vững công thức vẽ khối đầu và ngũ quan." sessionTitle="Làm quen, luyện nét – khối đầu nhân vật">
+  <Fragment slot="visual"><div class="header-visual"><HeadGuide view="three-quarter" size={100} /></div></Fragment>
+
+    <SubBlock title="Khối đầu ở góc 3/4">
+      <div class="step-row">
+        <div>
+          <BulletList>
+            <li>Vẫn là công thức cũ; <strong>trục dọc lệch nhiều hơn</strong> so với góc 1/2.</li>
+            <li>Mặt bên xa bị <strong>thu hẹp</strong>; mũi và mắt gần nằm sát trục dọc.</li>
+            <li>Giữ <strong>trục ngang</strong> ở 1/3 dưới, mắt đè lên trên trục.</li>
+          </BulletList>
+        </div>
+        <HeadGuide view="three-quarter" />
+      </div>
+    </SubBlock>
+
+  <Fragment slot="in-class">Vẽ <strong>khối đầu góc 3/4</strong> từ đầu đến chân mày, mũi; kiểm tra lại tỷ lệ ngũ quan.</Fragment>
+  <Fragment slot="homework">Vẽ <strong>20 khối đầu</strong> ở góc 3/4.</Fragment>
+</ChibiLessonLayout>

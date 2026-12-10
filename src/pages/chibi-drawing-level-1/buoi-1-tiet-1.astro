@@ -1,0 +1,48 @@
+---
+import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard, HeadGuide } from '../../components/lesson';
+---
+
+<ChibiLessonLayout session={1} n={1} title="Quy hình, luyện nét & khối đầu góc thẳng" goal="Hiểu tầm quan trọng của những nét rất đơn giản (thẳng và tròn); nắm vững công thức vẽ khối đầu và ngũ quan." sessionTitle="Làm quen, luyện nét – khối đầu nhân vật">
+  <Fragment slot="visual"><div class="header-visual"><HeadGuide view="front" size={100} /></div></Fragment>
+
+    <SubBlock title="Quy hình là gì?">
+      <BulletList>
+        <li><strong>Quy hình</strong> = đưa vật thể về các khối cơ bản (tròn, vuông, trụ…) trước khi thêm chi tiết.</li>
+        <li>Nét <strong>thẳng và tròn</strong> là nền tảng: nét đơn giản nhưng dứt khoát thì hình mới sạch.</li>
+      </BulletList>
+    </SubBlock>
+    <SubBlock title="Luyện nét tròn, thẳng">
+      <VisualBox label="Bài khởi động">
+        <svg viewBox="0 0 270 70" width="100%" height="64" fill="none" role="img" aria-label="Luyện nét thẳng và tròn">
+          <path d="M10 14 H110 M10 30 H110 M10 46 H110 M10 62 H110" stroke="#3B82A6" stroke-width="2.2" stroke-linecap="round" />
+          <circle cx="150" cy="35" r="26" stroke="#FF8A65" stroke-width="2.2" />
+          <circle cx="150" cy="35" r="16" stroke="#FF8A65" stroke-width="2.2" />
+          <circle cx="215" cy="35" r="26" stroke="#2A9D8F" stroke-width="2.2" />
+          <circle cx="215" cy="35" r="16" stroke="#2A9D8F" stroke-width="2.2" />
+        </svg>
+        <Fragment slot="caption">Nét thẳng song song • Vòng tròn lớn – nhỏ lồng nhau</Fragment>
+      </VisualBox>
+      <BulletList>
+        <li>Vẽ <strong>một nét liền, tay nhanh</strong>, xoay cổ tay/cánh tay chứ không xoay ngón.</li>
+        <li>Không tô đi tô lại; sai thì vẽ nét mới.</li>
+        <li>Nâng cao: vẽ vòng trôn ốc theo, vẽ đường lượn sóng.</li>
+      </BulletList>
+    </SubBlock>
+    <SubBlock title="Khối đầu ở góc trực diện (góc thẳng)">
+      <div class="step-row">
+        <ol class="steps">
+        <li>Vẽ <strong>đường tròn</strong>.</li>
+        <li>Vẽ <strong>trục dọc</strong> chia ngũ quan cho cân bằng.</li>
+        <li>Vẽ <strong>trục ngang</strong>: hạ trục ngang nằm ở tầm <strong>1/3 dưới</strong> đường tròn.</li>
+        <li><strong>Giao điểm</strong> của 2 trục là <strong>mũi</strong>.</li>
+        <li>Đặt <strong>mắt</strong> nằm đè lên trên trục ngang, chừa phần <strong>trán cao rộng</strong> cho nhân vật thông minh, sáng sủa. Vẽ thêm <strong>chân mày</strong>.</li>
+        <li>Vẽ <strong>miệng</strong>.</li>
+      </ol>
+        <HeadGuide view="front" />
+      </div>
+    </SubBlock>
+
+  <Fragment slot="in-class">Luyện nét thẳng, tròn; vẽ <strong>khối đầu góc thẳng</strong> theo từng bước, lặp lại nhiều lần.</Fragment>
+  <Fragment slot="homework">Vẽ <strong>10 khối đầu</strong> ở góc thẳng.</Fragment>
+</ChibiLessonLayout>

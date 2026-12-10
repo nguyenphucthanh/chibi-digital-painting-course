@@ -2,17 +2,19 @@
 interface Props {
   session: number;
   n: number;
+  back?: string;
+  backLabel?: string;
 }
-const { session, n } = Astro.props;
+const { session, n, back = '/digital-painting-course', backLabel = 'Giáo trình' } = Astro.props;
 ---
 
 <!-- Screen-only app bar: back to index (left), print / PDF (right). Hidden when printing. -->
 <header class="app-bar">
-  <a class="app-bar-back" href="/digital-painting-course" aria-label="Về trang giáo trình">
+  <a class="app-bar-back" href={back} aria-label={`Về ${backLabel}`}>
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
       <polyline points="15 18 9 12 15 6"></polyline>
     </svg>
-    <span>Giáo trình</span>
+    <span>{backLabel}</span>
   </a>
   <span class="app-bar-title">Buổi {session} • Tiết {n}</span>
   <button type="button" class="btn-print" onclick="window.print()">
