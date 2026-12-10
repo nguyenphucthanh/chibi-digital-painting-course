@@ -1,0 +1,154 @@
+---
+import LessonLayout from '../layouts/LessonLayout.astro';
+import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem } from '../components/lesson';
+---
+
+<LessonLayout n={2}
+  brush={"Monoline • Tẩy (Monoline)"}
+  brushLabel={"Cọ dùng trong tiết:"}
+>
+  <Fragment slot="visual">
+    <div class="header-visual" aria-label="Minh họa Layer xếp chồng và giọt màu">
+                <svg viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Lớp dưới cùng (Nền) -->
+                  <polygon points="52,72 90,84 52,96 14,84" fill="#EBF5FA" stroke="#3B82A6" stroke-width="2.2" stroke-linejoin="round" />
+                  <!-- Lớp giữa (Màu) -->
+                  <polygon points="52,52 90,64 52,76 14,64" fill="#FFCCB8" stroke="#FF8A65" stroke-width="2.2" stroke-linejoin="round" />
+                  <!-- Lớp trên cùng (Nét) -->
+                  <polygon points="52,32 90,44 52,56 14,44" fill="#FFFFFF" fill-opacity="0.92" stroke="#2B2D42" stroke-width="2.2" stroke-linejoin="round" />
+                  <!-- Hình nét mini trên lớp trên cùng -->
+                  <circle cx="52" cy="44" r="7" stroke="#2B2D42" stroke-width="2" />
+                  <!-- Giọt màu ColorDrop góc trên phải -->
+                  <path d="M88 12 C88 12 97 22 97 28 A9 9 0 1 1 79 28 C79 22 88 12 88 12 Z" fill="#FF8A65" stroke="#2B2D42" stroke-width="2" stroke-linejoin="round" />
+                  <circle cx="85" cy="27" r="2.2" fill="#FFFFFF" />
+                </svg>
+              </div>
+  </Fragment>
+
+  <Fragment slot="art-icon">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                  <polyline points="2 17 12 22 22 17"></polyline>
+                  <polyline points="2 12 12 17 22 12"></polyline>
+                </svg>
+  </Fragment>
+
+<Fragment slot="art">
+    <BulletList>
+                <li><strong>Tách lớp theo thứ tự:</strong> Nét ở trên, Màu ở dưới; Vật trước che vật sau.</li>
+                <li><strong>Khép kín mọi đường nét</strong> để mảng màu không bị tràn ra ngoài.</li>
+    </BulletList>
+    
+    <VisualBox label={"Mô hình 3 tấm kính Layer xếp chồng 3D"}>
+      <ExampleRow>
+                    <svg viewBox="0 0 270 156" width="100%" height="146" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      
+                      <line x1="94" y1="32" x2="94" y2="122" stroke="#BDE0EE" stroke-width="1.4" stroke-dasharray="3 3"></line>
+        
+                      
+                      <polygon points="94,98 164,121 94,144 24,121" fill="#EBF5FA" stroke="#3B82A6" stroke-width="2.2" stroke-linejoin="round"></polygon>
+                      <line x1="160" y1="121" x2="180" y2="121" stroke="#3B82A6" stroke-width="1.6" stroke-dasharray="2 2"></line>
+                      <rect x="182" y="109" width="80" height="24" rx="7" fill="#EBF5FA" stroke="#BDE0EE" stroke-width="1.4"></rect>
+                      <text x="222" y="125" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="10.5" font-weight="700" fill="#3B82A6">3. Layer Nền</text>
+        
+                      
+                      <polygon points="94,54 164,77 94,100 24,77" fill="#FFF3EE" fill-opacity="0.86" stroke="#FF8A65" stroke-width="2.2" stroke-linejoin="round"></polygon>
+                      
+                      <ellipse cx="94" cy="77" rx="22" ry="10" fill="#FF8A65" fill-opacity="0.75"></ellipse>
+                      <ellipse cx="80" cy="79" rx="11" ry="6" fill="#FF8A65" fill-opacity="0.75"></ellipse>
+                      <ellipse cx="108" cy="79" rx="11" ry="6" fill="#FF8A65" fill-opacity="0.75"></ellipse>
+                      <line x1="160" y1="77" x2="180" y2="77" stroke="#FF8A65" stroke-width="1.6" stroke-dasharray="2 2"></line>
+                      <rect x="182" y="65" width="80" height="24" rx="7" fill="#FFF3EE" stroke="#FFCAB8" stroke-width="1.4"></rect>
+                      <text x="222" y="81" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="10.5" font-weight="700" fill="#D85C37">2. Layer Màu</text>
+        
+                      
+                      <polygon points="94,10 164,33 94,56 24,33" fill="#FFFFFF" fill-opacity="0.82" stroke="#2B2D42" stroke-width="2.2" stroke-linejoin="round"></polygon>
+                      
+                      <path d="M74 37 C68 37 66 32 72 30 C74 24 88 22 96 25 C104 22 116 25 116 31 C122 32 120 38 112 38 Z" fill="none" stroke="#2B2D42" stroke-width="2.2" stroke-linejoin="round"></path>
+                      <line x1="160" y1="33" x2="180" y2="33" stroke="#2B2D42" stroke-width="1.6" stroke-dasharray="2 2"></line>
+                      <rect x="182" y="21" width="80" height="24" rx="7" fill="#FFFFFF" stroke="#2B2D42" stroke-width="1.4"></rect>
+                      <text x="222" y="37" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="10.5" font-weight="700" fill="#2B2D42">1. Layer Nét</text>
+                    </svg>
+      </ExampleRow>
+      <Fragment slot="caption">3 tấm kính trong suốt: Nét trên cùng • Màu ở giữa • Nền dưới cùng</Fragment>
+    </VisualBox>
+    
+    <CompareGrid>
+      <CompareCard kind="do">
+        <svg viewBox="0 0 90 52" width="84" height="48" fill="none">
+                      <circle cx="45" cy="26" r="17" fill="#FFCCB8" stroke="#2B2D42" stroke-width="2.4"></circle>
+                      <circle cx="45" cy="26" r="3" fill="#2A9D8F"></circle>
+                    </svg>
+        <Fragment slot="desc"><strong>Đường nét khép kín</strong> giúp màu nằm gọn trong khung.</Fragment>
+      </CompareCard>
+      <CompareCard kind="dont">
+        <svg viewBox="0 0 90 52" width="84" height="48" fill="none">
+                      <rect x="10" y="5" width="70" height="42" rx="6" fill="#FFCCB8" fill-opacity="0.55"></rect>
+                      <path d="M56 13 A17 17 0 1 0 62 28" stroke="#2B2D42" stroke-width="2.4" stroke-linecap="round"></path>
+                      <circle cx="60" cy="20" r="5" stroke="#E76F51" stroke-width="1.8" stroke-dasharray="2 2"></circle>
+                    </svg>
+        <Fragment slot="desc"><strong>Nét bị hở khe nhỏ</strong> khiến màu tràn ra toàn trang.</Fragment>
+      </CompareCard>
+    </CompareGrid>
+  </Fragment>
+
+  <Fragment slot="tool">
+    <SubBlock title={"1. Quản lý Layer cơ bản"}>
+      <GestureGrid>
+        <GestureCard title={"Tạo Layer mới"}>
+          <Fragment slot="icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3B82A6" stroke-width="2.4" stroke-linecap="round">
+                              <line x1="12" y1="5" x2="12" y2="19"></line>
+                              <line x1="5" y1="12" x2="19" y2="12"></line>
+                            </svg>
+          </Fragment>
+          Bấm dấu (+)
+        </GestureCard>
+        <GestureCard title={"Xóa Layer"}>
+          <Fragment slot="icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E76F51" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                              <polyline points="3 6 5 6 21 6"></polyline>
+                              <path d="M19 6l-1 14H6L5 6"></path>
+                              <path d="M10 11v6M14 11v6"></path>
+                            </svg>
+          </Fragment>
+          Vuốt sang trái
+        </GestureCard>
+        <GestureCard title={"Ẩn / Hiện Layer"}>
+          <Fragment slot="icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3B82A6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                              <rect x="4" y="4" width="16" height="16" rx="3"></rect>
+                              <polyline points="8 12 11 15 16 9"></polyline>
+                            </svg>
+          </Fragment>
+          Chạm vào ô tích
+        </GestureCard>
+        <GestureCard title={"Đổi tên Layer"}>
+          <Fragment slot="icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3B82A6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                              <path d="M12 20h9"></path>
+                              <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+                            </svg>
+          </Fragment>
+          Chạm → Rename
+        </GestureCard>
+      </GestureGrid>
+    </SubBlock>
+    
+    <SubBlock title={"2. Đổ màu nhanh (ColorDrop)"}>
+      <CanvasPill>            <strong>Kéo thả chấm màu</strong> ở góc trên bên phải vào bên trong vùng nét khép kín để tô phẳng tức thì.</CanvasPill>
+    </SubBlock>
+    
+    <SubBlock title={"3. Chỉnh ngưỡng đổ màu (Threshold)"}>
+      <BrushBox>
+        <Fragment slot="note">              <strong>Giữ yên bút</strong> ngay khi thả màu, rồi kéo <strong>trái / phải</strong> để điều chỉnh độ phủ:</Fragment>
+        <BrushItem name={"Kéo sang trái (↓ %)"}>Giảm tràn khi nét mỏng</BrushItem>
+        <BrushItem name={"Kéo sang phải (↑ %)"}>Lấp kín viền trắng sát nét</BrushItem>
+        <BrushItem name={"Mẹo nhỏ"}>Đặt tên rõ: “Nét” &amp; “Màu”</BrushItem>
+      </BrushBox>
+    </SubBlock>
+  </Fragment>
+
+  <Fragment slot="in-class">Tô màu phẳng cho <strong>3 vật thể của Tiết 1</strong> (tách riêng <strong>Layer Nét</strong> và <strong>Layer Màu</strong>).</Fragment>
+  <Fragment slot="homework">Vẽ và tô màu <strong>1 bộ 3 icon đơn giản</strong> (chén thánh, cuốn sách, bông hoa hoặc ly trà sữa).</Fragment>
+</LessonLayout>

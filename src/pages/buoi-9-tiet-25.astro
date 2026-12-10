@@ -1,0 +1,93 @@
+---
+import LessonLayout from '../layouts/LessonLayout.astro';
+import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem } from '../components/lesson';
+---
+
+<LessonLayout n={25}
+  footer="Chuyên đề Màu sắc & Blending Mode (12+) • Buổi 9: Lý thuyết Màu sắc & Công thức phối màu"
+  level="12+ (Tiếp nối Chibi cơ bản)"
+  brush={"Studio Pen"}
+>
+  <Fragment slot="visual">
+    <div class="header-visual" aria-label="Minh họa 3 thuộc tính màu H-S-V và nhiệt độ màu">
+                <svg viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="hdr-warm" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#FFD166" />
+                      <stop offset="100%" stop-color="#E57373" />
+                    </linearGradient>
+                    <linearGradient id="hdr-cool" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#81D4FA" />
+                      <stop offset="100%" stop-color="#9575CD" />
+                    </linearGradient>
+                  </defs>
+                  <!-- Vòng tròn nửa Nóng nửa Lạnh -->
+                  <path d="M55 14 A34 34 0 0 0 55 82 Z" fill="url(#hdr-warm)" stroke="#FFFFFF" stroke-width="2" />
+                  <path d="M55 14 A34 34 0 0 1 55 82 Z" fill="url(#hdr-cool)" stroke="#FFFFFF" stroke-width="2" />
+                  <circle cx="55" cy="48" r="15" fill="#FFFDF9" stroke="#2B2D42" stroke-width="2" />
+                  <text x="55" y="51.5" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="10.5" font-weight="700" fill="#C84B4B">HSV</text>
+                  <!-- 3 chấm sắc độ bên dưới -->
+                  <circle cx="31" cy="94" r="7" fill="#E57373" stroke="#FFFFFF" stroke-width="1.6" />
+                  <circle cx="55" cy="94" r="7" fill="#9E9E9E" stroke="#FFFFFF" stroke-width="1.6" />
+                  <circle cx="79" cy="94" r="7" fill="#2B2D42" stroke="#FFFFFF" stroke-width="1.6" />
+                </svg>
+              </div>
+  </Fragment>
+
+  <Fragment slot="art">
+    <BulletList>
+                <li><strong>3 yếu tố của màu:</strong> <strong>Hue</strong> (tên màu), <strong>Saturation</strong> (độ tươi/nhạt), <strong>Value</strong> (độ sáng/tối).</li>
+                <li><strong>Value là quan trọng nhất:</strong> Nếu tranh chuyển sang trắng đen vẫn rõ nhân vật và nền là đạt.</li>
+                <li><strong>Phân biệt màu Nóng</strong> (đỏ, cam, vàng) và <strong>màu Lạnh</strong> (xanh, tím) để tạo cảm giác không gian.</li>
+    </BulletList>
+    
+    <VisualBox label={"Minh họa thanh H-S-V & Kiểm tra Value trắng đen"}>
+      <ExampleRow>
+                    <img src="assets/tiet-25-spec-1.png" alt="Minh họa thanh H-S-V &amp; Kiểm tra Value trắng đen" style="max-width: 100%; height: auto;">
+      </ExampleRow>
+      <Fragment slot="caption">Chuyển sang trắng đen vẫn tách rõ Tóc (tối) – Áo (trung) – Da &amp; Nền (sáng)</Fragment>
+    </VisualBox>
+    
+    <CompareGrid>
+      <CompareCard kind="do">
+        <svg viewBox="0 0 94 46" width="88" height="44" fill="none">
+                      <rect x="4" y="3" width="86" height="40" rx="7" fill="#EDEDED" stroke="#B5E4DD" stroke-width="1.4"></rect>
+                      <circle cx="47" cy="23" r="13" fill="#4A4A4A"></circle>
+                      <circle cx="47" cy="24" r="8" fill="#F2F2F2"></circle>
+                    </svg>
+        <Fragment slot="desc"><strong>Chênh lệch Value rõ</strong> giữa nhân vật và nền → nổi bật khối.</Fragment>
+      </CompareCard>
+      <CompareCard kind="dont">
+        <svg viewBox="0 0 94 46" width="88" height="44" fill="none">
+                      <rect x="4" y="3" width="86" height="40" rx="7" fill="#BDBDBD" stroke="#F6C5B8" stroke-width="1.4"></rect>
+                      <circle cx="47" cy="23" r="13" fill="#B2B2B2"></circle>
+                      <circle cx="47" cy="24" r="8" fill="#C4C4C4"></circle>
+                    </svg>
+        <Fragment slot="desc"><strong>Cùng độ sáng (Value)</strong> → nhân vật chìm lỉm vào nền.</Fragment>
+      </CompareCard>
+    </CompareGrid>
+  </Fragment>
+
+  <Fragment slot="tool">
+    <SubBlock title={"1. Xem rõ 3 thanh trượt H-S-V"}>
+      <CanvasPill>            Mở <span class="kbd">Color Panel</span> → chọn tab <span class="kbd">Classic</span> để thấy rõ 3 thanh trượt <strong>Hue</strong>, <strong>Saturation</strong>, <strong>Brightness (Value)</strong>.</CanvasPill>
+    </SubBlock>
+    
+    <SubBlock title={"2. Kiểm tra Value nhanh bằng Layer"}>
+      <CanvasPill>            Tạo <span class="kbd">Layer</span> trên cùng → tô <strong>đen toàn bộ</strong> → đổi chế độ hòa trộn sang <span class="kbd">Color</span> (hoặc <span class="kbd">Saturation</span>).</CanvasPill>
+    </SubBlock>
+    
+    <SubBlock title={"3. Mẹo chỉnh màu nhanh khi soi lỗi Value"}>
+      <BrushBox>
+        <Fragment slot="note">              Bật/tắt mắt layer trắng đen liên tục trong lúc tô để kiểm soát độ tương phản:</Fragment>
+        <BrushItem name={"Hue (H)"}>Đổi họ màu (nóng ↔ lạnh)</BrushItem>
+        <BrushItem name={"Saturation (S)"}>Giảm S cho nền dịu, tăng S cho điểm nhấn</BrushItem>
+        <BrushItem name={"Value (V)"}>Tách sáng/tối giữa tóc, da, áo &amp; nền</BrushItem>
+        <BrushItem name={"Layer Check"}>Tô đen + Blend Mode Color → soi tức thì</BrushItem>
+      </BrushBox>
+    </SubBlock>
+  </Fragment>
+
+  <Fragment slot="in-class">Mở <strong>1 tranh chibi cũ</strong>, bật lớp kiểm tra trắng đen để soi lỗi Value và <strong>chỉnh lại màu</strong> nếu nhân vật bị chìm vào nền.</Fragment>
+  <Fragment slot="homework">Chọn <strong>1 màu gốc bất kỳ</strong>, vẽ <strong>3 dải 5 ô màu</strong> thay đổi lần lượt: <strong>Hue</strong>, <strong>Saturation</strong> và <strong>Value</strong>.</Fragment>
+</LessonLayout>

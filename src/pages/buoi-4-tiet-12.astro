@@ -1,0 +1,105 @@
+---
+import LessonLayout from '../layouts/LessonLayout.astro';
+import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem } from '../components/lesson';
+---
+
+<LessonLayout n={12}
+  badge="Vẽ Chibi Digital Cơ Bản • Nghệ thuật đi nét (Line Art)"
+  footer="Giáo trình Vẽ Chibi Digital Cơ Bản trên iPad & Procreate • Buổi 4: Nghệ thuật đi nét (Line Art)"
+  classTime="20 phút"
+  brush={"Monoline • Tẩy (Monoline)"}
+>
+  <Fragment slot="visual">
+    <div class="header-visual" aria-label="Minh họa kính lúp kiểm tra và làm sạch Line Art">
+                <svg viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="55" cy="55" r="44" fill="#FFF0F5" />
+                  <!-- Kính lúp -->
+                  <circle cx="48" cy="48" r="24" fill="#FFFFFF" stroke="#F06292" stroke-width="3.2" />
+                  <line x1="66" y1="66" x2="86" y2="86" stroke="#2B2D42" stroke-width="6" stroke-linecap="round" />
+                  <!-- Dấu tích xanh bên trong kính lúp -->
+                  <path d="M38 48 L45 55 L59 40" stroke="#2A9D8F" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+                  <!-- Ngôi sao sạch bóng -->
+                  <path d="M82 26 L84 30 L88 32 L84 34 L82 38 L80 34 L76 32 L80 30 Z" fill="#F4A261" />
+                  <path d="M24 76 L25.5 79 L28.5 80.5 L25.5 82 L24 85 L22.5 82 L19.5 80.5 L22.5 79 Z" fill="#F06292" />
+                </svg>
+              </div>
+  </Fragment>
+
+  <Fragment slot="art">
+    <BulletList>
+                <li><strong>Lật ngược tranh giúp mắt 'làm mới'</strong>, phát hiện ngay lỗi lệch mặt/lệch dáng.</li>
+                <li><strong>Dọn sạch các đầu nét thừa</strong> ở điểm giao nhau để tranh chuyên nghiệp.</li>
+    </BulletList>
+    
+    <VisualBox label={"Lật gương kiểm tra & Tẩy đầu nét thừa"}>
+      <ExampleRow>
+                    <img src="assets/tiet-12-spec-1.png" alt="Minh họa lật gương trái-phải" style="max-width: 100%; height: auto;">
+      </ExampleRow>
+      <Fragment slot="caption">Lật ngang định kỳ + phóng to 200% dọn sạch từng điểm giao</Fragment>
+    </VisualBox>
+    
+    <CompareGrid>
+      <CompareCard kind="do">
+        <svg viewBox="0 0 90 46" width="84" height="42" fill="none">
+                      <path d="M22 36 L45 12 L68 36" stroke="#2A9D8F" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                      <line x1="28" y1="36" x2="62" y2="36" stroke="#2A9D8F" stroke-width="2.6" stroke-linecap="round"></line>
+                    </svg>
+        <Fragment slot="desc"><strong>Tẩy sạch đầu nét dư</strong>, giữ góc nối sắc nét, khép kín.</Fragment>
+      </CompareCard>
+      <CompareCard kind="dont">
+        <svg viewBox="0 0 90 46" width="84" height="42" fill="none">
+                      <line x1="18" y1="40" x2="52" y2="6" stroke="#E76F51" stroke-width="2.4" stroke-linecap="round"></line>
+                      <line x1="72" y1="40" x2="38" y2="6" stroke="#E76F51" stroke-width="2.4" stroke-linecap="round"></line>
+                      <line x1="16" y1="35" x2="74" y2="35" stroke="#E76F51" stroke-width="2.4" stroke-linecap="round"></line>
+                    </svg>
+        <Fragment slot="desc"><strong>Bỏ sót râu nét thừa</strong> khiến tranh trông rối và thiếu chỉn chu.</Fragment>
+      </CompareCard>
+    </CompareGrid>
+  </Fragment>
+
+  <Fragment slot="tool">
+    <SubBlock title={"1. Lật ngang kiểm tra toàn bộ tranh"}>
+      <CanvasPill>            <span class="kbd">Actions (Cờ lê)</span> → <span class="kbd">Canvas</span> → <span class="kbd">Flip Horizontally</span> để soi lỗi lệch mặt, lệch vai.</CanvasPill>
+    </SubBlock>
+    
+    <SubBlock title={"2. Gộp các Layer nét thành 1 lớp sạch"}>
+      <div class="brush-box">
+                  <div class="brush-note">
+                    <strong>Chụm 2 ngón tay</strong> trên bảng Layer để gộp (<strong>Merge</strong>) các Layer nét (Tóc, Mặt, Thân...) thành 1 lớp Line Art duy nhất.
+                  </div>
+                  
+                  <svg viewBox="0 0 260 66" width="100%" height="62" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="2" y="2" width="256" height="62" rx="8" fill="#FFFFFF" stroke="#F8BBD0" stroke-width="1.2"></rect>
+                    
+                    <rect x="14" y="10" width="84" height="13" rx="4" fill="#FFF0F5" stroke="#F06292" stroke-width="1.2"></rect>
+                    <text x="22" y="19.5" font-family="Be Vietnam Pro, sans-serif" font-size="8.5" font-weight="600" fill="#2B2D42">Nét Tóc</text>
+                    <rect x="14" y="26" width="84" height="13" rx="4" fill="#FFF0F5" stroke="#F06292" stroke-width="1.2"></rect>
+                    <text x="22" y="35.5" font-family="Be Vietnam Pro, sans-serif" font-size="8.5" font-weight="600" fill="#2B2D42">Nét Mặt</text>
+                    <rect x="14" y="42" width="84" height="13" rx="4" fill="#FFF0F5" stroke="#F06292" stroke-width="1.2"></rect>
+                    <text x="22" y="51.5" font-family="Be Vietnam Pro, sans-serif" font-size="8.5" font-weight="600" fill="#2B2D42">Nét Trang phục</text>
+      
+                    
+                    <path d="M110 18 L122 30 M110 48 L122 36" stroke="#E0487B" stroke-width="2" stroke-linecap="round"></path>
+                    <path d="M124 33 H148 M143 28 L148 33 L143 38" stroke="#E0487B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+      
+                    
+                    <rect x="158" y="19" width="88" height="28" rx="6" fill="#E8F7F5" stroke="#2A9D8F" stroke-width="1.6"></rect>
+                    <text x="170" y="32" font-family="Quicksand, sans-serif" font-size="10" font-weight="700" fill="#2A9D8F">Line Art (Sạch)</text>
+                    <text x="170" y="42.5" font-family="Be Vietnam Pro, sans-serif" font-size="8" fill="#5C6274">Sẵn sàng tô màu!</text>
+                  </svg>
+                </div>
+    </SubBlock>
+    
+    <SubBlock title={"3. Checklist làm sạch trước khi tô màu"}>
+      <BrushBox>
+        <BrushItem name={"1. Tắt Layer Phác thảo"}>Bỏ tích ô vuông</BrushItem>
+        <BrushItem name={"2. Giữ biểu tượng Tẩy"}>Đồng bộ cọ Monoline</BrushItem>
+        <BrushItem name={"3. Soi kín mọi góc giao"}>Không còn khe hở</BrushItem>
+        <BrushItem name={"4. Đổi tên Layer"}>Đặt tên "Line Art"</BrushItem>
+      </BrushBox>
+    </SubBlock>
+  </Fragment>
+
+  <Fragment slot="in-class">Kiểm tra lỗi, sửa nét và <strong>hoàn thiện 100% bản Line Art</strong> nhân vật Buổi 3.</Fragment>
+  <Fragment slot="homework">Đi nét thêm <strong>1 nhân vật chibi bán thân khác</strong> để luyện độ mượt tay.</Fragment>
+</LessonLayout>

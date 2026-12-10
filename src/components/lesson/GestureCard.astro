@@ -1,0 +1,48 @@
+---
+interface Props {
+  title: string;
+}
+---
+
+<div class="gesture-card">
+  <div class="gesture-icon"><slot name="icon" /></div>
+  <div class="gesture-text">
+    <strong set:html={Astro.props.title} />
+    <slot />
+  </div>
+</div>
+
+<style is:global>
+  .gesture-icon {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    background-color: #FFFFFF;
+    border-radius: 7px;
+    border: 1px solid var(--primary-border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .gesture-text strong {
+    display: block;
+    font-size: 11px;
+    color: var(--text-main);
+  }
+
+  .gesture-card {
+    background-color: color-mix(in srgb, var(--primary-light) 40%, #fff);
+    border: 1px solid var(--primary-border);
+    border-radius: var(--radius-sm);
+    padding: 7px 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .gesture-text {
+    font-size: 10.5px;
+    line-height: 1.3;
+  }
+</style>

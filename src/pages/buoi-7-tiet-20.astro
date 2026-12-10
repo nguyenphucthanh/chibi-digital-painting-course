@@ -1,0 +1,138 @@
+---
+import LessonLayout from '../layouts/LessonLayout.astro';
+import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem } from '../components/lesson';
+---
+
+<LessonLayout n={20}
+  footer="Giáo trình Chibi Digital Procreate (Cơ bản 12+) • Buổi 7: Ý tưởng, Bố cục & Phác thảo dự án cuối khóa"
+  classTime="20 phút"
+  brush={"6B Pencil"}
+>
+  <Fragment slot="visual">
+    <div class="header-visual" aria-label="Minh họa phác thảo nhân vật và cảnh nền">
+                <svg viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Nền bầu trời bo tròn -->
+                  <rect x="12" y="14" width="86" height="82" rx="12" fill="#EAF7FE" stroke="#4FC3F7" stroke-width="2" />
+                  <!-- Đám mây tối giản -->
+                  <path d="M24 34 Q28 26 36 28 Q42 22 49 28 Q54 29 53 34 Z" fill="#FFFFFF" stroke="#B3E5FC" stroke-width="1.5" />
+                  <!-- Cây hình khối đơn giản bên phải -->
+                  <rect x="75" y="64" width="6" height="22" rx="2" fill="#D97736" />
+                  <circle cx="78" cy="52" r="15" fill="#B5E4DD" stroke="#2A9D8F" stroke-width="2" />
+                  <!-- Nhân vật chibi phác thảo ở giữa -->
+                  <circle cx="42" cy="50" r="13" fill="#FFF3E8" stroke="#2B2D42" stroke-width="2.2" />
+                  <circle cx="38" cy="50" r="1.6" fill="#2B2D42" />
+                  <circle cx="46" cy="50" r="1.6" fill="#2B2D42" />
+                  <path d="M40 55 Q42 57 44 55" stroke="#2B2D42" stroke-width="1.5" stroke-linecap="round" />
+                  <rect x="33" y="64" width="18" height="20" rx="7" fill="#FFFFFF" stroke="#2B2D42" stroke-width="2" />
+                  <!-- Đường đo chiều cao nét đứt -->
+                  <line x1="22" y1="37" x2="22" y2="84" stroke="#0288D1" stroke-width="1.6" stroke-dasharray="3 2" />
+                  <line x1="19" y1="37" x2="25" y2="37" stroke="#0288D1" stroke-width="1.6" />
+                  <line x1="19" y1="84" x2="25" y2="84" stroke="#0288D1" stroke-width="1.6" />
+                </svg>
+              </div>
+  </Fragment>
+
+  <Fragment slot="art-icon">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                  <path d="M2 17l10 5 10-5"></path>
+                  <path d="M2 12l10 5 10-5"></path>
+                </svg>
+  </Fragment>
+
+<Fragment slot="art">
+    <BulletList>
+                <li><strong>So sánh chiều cao nhân vật</strong> với vật thể xung quanh (cây, ghế, đám mây) để hợp lý.</li>
+                <li><strong>Hình khối hóa cảnh nền,</strong> giữ độ chi tiết nền luôn thấp hơn nhân vật chính.</li>
+    </BulletList>
+    
+    <VisualBox label={"So sánh tỷ lệ Nhân vật & Bối cảnh"}>
+      <ExampleRow>
+                    <img src="assets/tiet-20-spec-1.png" alt="Minh họa so sánh tỷ lệ nhân vật với bối cảnh" style="max-width: 100%; height: auto;">
+      </ExampleRow>
+      <Fragment slot="caption">Quy mọi vật cảnh nền về hình khối lớn, mềm mại, không tỉa chi tiết vụn.</Fragment>
+    </VisualBox>
+    
+    <CompareGrid>
+      <CompareCard kind="do" tag={"NỀN ĐƠN GIẢN"}>
+        <svg viewBox="0 0 110 64" width="102" height="58" fill="none">
+                      <rect x="4" y="4" width="102" height="56" rx="8" fill="#EAF7FE" stroke="#2A9D8F" stroke-width="1.8"></rect>
+                      
+                      <path d="M5 48 Q35 32 65 44 Q88 36 105 46 L105 59 L5 59 Z" fill="#B5E4DD"></path>
+                      <circle cx="84" cy="18" r="6" fill="#FFF7DE"></circle>
+                      
+                      <circle cx="55" cy="27" r="11" fill="#FFF3E8" stroke="#2B2D42" stroke-width="2.2"></circle>
+                      <circle cx="51" cy="27" r="1.6" fill="#2B2D42"></circle>
+                      <circle cx="59" cy="27" r="1.6" fill="#2B2D42"></circle>
+                      <path d="M53 31 Q55 33 57 31" stroke="#2B2D42" stroke-width="1.5" stroke-linecap="round"></path>
+                      <rect x="46" y="39" width="18" height="17" rx="6" fill="#F4A261" stroke="#2B2D42" stroke-width="2"></rect>
+                    </svg>
+        <Fragment slot="desc"><strong>Nền tối giản</strong> giúp nhân vật chính tự động nổi bật.</Fragment>
+      </CompareCard>
+      <CompareCard kind="dont" tag={"NỀN RỐI MẮT"}>
+        <svg viewBox="0 0 110 64" width="102" height="58" fill="none">
+                      <rect x="4" y="4" width="102" height="56" rx="8" fill="#FFFFFF" stroke="#E76F51" stroke-width="1.8"></rect>
+                      
+                      <path d="M8 14 L22 24 L12 36 L28 48 M26 10 L36 30 L20 54 M76 10 L96 22 L80 34 L102 48 M70 16 L88 54" stroke="#E76F51" stroke-width="1.4" opacity="0.7"></path>
+                      <rect x="10" y="10" width="18" height="14" stroke="#E76F51" stroke-width="1.3"></rect>
+                      <rect x="82" y="12" width="16" height="16" stroke="#E76F51" stroke-width="1.3"></rect>
+                      <circle cx="24" cy="46" r="8" stroke="#E76F51" stroke-width="1.3"></circle>
+                      <circle cx="88" cy="44" r="9" stroke="#E76F51" stroke-width="1.3"></circle>
+                      
+                      <circle cx="55" cy="27" r="11" fill="#FDEDE9" stroke="#5C6274" stroke-width="1.5"></circle>
+                      <rect x="46" y="39" width="18" height="17" rx="6" fill="#FDEDE9" stroke="#5C6274" stroke-width="1.5"></rect>
+                    </svg>
+        <Fragment slot="desc"><strong>Nền chi chít nét</strong> làm chìm nhân vật, gây rối mắt.</Fragment>
+      </CompareCard>
+    </CompareGrid>
+  </Fragment>
+
+  <Fragment slot="tool-icon">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                  <polyline points="2 17 12 22 22 17"></polyline>
+                  <polyline points="2 12 12 17 22 12"></polyline>
+                </svg>
+  </Fragment>
+
+<Fragment slot="tool">
+    <SubBlock title={"1. Tạo sẵn 3 thư mục (Group) chuẩn"}>
+      <CanvasPill>            Mở bảng <strong>Layers</strong> → vuốt phải chọn các Layer rồi bấm <span class="kbd">Group</span> và đặt tên theo đúng thứ tự từ trên xuống dưới:</CanvasPill>
+    </SubBlock>
+    
+    <SubBlock title={"2. Sắp xếp Layer phác thảo vào từng Group"}>
+      <BrushBox>
+        <Fragment slot="note">              Đặt đúng <strong>Layer phác thảo</strong> vào từng Group để dễ quản lý và không bị vẽ nhầm lớp:</Fragment>
+        <BrushItem name={"📁 01_TienCanh"}>Cành lá, hoa, vật sát mép (Trên cùng)</BrushItem>
+        <BrushItem name={"📁 02_NhanVat"}>Phác thảo nhân vật chính &amp; phụ kiện</BrushItem>
+        <BrushItem name={"📁 03_HauCanh"}>Bầu trời, đồi núi, cây, ghế (Dưới cùng)</BrushItem>
+      </BrushBox>
+    </SubBlock>
+    
+    <SubBlock title={"3. Mẹo phác thảo lên Canvas chính thức"}>
+      <GestureGrid>
+        <GestureCard title={"Phóng to Thumbnail"}>
+          <Fragment slot="icon">
+                            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#0288D1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                              <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                              <path d="M9 3v18"></path>
+                            </svg>
+          </Fragment>
+          Dùng Transform kéo vừa Canvas
+        </GestureCard>
+        <GestureCard title={"Giảm Opacity 25%"}>
+          <Fragment slot="icon">
+                            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#0288D1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                              <circle cx="12" cy="12" r="9"></circle>
+                              <path d="M12 3v18"></path>
+                            </svg>
+          </Fragment>
+          Chạm chữ 'N' làm mờ nháp cũ
+        </GestureCard>
+      </GestureGrid>
+    </SubBlock>
+  </Fragment>
+
+  <Fragment slot="in-class">Phác thảo rõ ràng <strong>nhân vật chính</strong> và <strong>khung cảnh nền</strong> lên Canvas chính thức (chia đúng 3 Group).</Fragment>
+  <Fragment slot="homework">Hoàn thiện <strong>bản phác thảo thật rõ nét</strong> để sẵn sàng đi nét ở <strong>Tiết 21</strong>.</Fragment>
+</LessonLayout>

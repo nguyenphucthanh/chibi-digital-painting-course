@@ -1,0 +1,124 @@
+---
+import LessonLayout from '../layouts/LessonLayout.astro';
+import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem } from '../components/lesson';
+---
+
+<LessonLayout n={15}
+  badge="Vẽ Chibi Digital Cơ Bản • iPad & Procreate"
+  footer="Giáo trình Vẽ Chibi Digital Cơ Bản • Buổi 5: Phối màu & Tô màu phẳng (Flat Color)"
+  classTime="20 phút"
+  brush={"Studio Pen • Monoline"}
+>
+  <Fragment slot="visual">
+    <div class="header-visual" aria-label="Minh họa chi tiết mắt chibi và họa tiết">
+                <svg viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Nền mảnh vải sọc cong góc trên trái -->
+                  <rect x="14" y="14" width="44" height="40" rx="10" fill="#FFF8EB" stroke="#FFB74D" stroke-width="2.2" />
+                  <path d="M16 26 Q36 33 56 26" stroke="#FFB74D" stroke-width="2.5" stroke-linecap="round" />
+                  <path d="M16 39 Q36 46 56 39" stroke="#C97010" stroke-width="2.5" stroke-linecap="round" />
+                  <!-- Mắt chibi 3 sắc độ góc dưới phải -->
+                  <ellipse cx="68" cy="68" rx="22" ry="25" fill="#8ECAE6" stroke="#2B2D42" stroke-width="2.4" />
+                  <path d="M48 64 C48 48 88 48 88 64 C78 60 58 60 48 64 Z" fill="#2D6A9F" />
+                  <ellipse cx="68" cy="69" rx="9" ry="11" fill="#1D3557" />
+                  <circle cx="60" cy="59" r="5" fill="#FFFFFF" />
+                  <circle cx="76" cy="76" r="2.8" fill="#FFFFFF" />
+                  <!-- Ngôi sao nhỏ -->
+                  <path d="M88 22 L90 26 L94 28 L90 30 L88 34 L86 30 L82 28 L86 26 Z" fill="#FFB74D" />
+                </svg>
+              </div>
+  </Fragment>
+
+  <Fragment slot="art">
+    <BulletList>
+                <li><strong>Họa tiết (sọc, chấm bi, viền áo, chữ thập)</strong> cần uốn nhẹ theo độ cong quần áo.</li>
+                <li><strong>Màu mắt đơn giản gồm 2–3 sắc độ:</strong> nền mắt sáng + con ngươi/viền trên đậm hơn.</li>
+    </BulletList>
+    
+    <VisualBox label={"Tô màu mắt Chibi (2 – 3 sắc độ)"}>
+      <ExampleRow>
+                    <img src="assets/tiet-15-spec-1.png" alt="Minh họa tô màu mắt Chibi" style="max-width: 100%; height: auto;">
+      </ExampleRow>
+      <Fragment slot="caption">Tô mắt gọn trong Layer riêng bằng Clipping Mask để không lem ra phần da.</Fragment>
+    </VisualBox>
+    
+    <CompareGrid>
+      <CompareCard kind="do">
+        <svg viewBox="0 0 110 74" width="102" height="68" fill="none">
+                      
+                      <path d="M32 10 Q55 18 78 10 L88 60 Q55 68 22 60 Z" fill="#FFF8EB" stroke="#2B2D42" stroke-width="2.2" stroke-linejoin="round"></path>
+                      
+                      <path d="M29 24 Q55 32 81 24" stroke="#2A9D8F" stroke-width="3" stroke-linecap="round"></path>
+                      <path d="M26 38 Q55 46 84 38" stroke="#FFB74D" stroke-width="3" stroke-linecap="round"></path>
+                      <path d="M24 52 Q55 60 86 52" stroke="#2A9D8F" stroke-width="3" stroke-linecap="round"></path>
+                    </svg>
+        <Fragment slot="desc"><strong>Sọc cong theo nếp áo</strong> giúp trang phục ôm khối mềm mại.</Fragment>
+      </CompareCard>
+      <CompareCard kind="dont">
+        <svg viewBox="0 0 110 74" width="102" height="68" fill="none">
+                      
+                      <path d="M32 10 Q55 18 78 10 L88 60 Q55 68 22 60 Z" fill="#FFF8EB" stroke="#2B2D42" stroke-width="2.2" stroke-linejoin="round"></path>
+                      
+                      <line x1="29" y1="24" x2="81" y2="24" stroke="#E76F51" stroke-width="3" stroke-linecap="round"></line>
+                      <line x1="26" y1="38" x2="84" y2="38" stroke="#E76F51" stroke-width="3" stroke-linecap="round"></line>
+                      <line x1="24" y1="52" x2="86" y2="52" stroke="#E76F51" stroke-width="3" stroke-linecap="round"></line>
+                    </svg>
+        <Fragment slot="desc"><strong>Họa tiết sọc thẳng đơ</strong> làm quần áo trông phẳng và cứng.</Fragment>
+      </CompareCard>
+    </CompareGrid>
+  </Fragment>
+
+  <Fragment slot="tool">
+    <SubBlock title={"1. Dùng Clipping Mask (Vẽ không lem)"}>
+      <CanvasPill>            Tạo Layer mới <strong>phía trên Layer màu</strong> → chạm vào Layer mới → chọn <span class="kbd">Clipping Mask</span> để họa tiết chỉ hiện gọn bên trong mảng màu.</CanvasPill>
+    </SubBlock>
+    
+    <SubBlock title={"2. Hoặc bật nhanh Alpha Lock"}>
+      <CanvasPill>            Vuốt <strong>2 ngón sang phải</strong> trực tiếp trên Layer màu để bật <span class="kbd">Alpha Lock</span> (nền ô caro sẽ hiện lên, khóa chặt vùng vẽ trong mảng màu).</CanvasPill>
+    </SubBlock>
+    
+    <SubBlock title={"3. Khi nào dùng Clipping Mask vs Alpha Lock?"}>
+      <div class="brush-box">
+                  <svg viewBox="0 0 270 58" width="100%" height="54" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    
+                    <rect x="34" y="4" width="226" height="22" rx="6" fill="#FFF7E8" stroke="#FFB74D" stroke-width="1.6"></rect>
+                    <path d="M16 14 V22 H28 M24 18 L28 22 L24 26" stroke="#C97010" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <text x="44" y="19" font-family="Quicksand, sans-serif" font-size="10.5" font-weight="700" fill="#C97010">Layer Họa tiết (Clipping Mask)</text>
+                    <rect x="8" y="32" width="252" height="22" rx="6" fill="#FFFFFF" stroke="#FFE0B2" stroke-width="1.6"></rect>
+                    <circle cx="22" cy="43" r="5" fill="#8ECAE6"></circle>
+                    <text x="34" y="47" font-family="Be Vietnam Pro, sans-serif" font-size="10.5" font-weight="600" fill="#2B2D42">Layer Màu Áo (Gốc)</text>
+                  </svg>
+                  <ul class="brush-list">
+                    <li><span class="brush-name">Clipping Mask</span><span class="brush-role">Tách lớp riêng, dễ xóa/sửa họa tiết</span></li>
+                    <li><span class="brush-name">Alpha Lock</span><span class="brush-role">Tô trực tiếp, gọn nhẹ ít Layer</span></li>
+                  </ul>
+                </div>
+    </SubBlock>
+    
+    <SubBlock title={"4. Chọn cọ cho từng chi tiết"}>
+      <GestureGrid>
+        <GestureCard title={"Studio Pen"}>
+          <Fragment slot="icon">
+                            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#C97010" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                              <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                              <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                            </svg>
+          </Fragment>
+          Tô mảng mắt &amp; viền đậm
+        </GestureCard>
+        <GestureCard title={"Monoline"}>
+          <Fragment slot="icon">
+                            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#C97010" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                              <circle cx="8" cy="12" r="2" fill="#FFB74D" stroke="none"></circle>
+                              <circle cx="16" cy="12" r="2" fill="#FFB74D" stroke="none"></circle>
+                              <path d="M4 18 Q12 22 20 18"></path>
+                            </svg>
+          </Fragment>
+          Vẽ sọc đều, chấm bi, chữ thập
+        </GestureCard>
+      </GestureGrid>
+    </SubBlock>
+  </Fragment>
+
+  <Fragment slot="in-class">Thêm <strong>họa tiết, viền áo</strong> và tô màu chi tiết cho <strong>đôi mắt của nhân vật</strong>.</Fragment>
+  <Fragment slot="homework">Rà soát toàn bộ phần <strong>màu phẳng</strong>, đảm bảo không còn <strong>khe trắng hay màu lem</strong>.</Fragment>
+</LessonLayout>

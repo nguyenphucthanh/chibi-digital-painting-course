@@ -1,0 +1,28 @@
+---
+interface Props {
+  title: string;
+}
+---
+
+<div class="sub-block">
+  <div class="sub-title" set:html={Astro.props.title} />
+  <slot />
+</div>
+
+<style is:global>
+  .sub-block {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .sub-title {
+    font-family: var(--font-heading);
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+</style>

@@ -1,0 +1,71 @@
+---
+interface Props {
+  kind: 'do' | 'dont';
+  /** Defaults to "NÊN LÀM" / "TRÁNH". */
+  tag?: string;
+}
+const { kind, tag = kind === 'do' ? 'NÊN LÀM' : 'TRÁNH' } = Astro.props;
+---
+
+<div class:list={['compare-card', `compare-${kind}`]}>
+  <div class="compare-tag">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      {kind === 'do' ? (
+        <polyline points="20 6 9 17 4 12" />
+      ) : (
+        <>
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </>
+      )}
+    </svg>
+    {tag}
+  </div>
+  <slot />
+  <div class="compare-desc"><slot name="desc" /></div>
+</div>
+
+<style is:global>
+  .compare-do {
+    background-color: var(--accent-green-light);
+    border: 1.2px solid var(--accent-green-border);
+  }
+
+  .compare-dont {
+    background-color: var(--danger-light);
+    border: 1.2px solid #F6C5B8;
+  }
+
+  .compare-do .compare-tag {
+    color: var(--accent-green);
+  }
+
+  .compare-dont .compare-tag {
+    color: var(--danger);
+  }
+
+  .compare-card {
+    border-radius: var(--radius-md);
+    padding: 9px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 5px;
+  }
+
+  .compare-tag {
+    font-family: var(--font-heading);
+    font-size: 11px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .compare-desc {
+    font-size: 10.5px;
+    line-height: 1.35;
+    color: var(--text-main);
+  }
+</style>

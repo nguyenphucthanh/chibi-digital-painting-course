@@ -1,0 +1,23 @@
+:root {
+  --primary-dark: color-mix(in srgb, var(--primary) 72%, #000); /* themes may override */
+  --bg-screen: #E9ECEF;
+  --paper-bg: #FFFDF9;
+  --text-main: #2B2D42;
+  --text-muted: #5C6274;
+  --accent-cream: #FFF7DE;
+  --accent-cream-border: #F5DF9D;
+  --accent-cream-dark: #B58105;
+  --danger: #E76F51;
+  --danger-light: #FDEDE9;
+  --radius-lg: 16px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+  --font-heading: 'Quicksand', sans-serif;
+  --font-body: 'Be Vietnam Pro', sans-serif;
+}
+
+* {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }

@@ -1,0 +1,30 @@
+---
+interface Props {
+  name: string;
+}
+---
+
+<li><span class="brush-name" set:html={Astro.props.name} /><span class="brush-role"><slot /></span></li>
+
+<style is:global>
+  .brush-list li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 11px;
+    padding: 4px 8px;
+    background-color: #FFFFFF;
+    border-radius: 6px;
+    border: 1px solid color-mix(in srgb, var(--primary-border) 55%, #fff);
+  }
+
+  .brush-name {
+    font-weight: 700;
+    color: var(--primary);
+  }
+
+  .brush-role {
+    color: var(--text-muted);
+    font-size: 10.5px;
+  }
+</style>

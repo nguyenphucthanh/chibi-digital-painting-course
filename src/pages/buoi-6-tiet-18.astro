@@ -1,0 +1,113 @@
+---
+import LessonLayout from '../layouts/LessonLayout.astro';
+import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem } from '../components/lesson';
+---
+
+<LessonLayout n={18}
+  badge="Vẽ Chibi Digital Cơ Bản • Procreate"
+  footer="Giáo trình Vẽ Chibi Digital Cơ Bản trên iPad & Procreate (12+)"
+  classTime="20 phút"
+  brush={"Studio Pen • Soft Brush"}
+>
+  <Fragment slot="visual">
+    <div class="header-visual" aria-label="Minh họa đũa phép hậu kỳ và viền sáng Rim Light">
+                <svg viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Vòng tròn nền tím nhạt -->
+                  <circle cx="56" cy="58" r="34" fill="#F3EFFB" />
+                  <!-- Viền sáng Rim Light -->
+                  <path d="M28 56 A29 29 0 0 1 66 30" stroke="#FFE082" stroke-width="4.5" stroke-linecap="round" />
+                  <!-- Đầu chibi nhỏ với nét nâu ấm -->
+                  <circle cx="56" cy="58" r="24" fill="#FFEAD8" stroke="#9C5649" stroke-width="2.4" />
+                  <path d="M33 52 C38 34 74 34 79 52 C70 44 63 48 56 42 C49 48 42 44 33 52 Z" fill="#9575CD" stroke="#5A3D94" stroke-width="2.2" stroke-linejoin="round" />
+                  <!-- Đũa phép nhỏ góc phải dưới -->
+                  <path d="M74 74 L94 94" stroke="#6E4EB0" stroke-width="4.5" stroke-linecap="round" />
+                  <path d="M74 74 L80 80" stroke="#FFE082" stroke-width="4.5" stroke-linecap="round" />
+                  <!-- Các ngôi sao phép màu -->
+                  <path d="M24 22 L26.5 27.5 L32 30 L26.5 32.5 L24 38 L21.5 32.5 L16 30 L21.5 27.5 Z" fill="#F4A261" />
+                  <path d="M84 22 L86 26 L90 28 L86 30 L84 34 L82 30 L78 28 L82 26 Z" fill="#9575CD" />
+                  <circle cx="92" cy="52" r="3" fill="#FFE082" />
+                </svg>
+              </div>
+  </Fragment>
+
+  <Fragment slot="art">
+    <BulletList>
+                <li><strong>Đổi màu nét sang tông tối hơn màu vùng kế bên</strong> (ví dụ: nét vùng da dùng nâu đỏ) giúp tranh dịu mắt.</li>
+                <li><strong>Rim Light:</strong> Đường sáng mảnh viền sát mép nhân vật phía đón sáng.</li>
+    </BulletList>
+    
+    <VisualBox label={"So sánh Nét đen cứng vs Nét đổi màu + Rim Light"}>
+      <ExampleRow>
+                    <img src="assets/tiet-18-spec-1.png" alt="Minh họa so sánh nét đen cứng và nét đổi màu + Rim Light" style="max-width: 100%; height: auto;">
+      </ExampleRow>
+      <Fragment slot="caption">Đổi nét theo màu kề bên + Rim Light mảnh → Tranh dịu mắt &amp; nổi khối rõ rệt</Fragment>
+    </VisualBox>
+    
+    <CompareGrid>
+      <CompareCard kind="do">
+        <svg viewBox="0 0 90 54" width="84" height="50" fill="none">
+                      <circle cx="45" cy="27" r="19" fill="#FFEAD8" stroke="#9C5649" stroke-width="2.2"></circle>
+                      <path d="M27 25 A19 19 0 0 1 51 9" stroke="#F4A261" stroke-width="3" stroke-linecap="round"></path>
+                      <path d="M28 24 A18 18 0 0 1 50 10" stroke="#FFF7DE" stroke-width="1.8" stroke-linecap="round"></path>
+                    </svg>
+        <Fragment slot="desc"><strong>Nét dịu cùng tông</strong> &amp; Rim Light mảnh ở phía đón sáng.</Fragment>
+      </CompareCard>
+      <CompareCard kind="dont">
+        <svg viewBox="0 0 90 54" width="84" height="50" fill="none">
+                      <circle cx="45" cy="27" r="19" fill="#FFEAD8" stroke="#111111" stroke-width="2.6"></circle>
+                      <circle cx="45" cy="27" r="22" stroke="#FFE082" stroke-width="3.8" opacity="0.9"></circle>
+                    </svg>
+        <Fragment slot="desc"><strong>Nét đen cứng</strong> hoặc vẽ Rim Light dày kín cả hai bên.</Fragment>
+      </CompareCard>
+    </CompareGrid>
+  </Fragment>
+
+  <Fragment slot="tool">
+    <SubBlock title={"1. Đổi màu nét bằng Alpha Lock"}>
+      <CanvasPill>            Bật <span class="kbd">Alpha Lock</span> trên Layer <strong>Line Art</strong> (vuốt 2 ngón sang phải) → dùng cọ tô đè đổi màu nét theo từng vùng.</CanvasPill>
+    </SubBlock>
+    
+    <SubBlock title={"2. Thêm viền sáng Rim Light"}>
+      <CanvasPill>            Tạo 1 Layer chế độ <span class="kbd">Add</span> nằm trên cùng → dùng <strong>Studio Pen</strong> vẽ đường sáng mảnh sát mép nhân vật phía đón sáng.</CanvasPill>
+    </SubBlock>
+    
+    <SubBlock title={"3. Gợi ý chọn màu nét theo từng vùng"}>
+      <BrushBox>
+        <Fragment slot="note">              Hút màu mảng phẳng kế bên rồi kéo xuống đậm hơn 2–3 tông:</Fragment>
+        <BrushItem name={"Nét vùng Da"}>Nâu đỏ / Cam đất đậm</BrushItem>
+        <BrushItem name={"Nét vùng Tóc"}>Đậm hơn màu tóc 2–3 tông</BrushItem>
+        <BrushItem name={"Nét Quần áo"}>Tông tối cùng họ màu vải</BrushItem>
+        <BrushItem name={"Rim Light (Add)"}>Vàng kem / Trắng sáng mảnh</BrushItem>
+      </BrushBox>
+    </SubBlock>
+    
+    <SubBlock title={"4. Mẹo hậu kỳ sắc nét"}>
+      <GestureGrid>
+        <GestureCard title={"Alpha Lock"}>
+          <Fragment slot="icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6E4EB0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                              <rect x="4" y="11" width="16" height="10" rx="2"></rect>
+                              <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                            </svg>
+          </Fragment>
+          Chỉ tô đè lên đúng nét vẽ
+        </GestureCard>
+        <GestureCard title={"Tỏa sáng dịu"}>
+          <Fragment slot="icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6E4EB0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                              <circle cx="12" cy="12" r="5"></circle>
+                              <line x1="12" y1="1" x2="12" y2="3"></line>
+                              <line x1="12" y1="21" x2="12" y2="23"></line>
+                              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            </svg>
+          </Fragment>
+          Phủ nhẹ Soft Brush ở mép sáng
+        </GestureCard>
+      </GestureGrid>
+    </SubBlock>
+  </Fragment>
+
+  <Fragment slot="in-class"><strong>Đổi màu nét</strong>, thêm <strong>Rim Light</strong> và hoàn thiện <strong>100% nhân vật chibi đầu tiên</strong>.</Fragment>
+  <Fragment slot="homework">Viết <strong>3 dòng ý tưởng</strong> + tìm <strong>2–3 ảnh mẫu</strong> chuẩn bị cho <strong>tranh cuối khóa</strong>.</Fragment>
+</LessonLayout>

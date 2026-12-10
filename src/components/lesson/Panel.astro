@@ -1,0 +1,110 @@
+---
+interface Props {
+  /** art = "Lý thuyết Mỹ thuật" (left), tool = "Công cụ Procreate" (right) */
+  kind: 'art' | 'tool';
+  /** Custom icon markup; defaults to the standard palette / pen icon. */
+  icon?: string;
+}
+const { kind, icon } = Astro.props;
+const title = kind === 'art' ? 'Lý thuyết Mỹ thuật' : 'Công cụ Procreate';
+---
+
+<article class:list={['panel', `panel-${kind}`]}>
+  <div class="panel-header">
+    <div class="panel-icon">
+      {icon ? <Fragment set:html={icon} /> : <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+        {kind === 'art' ? (
+          <>
+            <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" />
+            <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" />
+            <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" />
+            <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" />
+            <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z" />
+          </>
+        ) : (
+          <>
+            <path d="M12 19l7-7 3 3-7 7-3-3z" />
+            <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" />
+            <path d="M2 2l7.586 7.586" />
+            <circle cx="11" cy="11" r="2" />
+          </>
+        )}
+      </svg>}
+    </div>
+    <h2 class="panel-title">{title}</h2>
+  </div>
+  <slot />
+</article>
+
+<style is:global>
+  .panel-header {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding-bottom: 8px;
+    border-bottom: 1.5px dashed;
+  }
+
+  .panel-art .panel-header {
+    border-color: var(--accent-peach-border);
+  }
+
+  .panel-tool .panel-header {
+    border-color: var(--primary-border);
+  }
+
+  .panel-icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .panel-art .panel-icon {
+    background-color: var(--accent-peach-light);
+    color: var(--accent-peach-dark);
+  }
+
+  .panel-title {
+    font-family: var(--font-heading);
+    font-size: 14.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+  }
+
+  .panel-art .panel-title {
+    color: var(--accent-peach-dark);
+  }
+
+  .panel {
+    border-radius: var(--radius-lg);
+    padding: 14px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    background-color: #FFFFFF;
+  }
+
+  .panel-art {
+    border: 1.5px solid var(--accent-peach-border);
+    box-shadow: 0 4px 12px color-mix(in srgb, var(--accent-peach) 14%, transparent);
+  }
+
+  .panel-tool {
+    border: 1.5px solid var(--primary-border);
+    box-shadow: 0 4px 12px color-mix(in srgb, var(--primary) 12%, transparent);
+  }
+
+  .panel-tool .panel-icon {
+    background-color: var(--primary-light);
+    color: var(--primary);
+  }
+
+  .panel-tool .panel-title {
+    color: var(--primary);
+  }
+</style>

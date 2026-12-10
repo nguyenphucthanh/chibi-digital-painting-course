@@ -1,0 +1,29 @@
+<div class="brush-box">
+  {Astro.slots.has('note') && <div class="brush-note"><slot name="note" /></div>}
+  <ul class="brush-list"><slot /></ul>
+</div>
+
+<style is:global>
+  .brush-box {
+    background-color: color-mix(in srgb, var(--primary-light) 25%, #fff);
+    border: 1px solid var(--primary-border);
+    border-radius: var(--radius-md);
+    padding: 9px 11px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .brush-note {
+    font-size: 10.8px;
+    color: var(--text-muted);
+    line-height: 1.35;
+  }
+
+  .brush-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 4.5px;
+  }
+</style>

@@ -1,0 +1,164 @@
+---
+import '../styles/base.css';
+import '../styles/themes.css';
+import AppBar from '../components/AppBar.astro';
+import LessonHeader from '../components/LessonHeader.astro';
+import TaskCard from '../components/TaskCard.astro';
+import Panel from '../components/lesson/Panel.astro';
+import TodayBrush from '../components/lesson/TodayBrush.astro';
+import PageFootnote from '../components/lesson/PageFootnote.astro';
+import { getLesson, lessons } from '../data/lessons';
+
+interface Props {
+  /** Global lesson number (tiết), 1-based. Everything else comes from src/data. */
+  n: number;
+  /** Optional overrides — default to values derived from the course data. */
+  badge?: string;
+  level?: string;
+  footer?: string;
+  page?: string;
+  classTime?: string;
+  /** Brush shown in the "today's brush" badge. */
+  brush?: string;
+  brushLabel?: string;
+}
+const { n } = Astro.props;
+const l = getLesson(n);
+const badge = Astro.props.badge ?? l.courseTitle;
+const level = Astro.props.level ?? l.audience;
+const footer = Astro.props.footer ?? `${l.courseTitle} • Buổi ${l.session}: ${l.sessionTitle}`;
+const page = Astro.props.page ?? `Trang ${String(n).padStart(2, '0')}/${lessons.length}`;
+const artIcon = Astro.slots.has('art-icon') ? await Astro.slots.render('art-icon') : undefined;
+const toolIcon = Astro.slots.has('tool-icon') ? await Astro.slots.render('tool-icon') : undefined;
+---
+
+<!doctype html>
+<html lang="vi" data-session={l.session}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Giáo án Chibi Digital • Buổi {l.session} - Tiết {n}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Quicksand:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <AppBar session={l.session} n={n} />
+    <main class="a4-page" id="lesson-sheet">
+      <LessonHeader badge={badge} session={l.session} n={n} title={l.title} duration={l.duration} level={level} goal={l.goal}>
+        <slot name="visual" slot="visual" />
+      </LessonHeader>
+
+      <section class="main-grid">
+        <Panel kind="art" icon={artIcon}>
+          <slot name="art" />
+        </Panel>
+        <Panel kind="tool" icon={toolIcon}>
+          <slot name="tool" />
+          {Astro.props.brush && <TodayBrush brush={Astro.props.brush} label={Astro.props.brushLabel} />}
+        </Panel>
+      </section>
+
+      <footer class="footer-section">
+        <TaskCard kind="class" time={Astro.props.classTime}><slot name="in-class" /></TaskCard>
+        <TaskCard kind="home"><slot name="homework" /></TaskCard>
+      </footer>
+
+      <PageFootnote left={footer} right={page} />
+    </main>
+  </body>
+</html>
+
+<style is:global>
+  body {
+    font-family: var(--font-body);
+    color: var(--text-main);
+    background-color: var(--bg-screen);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px 16px 48px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .a4-page {
+    background-color: var(--paper-bg);
+    box-shadow: 0 14px 40px rgba(43, 45, 66, 0.14);
+    border-radius: 6px;
+    padding: 11mm 12mm 9mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 5.5mm;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .main-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5mm;
+    flex: 1;
+    min-height: 0;
+  }
+
+  .footer-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5mm;
+  }
+
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+
+  @media print {
+    body {
+      background: none;
+      padding: 0;
+      margin: 0;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+  }
+
+  @media print {
+    .a4-page {
+      width: 210mm;
+      height: 297mm;
+      box-shadow: none;
+      border-radius: 0;
+      margin: 0;
+      page-break-after: always;
+    }
+  }
+
+  /* Screen only: fluid, mobile-friendly layout. A4 fixed size applies in print only. */
+  @media screen {
+    body { align-items: stretch; padding: 0 12px 32px; }
+    .a4-page {
+      width: 100%;
+      max-width: 1120px;
+      height: auto;
+      margin: 0 auto;
+      overflow: visible;
+      gap: 16px;
+    }
+    .a4-page .main-grid { flex: none; }
+    .a4-page .main-grid > *, .a4-page .footer-section > * { min-width: 0; }
+    .a4-page .compare-grid { margin-top: 12px; }
+  }
+
+  @media screen and (max-width: 720px) {
+    .a4-page { padding: 16px 14px; border-radius: 12px; }
+    .a4-page .header-card { flex-direction: column-reverse; align-items: stretch; }
+    .a4-page .header-visual { align-self: center; }
+    .a4-page .main-grid,
+    .a4-page .footer-section { grid-template-columns: 1fr; }
+    .a4-page .page-footnote { flex-direction: column; align-items: flex-start; gap: 2px; }
+  }
+</style>

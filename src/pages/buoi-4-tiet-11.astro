@@ -1,0 +1,113 @@
+---
+import LessonLayout from '../layouts/LessonLayout.astro';
+import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem } from '../components/lesson';
+---
+
+<LessonLayout n={11}
+  badge="Vẽ Chibi Digital Cơ Bản • Nghệ thuật đi nét (Line Art)"
+  footer="Giáo trình Vẽ Chibi Digital Cơ Bản trên iPad & Procreate • Buổi 4: Nghệ thuật đi nét (Line Art)"
+  classTime="20 phút"
+  brush={"Technical Pen • Monoline"}
+>
+  <Fragment slot="visual">
+    <div class="header-visual" aria-label="Minh họa độ dày mỏng của nét Line Weight">
+                <svg viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="55" cy="55" r="44" fill="#FFF0F5" />
+                  <!-- 3 đường biểu diễn độ dày tăng dần -->
+                  <path d="M22 30 Q55 18 88 30" stroke="#F06292" stroke-width="1.5" stroke-linecap="round" />
+                  <path d="M20 55 Q55 41 90 55" stroke="#E0487B" stroke-width="3.4" stroke-linecap="round" />
+                  <path d="M18 80 Q55 64 92 80" stroke="#2B2D42" stroke-width="6" stroke-linecap="round" />
+                  <!-- Điểm nhấn sáng -->
+                  <circle cx="84" cy="22" r="4" fill="#FFF7DE" stroke="#F4A261" stroke-width="1.8" />
+                </svg>
+              </div>
+  </Fragment>
+
+  <Fragment slot="art">
+    <BulletList>
+                <li><strong>Nét viền bao ngoài cùng dày hơn</strong> nét chi tiết bên trong.</li>
+                <li><strong>Nhấn đậm ở các góc chữ T</strong> và vùng khuất sáng (dưới cằm, hốc nách, gấu váy).</li>
+    </BulletList>
+    
+    <VisualBox label={"Minh họa độ dày nét & Góc giao chữ T"}>
+      <ExampleRow>
+                    <img src="assets/tiet-11-spec-1.png" alt="Minh họa độ dày nét &amp; Góc giao chữ T" style="max-width: 100%; height: auto;">
+      </ExampleRow>
+      <ExampleRow>
+                    <svg viewBox="0 0 270 68" width="100%" height="62" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      
+                      <text x="20" y="15" font-family="Be Vietnam Pro, sans-serif" font-size="9" font-weight="700" fill="#5C6274">Góc chữ T chưa nhấn</text>
+                      <line x1="22" y1="30" x2="104" y2="30" stroke="#2B2D42" stroke-width="2" stroke-linecap="round"></line>
+                      <line x1="63" y1="30" x2="63" y2="58" stroke="#2B2D42" stroke-width="2" stroke-linecap="round"></line>
+        
+                      
+                      <path d="M122 42 H146 M140 36 L146 42 L140 48" stroke="#F06292" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+        
+                      
+                      <text x="166" y="15" font-family="Be Vietnam Pro, sans-serif" font-size="9" font-weight="700" fill="#2A9D8F">Nhấn đậm góc chữ T</text>
+                      <line x1="166" y1="30" x2="248" y2="30" stroke="#2B2D42" stroke-width="2.6" stroke-linecap="round"></line>
+                      <line x1="207" y1="30" x2="207" y2="58" stroke="#2B2D42" stroke-width="2.2" stroke-linecap="round"></line>
+                      
+                      <path d="M199 30 Q207 30 207 39 L207 30 Z" fill="#2B2D42"></path>
+                      <path d="M215 30 Q207 30 207 39 L207 30 Z" fill="#2B2D42"></path>
+                      
+                      <circle cx="207" cy="33" r="10" stroke="#F06292" stroke-width="1.5" stroke-dasharray="3 2"></circle>
+                    </svg>
+      </ExampleRow>
+      <Fragment slot="caption">Viền ngoài dày tách khối — Nét trong mảnh giữ sự thanh thoát</Fragment>
+    </VisualBox>
+    
+    <CompareGrid>
+      <CompareCard kind="do">
+        <svg viewBox="0 0 90 48" width="84" height="44" fill="none">
+                      <circle cx="45" cy="24" r="16" fill="#FFFFFF" stroke="#2A9D8F" stroke-width="3.2"></circle>
+                      <path d="M36 22 Q45 16 54 22" stroke="#2A9D8F" stroke-width="1.2" stroke-linecap="round"></path>
+                      <path d="M36 37 A16 16 0 0 0 58 33" stroke="#2A9D8F" stroke-width="4.4" stroke-linecap="round"></path>
+                    </svg>
+        <Fragment slot="desc"><strong>Nhấn đậm có chủ đích</strong> ở viền ngoài, dưới cằm, góc giao.</Fragment>
+      </CompareCard>
+      <CompareCard kind="dont">
+        <svg viewBox="0 0 90 48" width="84" height="44" fill="none">
+                      <circle cx="45" cy="24" r="16" fill="#FFFFFF" stroke="#E76F51" stroke-width="1.5"></circle>
+                      <path d="M36 22 Q45 16 54 22" stroke="#E76F51" stroke-width="3.2" stroke-linecap="round"></path>
+                      <circle cx="41" cy="26" r="2.2" fill="#E76F51"></circle>
+                      <circle cx="49" cy="26" r="2.2" fill="#E76F51"></circle>
+                    </svg>
+        <Fragment slot="desc"><strong>Tất cả nét đều bằng nhau</strong> hoặc nét trong dày hơn viền ngoài.</Fragment>
+      </CompareCard>
+    </CompareGrid>
+  </Fragment>
+
+  <Fragment slot="tool">
+    <SubBlock title={"1. Cách 1: Dùng lực nhấn Apple Pencil"}>
+      <CanvasPill>            Chọn cọ <span class="kbd">Technical Pen</span> — điều chỉnh lực tay trực tiếp: <strong>nhấn nhẹ = nét mảnh</strong>, <strong>nhấn mạnh = nét dày</strong>.</CanvasPill>
+      <div class="brush-box">
+                  <svg viewBox="0 0 260 56" width="100%" height="52" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="2" y="2" width="256" height="52" rx="8" fill="#FFFFFF" stroke="#F8BBD0" stroke-width="1.2"></rect>
+                    
+                    <path d="M20 30 C75 29, 110 22, 132 22 C154 22, 185 29, 240 30 C185 31, 154 38, 132 38 C110 38, 75 31, 20 30 Z" fill="#F06292"></path>
+                    <text x="16" y="16" font-family="Be Vietnam Pro, sans-serif" font-size="8.8" fill="#5C6274">Nhẹ tay</text>
+                    <text x="108" y="15" font-family="Be Vietnam Pro, sans-serif" font-size="9" font-weight="700" fill="#E0487B">Nhấn mạnh</text>
+                    <text x="206" y="16" font-family="Be Vietnam Pro, sans-serif" font-size="8.8" fill="#5C6274">Nhấc nhẹ</text>
+                    <text x="72" y="48" font-family="Be Vietnam Pro, sans-serif" font-size="8.5" fill="#5C6274">Tạo nét thanh – đậm tự nhiên trong 1 lần kéo</text>
+                  </svg>
+                </div>
+    </SubBlock>
+    
+    <SubBlock title={"2. Cách 2: Tô đè thủ công với Monoline"}>
+      <CanvasPill>            Nếu không dùng Apple Pencil, dùng cọ <span class="kbd">Monoline</span> đi khung đều trước, rồi <strong>tô đè thêm</strong> vào các góc giao chữ T và vùng khuất sáng.</CanvasPill>
+    </SubBlock>
+    
+    <SubBlock title={"3. Bản đồ nhấn đậm cho nhân vật Chibi"}>
+      <BrushBox>
+        <BrushItem name={"Viền ngoài (Silhouette)"}>Dày nhất (100%)</BrushItem>
+        <BrushItem name={"Góc chữ T &amp; Dưới cằm"}>Nhấn đậm thêm</BrushItem>
+        <BrushItem name={"Hốc nách, gấu váy"}>Đậm ở vùng khuất sáng</BrushItem>
+        <BrushItem name={"Nếp áo, lọn tóc trong"}>Mảnh nhất (50–60%)</BrushItem>
+      </BrushBox>
+    </SubBlock>
+  </Fragment>
+
+  <Fragment slot="in-class">Đi nét (<strong>Line Art</strong>) hoàn chỉnh <strong>phần đầu và mái tóc</strong> cho nhân vật Buổi 3.</Fragment>
+  <Fragment slot="homework">Đi nét nốt <strong>phần thân, trang phục và phụ kiện</strong> của nhân vật đó.</Fragment>
+</LessonLayout>

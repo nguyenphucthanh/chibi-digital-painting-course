@@ -1,0 +1,101 @@
+---
+interface Props {
+  kind: 'class' | 'home';
+  /** Overrides the default badge text (e.g. "20 phút"). */
+  time?: string;
+}
+const { kind, time } = Astro.props;
+const meta = {
+  class: { title: 'Thực hành tại lớp', time: 'Tại lớp' },
+  home: { title: 'Bài tập về nhà', time: 'Tự luyện' },
+}[kind];
+---
+
+<div class:list={['task-card', `task-${kind}`]}>
+  <div class="task-header">
+    <div class="task-title">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        {kind === 'class' ? (
+          <>
+            <path d="M12 20h9" />
+            <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
+          </>
+        ) : (
+          <>
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+            <polyline points="9 22 9 12 15 12 15 22" />
+          </>
+        )}
+      </svg>
+      {meta.title}
+    </div>
+    <span class="task-time">{time ?? meta.time}</span>
+  </div>
+  <p class="task-desc"><slot /></p>
+</div>
+
+<style is:global>
+  .task-card {
+    border-radius: var(--radius-lg);
+    padding: 12px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .task-class {
+    background-color: var(--accent-green-light);
+    border: 1.5px solid var(--accent-green-border);
+  }
+
+  .task-home {
+    background-color: var(--accent-cream);
+    border: 1.5px solid var(--accent-cream-border);
+  }
+
+  .task-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .task-title {
+    font-family: var(--font-heading);
+    font-size: 13.5px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .task-class .task-title {
+    color: var(--accent-green);
+  }
+
+  .task-home .task-title {
+    color: var(--accent-cream-dark);
+  }
+
+  .task-time {
+    font-size: 10.5px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background-color: #FFFFFF;
+  }
+
+  .task-class .task-time {
+    color: var(--accent-green);
+  }
+
+  .task-home .task-time {
+    color: var(--accent-cream-dark);
+  }
+
+  .task-desc {
+    font-size: 11.5px;
+    line-height: 1.48;
+    color: var(--text-main);
+  }
+</style>

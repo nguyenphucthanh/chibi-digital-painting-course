@@ -1,0 +1,116 @@
+---
+import LessonLayout from '../layouts/LessonLayout.astro';
+import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem } from '../components/lesson';
+---
+
+<LessonLayout n={6}
+  footer="Giáo trình Chibi Digital Procreate (Cơ bản 12+) • Buổi 2: Giải phẫu Chibi (2.5–3 đầu) & Gương mặt"
+  classTime="20 phút"
+  brush={"6B Pencil"}
+>
+  <Fragment slot="visual">
+    <div class="header-visual" aria-label="Minh họa 3 khối tóc Chibi">
+                <svg viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Tóc sau -->
+                  <path d="M22 50 C18 76 24 94 38 96 H72 C86 94 92 76 88 50 C86 24 72 14 55 14 C38 14 24 24 22 50 Z" fill="#B2DFDB" stroke="#2B2D42" stroke-width="2" />
+                  <!-- Khuôn mặt -->
+                  <circle cx="55" cy="59" r="26" fill="#FFF3E8" stroke="#2B2D42" stroke-width="2" />
+                  <!-- Tóc hai bên -->
+                  <path d="M28 45 C24 62 27 78 35 84 C32 72 34 58 36 48 Z" fill="#80CBC4" stroke="#2B2D42" stroke-width="1.8" stroke-linejoin="round" />
+                  <path d="M82 45 C86 62 83 78 75 84 C78 72 76 58 74 48 Z" fill="#80CBC4" stroke="#2B2D42" stroke-width="1.8" stroke-linejoin="round" />
+                  <!-- Tóc mái -->
+                  <path d="M28 48 C30 24 44 17 55 17 C66 17 80 24 82 48 L72 56 L66 44 L55 58 L46 44 L38 56 Z" fill="#4DB6AC" stroke="#2B2D42" stroke-width="2" stroke-linejoin="round" />
+                  <!-- Điểm xoáy tóc -->
+                  <circle cx="55" cy="22" r="3.2" fill="#FFF7DE" stroke="#D97736" stroke-width="1.8" />
+                  <!-- Mắt & miệng nhỏ -->
+                  <circle cx="46" cy="65" r="2.2" fill="#2B2D42" />
+                  <circle cx="64" cy="65" r="2.2" fill="#2B2D42" />
+                  <path d="M52 72 Q55 75 58 72" stroke="#2B2D42" stroke-width="1.6" stroke-linecap="round" />
+                </svg>
+              </div>
+  </Fragment>
+
+  <Fragment slot="art">
+    <BulletList>
+                <li><strong>Chia tóc thành 3 khối rõ ràng:</strong> Tóc mái – Tóc hai bên – Tóc sau.</li>
+                <li><strong>Tóc luôn có độ phồng</strong> cách hộp sọ một khoảng nhỏ.</li>
+                <li><strong>Xác định 1 điểm mọc tóc (xoáy tóc)</strong> làm gốc cho mọi lọn tóc.</li>
+    </BulletList>
+    
+    <VisualBox label={"Cấu tạo 3 mảng khối & Độ phồng tóc"}>
+      <ExampleRow>
+                    <img src="assets/tiet-6-spec-1.png" alt="Cấu tạo 3 mảng khối &amp; Độ phồng tóc" style="max-width: 100%; height: auto;">
+      </ExampleRow>
+      <Fragment slot="caption">Đường nét đứt là hộp sọ — luôn vẽ khối tóc phồng rộng hơn hộp sọ</Fragment>
+    </VisualBox>
+    
+    <CompareGrid>
+      <CompareCard kind="do" tag={"NÊN LÀM (3 khối mượt)"}>
+        <svg viewBox="0 0 96 70" width="90" height="66" fill="none">
+                      <path d="M22 34 C19 52 24 62 34 64 H62 C72 62 77 52 74 34 C72 16 61 9 48 9 C35 9 24 16 22 34 Z" fill="#B2DFDB" stroke="#2A9D8F" stroke-width="1.8"></path>
+                      <circle cx="48" cy="40" r="19" fill="#FFFFFF" stroke="#2A9D8F" stroke-width="1.8"></circle>
+                      <path d="M28 33 C30 16 39 11 48 11 C57 11 66 16 68 33 L60 39 L55 30 L48 41 L41 30 L36 39 Z" fill="#4DB6AC" stroke="#2A9D8F" stroke-width="1.8" stroke-linejoin="round"></path>
+                      <circle cx="42" cy="45" r="1.7" fill="#2B2D42"></circle>
+                      <circle cx="54" cy="45" r="1.7" fill="#2B2D42"></circle>
+                      <path d="M46 50 Q48 52 50 50" stroke="#2B2D42" stroke-width="1.5" stroke-linecap="round"></path>
+                    </svg>
+        <Fragment slot="desc"><strong>Gom thành 3 mảng khối</strong> mượt mà, bồng bềnh, dễ tô màu.</Fragment>
+      </CompareCard>
+      <CompareCard kind="dont" tag={"TRÁNH (Sợi rối)"}>
+        <svg viewBox="0 0 96 70" width="90" height="66" fill="none">
+                      <circle cx="48" cy="40" r="19" fill="#FFFFFF" stroke="#E76F51" stroke-width="1.6"></circle>
+                      
+                      <path d="M30 34 C24 22 36 12 48 12 C62 12 72 22 66 34" stroke="#E76F51" stroke-width="1.4"></path>
+                      <path d="M27 38 C22 25 32 15 44 13 M34 15 L26 42 M40 13 L35 38 M45 12 L42 40 M50 12 L49 38 M55 13 L56 41 M60 15 L64 40 M66 19 L72 44 M32 22 L46 37 M64 22 L50 37 M28 30 L39 36 M68 30 L57 36" stroke="#E76F51" stroke-width="1.4" stroke-linecap="round"></path>
+                      <circle cx="42" cy="45" r="1.7" fill="#E76F51"></circle>
+                      <circle cx="54" cy="45" r="1.7" fill="#E76F51"></circle>
+                    </svg>
+        <Fragment slot="desc"><strong>Vẽ từng sợi rối rắm</strong> làm mất khối và rất khó đi nét.</Fragment>
+      </CompareCard>
+    </CompareGrid>
+  </Fragment>
+
+  <Fragment slot="tool">
+    <SubBlock title={"1. Gom nhóm nhiều Layer (Layer Group)"}>
+      <CanvasPill>            <strong>Vuốt phải</strong> để chọn nhiều Layer cùng lúc → bấm <span class="kbd">Group</span> để gom nhóm gọn gàng.</CanvasPill>
+    </SubBlock>
+    
+    <SubBlock title={"2. Đặt tên nhóm khoa học"}>
+      <CanvasPill>            Đặt tên 2 nhóm rõ ràng: Group <span class="kbd">Mặt</span> và Group <span class="kbd">Tóc</span>.</CanvasPill>
+    </SubBlock>
+    
+    <SubBlock title={"3. Hai thao tác cần nhớ"}>
+      <GestureGrid>
+        <GestureCard title={"Vuốt phải (Swipe)"}>
+          <Fragment slot="icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B8A80" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                              <line x1="5" y1="12" x2="19" y2="12"></line>
+                              <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+          </Fragment>
+          Chọn nhiều Layer liên tiếp
+        </GestureCard>
+        <GestureCard title={"Bấm Group"}>
+          <Fragment slot="icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B8A80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                              <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+                            </svg>
+          </Fragment>
+          Gom gọn &amp; bật/tắt cả kiểu tóc
+        </GestureCard>
+      </GestureGrid>
+    </SubBlock>
+    
+    <SubBlock title={"4. Sơ đồ cây Layer mẫu (Mặt &amp; Tóc)"}>
+      <BrushBox>
+        <Fragment slot="note">              Tách riêng Group giúp bạn thử nhiều kiểu tóc trên cùng 1 gương mặt siêu nhanh:</Fragment>
+        <BrushItem name={"▸ Group 'Tóc'"}>Tóc mái • Tóc hai bên • Tóc sau</BrushItem>
+        <BrushItem name={"▸ Group 'Mặt'"}>Ngũ quan • Khung đầu tròn</BrushItem>
+        <BrushItem name={"Mẹo ẩn/hiện"}>Tích ô vuông cạnh Group để đổi kiểu tóc</BrushItem>
+      </BrushBox>
+    </SubBlock>
+  </Fragment>
+
+  <Fragment slot="in-class">Thiết kế <strong>3 kiểu tóc</strong> (ngắn, dài, búi hoặc đội khăn lúp) gắn lên khung mặt sẵn có.</Fragment>
+  <Fragment slot="homework">Vẽ <strong>2 nhân vật chibi</strong> (từ ngực trở lên) khác nhau về <strong>kiểu tóc và biểu cảm</strong>.</Fragment>
+</LessonLayout>

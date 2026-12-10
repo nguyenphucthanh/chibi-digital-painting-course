@@ -1,0 +1,136 @@
+---
+import LessonLayout from '../layouts/LessonLayout.astro';
+import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem } from '../components/lesson';
+---
+
+<LessonLayout n={24}
+  footer="Giáo trình Chibi Digital Procreate (Cơ bản 12+) • Buổi 8: Hoàn thiện Background–Foreground & Xuất bản"
+  brush={"Monoline (Ký tên tác giả)"}
+>
+  <Fragment slot="visual">
+    <div class="header-visual" aria-label="Minh họa tác phẩm hoàn thiện và xuất bản">
+                <svg viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Khung tranh -->
+                  <rect x="14" y="16" width="76" height="78" rx="10" fill="#EFF8EF" stroke="#3D8B40" stroke-width="2.4" />
+                  <rect x="22" y="24" width="60" height="44" rx="6" fill="#FFFFFF" stroke="#B9E1BB" stroke-width="1.6" />
+                  <!-- Hình chibi mini trong khung -->
+                  <circle cx="52" cy="44" r="11" fill="#FFF0E3" stroke="#2B2D42" stroke-width="1.8" />
+                  <circle cx="48.5" cy="44" r="1.4" fill="#2B2D42" />
+                  <circle cx="55.5" cy="44" r="1.4" fill="#2B2D42" />
+                  <path d="M50 47.5 Q52 49.5 54 47.5" stroke="#2B2D42" stroke-width="1.4" stroke-linecap="round" />
+                  <!-- Đường chữ ký nhỏ ở góc dưới -->
+                  <path d="M52 80 Q57 74 61 80 T71 78 T79 80" stroke="#3D8B40" stroke-width="2" stroke-linecap="round" />
+                  <!-- Huy hiệu hoàn thành -->
+                  <circle cx="88" cy="24" r="12" fill="#81C784" stroke="#FFFFFF" stroke-width="2.2" />
+                  <polyline points="83 24 86.5 27.5 93 20.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                  <!-- Ngôi sao nhỏ -->
+                  <path d="M18 88 L20 92 L24 94 L20 96 L18 100 L16 96 L12 94 L16 92 Z" fill="#F4A261" />
+                </svg>
+              </div>
+  </Fragment>
+
+  <Fragment slot="art">
+    <BulletList>
+                <li><strong>Đặt chữ ký nhỏ gọn ở góc dưới,</strong> màu hài hòa với nền, không đè lên nhân vật.</li>
+                <li><strong>Tự nhận xét tác phẩm theo 3 tiêu chí:</strong> Bố cục – Màu sắc – Ánh sáng.</li>
+    </BulletList>
+    
+    <VisualBox label={"Bộ 3 định dạng xuất bản tác phẩm"}>
+      <ExampleRow>
+                    <svg viewBox="0 0 276 124" width="100%" height="120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      
+                      <g transform="translate(6, 8)">
+                        <rect x="0" y="0" width="80" height="106" rx="11" fill="#F2FAF2" stroke="#B9E1BB" stroke-width="1.5"></rect>
+                        
+                        <path d="M22 14 H48 L58 24 V60 C58 62.2 56.2 64 54 64 H22 C19.8 64 18 62.2 18 60 V18 C18 15.8 19.8 14 22 14 Z" fill="#FFFFFF" stroke="#3D8B40" stroke-width="2" stroke-linejoin="round"></path>
+                        <path d="M48 14 V24 H58" stroke="#3D8B40" stroke-width="2" stroke-linejoin="round"></path>
+                        
+                        <rect x="26" y="32" width="7" height="7" fill="#D4ECD6"></rect>
+                        <rect x="33" y="39" width="7" height="7" fill="#D4ECD6"></rect>
+                        <rect x="40" y="32" width="7" height="7" fill="#D4ECD6"></rect>
+                        <rect x="26" y="39" width="7" height="7" fill="#EFF8EF"></rect>
+                        <rect x="33" y="32" width="7" height="7" fill="#EFF8EF"></rect>
+                        <rect x="40" y="39" width="7" height="7" fill="#EFF8EF"></rect>
+                        
+                        <rect x="17" y="72" width="46" height="17" rx="8.5" fill="#3D8B40"></rect>
+                        <text x="40" y="83.5" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">PNG</text>
+                        <text x="40" y="100" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="7.6" fill="#5C6274">Nét cao / Sticker</text>
+                      </g>
+        
+                      
+                      <g transform="translate(98, 8)">
+                        <rect x="0" y="0" width="80" height="106" rx="11" fill="#F2FAF2" stroke="#B9E1BB" stroke-width="1.5"></rect>
+                        
+                        <path d="M22 14 H48 L58 24 V60 C58 62.2 56.2 64 54 64 H22 C19.8 64 18 62.2 18 60 V18 C18 15.8 19.8 14 22 14 Z" fill="#FFFFFF" stroke="#2E8B57" stroke-width="2" stroke-linejoin="round"></path>
+                        <path d="M48 14 V24 H58" stroke="#2E8B57" stroke-width="2" stroke-linejoin="round"></path>
+                        
+                        <circle cx="31" cy="34" r="4" fill="#FFE082"></circle>
+                        <path d="M23 54 L33 42 L41 50 L46 45 L53 54 Z" fill="#81C784"></path>
+                        
+                        <rect x="17" y="72" width="46" height="17" rx="8.5" fill="#2E8B57"></rect>
+                        <text x="40" y="83.5" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">JPEG</text>
+                        <text x="40" y="100" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="7.6" fill="#5C6274">Gọn nhẹ, dễ gửi</text>
+                      </g>
+        
+                      
+                      <g transform="translate(190, 8)">
+                        <rect x="0" y="0" width="80" height="106" rx="11" fill="#FFF8E6" stroke="#F5DF9D" stroke-width="1.5"></rect>
+                        
+                        <rect x="15" y="18" width="50" height="42" rx="9" fill="#FFFFFF" stroke="#D98A1A" stroke-width="2"></rect>
+                        <circle cx="40" cy="39" r="12" fill="#81C784"></circle>
+                        <polygon points="37,33 47,39 37,45" fill="#FFFFFF"></polygon>
+                        
+                        <rect x="11" y="72" width="58" height="17" rx="8.5" fill="#D98A1A"></rect>
+                        <text x="40" y="83.5" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="9.2" font-weight="700" fill="#FFFFFF">VIDEO 30s</text>
+                        <text x="40" y="100" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="7.6" fill="#5C6274">Time-lapse</text>
+                      </g>
+                    </svg>
+      </ExampleRow>
+      <Fragment slot="caption">PNG cho ảnh sắc nét/tách nền • JPEG để chia sẻ nhanh • Video 30s đăng mạng xã hội</Fragment>
+    </VisualBox>
+    
+    <CompareGrid>
+      <CompareCard kind="do">
+        <svg viewBox="0 0 94 54" width="88" height="50" fill="none">
+                      <rect x="4" y="4" width="86" height="46" rx="7" fill="#EFF8EF" stroke="#B9E1BB" stroke-width="1.4"></rect>
+                      <circle cx="44" cy="25" r="11" fill="#FFF0E3" stroke="#2B2D42" stroke-width="1.8"></circle>
+                      
+                      <path d="M62 43 Q66 39 70 43 T79 42 T84 43" stroke="#3D8B40" stroke-width="1.8" stroke-linecap="round"></path>
+                    </svg>
+        <Fragment slot="desc"><strong>Chữ ký nhỏ ở góc dưới,</strong> màu dịu hài hòa với nền.</Fragment>
+      </CompareCard>
+      <CompareCard kind="dont">
+        <svg viewBox="0 0 94 54" width="88" height="50" fill="none">
+                      <rect x="4" y="4" width="86" height="46" rx="7" fill="#FFF3EE" stroke="#F6C5B8" stroke-width="1.4"></rect>
+                      <circle cx="47" cy="26" r="11" fill="#FFF0E3" stroke="#2B2D42" stroke-width="1.8"></circle>
+                      
+                      <path d="M18 32 Q32 14 48 32 T76 24" stroke="#E76F51" stroke-width="3.2" stroke-linecap="round"></path>
+                    </svg>
+        <Fragment slot="desc"><strong>Chữ ký quá to, chói</strong> hoặc đặt đè lên nhân vật.</Fragment>
+      </CompareCard>
+    </CompareGrid>
+  </Fragment>
+
+  <Fragment slot="tool">
+    <SubBlock title={"1. Xuất file ảnh chất lượng cao"}>
+      <CanvasPill>            <span class="kbd">Actions</span> → <span class="kbd">Share</span> → chọn <strong>PNG</strong> (chất lượng cao / tắt Background để làm Sticker) hoặc <strong>JPEG</strong>.</CanvasPill>
+    </SubBlock>
+    
+    <SubBlock title={"2. Xuất video quá trình vẽ (Time-lapse)"}>
+      <CanvasPill>            <span class="kbd">Actions</span> → <span class="kbd">Video</span> → chọn <strong>Export Time-lapse video (30 seconds)</strong> để đăng mạng xã hội.</CanvasPill>
+    </SubBlock>
+    
+    <SubBlock title={"3. Tự nhận xét &amp; Ôn tập quy trình 6 bước"}>
+      <BrushBox>
+        <Fragment slot="note">              Kiểm tra 3 tiêu chí <strong>Bố cục – Màu sắc – Ánh sáng</strong> và ghi nhớ lộ trình vẽ Chibi chuẩn:</Fragment>
+        <BrushItem name={"Bước 1–2"}>Phác khung tỷ lệ → Dáng &amp; Trang phục</BrushItem>
+        <BrushItem name={"Bước 3–4"}>Đi nét (Line Art) → Tô phẳng (Flat Color)</BrushItem>
+        <BrushItem name={"Bước 5"}>Cel Shading, Highlight &amp; Đổi màu nét</BrushItem>
+        <BrushItem name={"Bước 6"}>Hậu cảnh, Tiền cảnh, Ký tên &amp; Xuất bản</BrushItem>
+      </BrushBox>
+    </SubBlock>
+  </Fragment>
+
+  <Fragment slot="in-class"><strong>Ký tên, xuất ảnh + video Time-lapse;</strong> chia sẻ tác phẩm và nhận góp ý tích cực từ cả lớp.</Fragment>
+  <Fragment slot="homework"><strong>Đăng tải tác phẩm đầu tay</strong> và tiếp tục luyện tập <strong>quy trình 6 bước</strong> đã học.</Fragment>
+</LessonLayout>

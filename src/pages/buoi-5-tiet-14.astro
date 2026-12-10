@@ -1,0 +1,127 @@
+---
+import LessonLayout from '../layouts/LessonLayout.astro';
+import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem } from '../components/lesson';
+---
+
+<LessonLayout n={14}
+  badge="Vẽ Chibi Digital Cơ Bản • iPad & Procreate"
+  footer="Giáo trình Vẽ Chibi Digital Cơ Bản • Buổi 5: Phối màu & Tô màu phẳng (Flat Color)"
+  classTime="20 phút"
+  brush={"Studio Pen"}
+>
+  <Fragment slot="visual">
+    <div class="header-visual" aria-label="Minh họa Layer màu và ColorDrop">
+                <svg viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Layer dưới: Áo -->
+                  <path d="M55 64 L92 78 L55 92 L18 78 Z" fill="#EBF5FA" stroke="#3B82A6" stroke-width="2.2" stroke-linejoin="round" />
+                  <!-- Layer giữa: Tóc -->
+                  <path d="M55 48 L92 62 L55 76 L18 62 Z" fill="#FFF3DC" stroke="#FFB74D" stroke-width="2.2" stroke-linejoin="round" />
+                  <!-- Layer trên cùng: Line Art Reference -->
+                  <path d="M55 32 L92 46 L55 60 L18 46 Z" fill="#FFFFFF" stroke="#2B2D42" stroke-width="2.4" stroke-linejoin="round" />
+                  <!-- Giọt màu ColorDrop -->
+                  <path d="M55 10 C55 10 64 21 64 26 C64 31 60 35 55 35 C50 35 46 31 46 26 C46 21 55 10 55 10 Z" fill="#FFB74D" stroke="#C97010" stroke-width="2" />
+                  <!-- Nhãn nhỏ REF -->
+                  <rect x="68" y="14" width="28" height="14" rx="7" fill="#C97010" />
+                  <text x="82" y="24" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="8.5" font-weight="700" fill="#FFFFFF">REF</text>
+                </svg>
+              </div>
+  </Fragment>
+
+  <Fragment slot="art">
+    <BulletList>
+                <li><strong>Tách Layer màu theo từng vùng riêng biệt:</strong> Da, Tóc, Mắt, Áo, Quần/Váy, Phụ kiện.</li>
+                <li><strong>Phóng to kiểm tra các góc nhọn</strong> để không bị sót khe trắng.</li>
+    </BulletList>
+    
+    <VisualBox label={"Sơ đồ cây Layer tô màu phẳng chuẩn"}>
+      <ExampleRow>
+                    <svg viewBox="0 0 270 164" width="100%" height="154" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      
+                      <rect x="8" y="6" width="254" height="27" rx="7" fill="#FFF3DC" stroke="#C97010" stroke-width="2"></rect>
+                      <rect x="16" y="12" width="15" height="15" rx="3" fill="#FFFFFF" stroke="#2B2D42" stroke-width="1.5"></rect>
+                      <path d="M19 22 Q23 14 28 21" stroke="#2B2D42" stroke-width="1.6" stroke-linecap="round"></path>
+                      <text x="39" y="23" font-family="Quicksand, sans-serif" font-size="11.5" font-weight="700" fill="#2B2D42">Line Art</text>
+                      <rect x="176" y="11" width="78" height="17" rx="8.5" fill="#C97010"></rect>
+                      <text x="215" y="23" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Reference</text>
+        
+                      
+                      <path d="M23 36 V148" stroke="#FFD9A0" stroke-width="2" stroke-dasharray="3 2"></path>
+        
+                      
+                      <rect x="34" y="40" width="228" height="21" rx="6" fill="#FFFFFF" stroke="#FFE0B2" stroke-width="1.5"></rect>
+                      <circle cx="48" cy="50.5" r="5.5" fill="#F4A261"></circle>
+                      <text x="61" y="54" font-family="Be Vietnam Pro, sans-serif" font-size="10.5" font-weight="600" fill="#2B2D42">Phụ kiện</text>
+                      <text x="252" y="54" text-anchor="end" font-family="Be Vietnam Pro, sans-serif" font-size="9.5" fill="#8D94A5">Nơ, kính, cánh...</text>
+        
+                      
+                      <rect x="34" y="65" width="228" height="21" rx="6" fill="#FFFFFF" stroke="#FFE0B2" stroke-width="1.5"></rect>
+                      <circle cx="48" cy="75.5" r="5.5" fill="#8ECAE6"></circle>
+                      <text x="61" y="79" font-family="Be Vietnam Pro, sans-serif" font-size="10.5" font-weight="600" fill="#2B2D42">Áo / Quần / Váy</text>
+                      <text x="252" y="79" text-anchor="end" font-family="Be Vietnam Pro, sans-serif" font-size="9.5" fill="#8D94A5">Trang phục</text>
+        
+                      
+                      <rect x="34" y="90" width="228" height="21" rx="6" fill="#FFFFFF" stroke="#FFE0B2" stroke-width="1.5"></rect>
+                      <circle cx="48" cy="100.5" r="5.5" fill="#FFB74D"></circle>
+                      <text x="61" y="104" font-family="Be Vietnam Pro, sans-serif" font-size="10.5" font-weight="600" fill="#2B2D42">Tóc</text>
+                      <text x="252" y="104" text-anchor="end" font-family="Be Vietnam Pro, sans-serif" font-size="9.5" fill="#8D94A5">Khối mái &amp; tóc sau</text>
+        
+                      
+                      <rect x="34" y="115" width="228" height="21" rx="6" fill="#FFFFFF" stroke="#FFE0B2" stroke-width="1.5"></rect>
+                      <circle cx="48" cy="125.5" r="5.5" fill="#2A9D8F"></circle>
+                      <text x="61" y="129" font-family="Be Vietnam Pro, sans-serif" font-size="10.5" font-weight="600" fill="#2B2D42">Mắt</text>
+                      <text x="252" y="129" text-anchor="end" font-family="Be Vietnam Pro, sans-serif" font-size="9.5" fill="#8D94A5">Tròng trắng &amp; màu mắt</text>
+        
+                      
+                      <rect x="34" y="140" width="228" height="21" rx="6" fill="#FFFFFF" stroke="#FFE0B2" stroke-width="1.5"></rect>
+                      <circle cx="48" cy="150.5" r="5.5" fill="#FFD6BA" stroke="#E0A88A" stroke-width="1"></circle>
+                      <text x="61" y="154" font-family="Be Vietnam Pro, sans-serif" font-size="10.5" font-weight="600" fill="#2B2D42">Da</text>
+                      <text x="252" y="154" text-anchor="end" font-family="Be Vietnam Pro, sans-serif" font-size="9.5" fill="#8D94A5">Mặt, cổ, tay, chân</text>
+                    </svg>
+      </ExampleRow>
+      <Fragment slot="caption">Line Art (Reference) luôn nằm trên cùng • Mỗi vùng màu 1 Layer riêng bên dưới.</Fragment>
+    </VisualBox>
+    
+    <CompareGrid>
+      <CompareCard kind="do">
+        <svg viewBox="0 0 90 44" width="84" height="40" fill="none">
+                      <path d="M16 36 L45 8 L74 36 Z" fill="#FFB74D" stroke="#2B2D42" stroke-width="2.2" stroke-linejoin="round"></path>
+                    </svg>
+        <Fragment slot="desc"><strong>Tô kín sát góc nhọn</strong>, không còn vệt trắng viền trong.</Fragment>
+      </CompareCard>
+      <CompareCard kind="dont">
+        <svg viewBox="0 0 90 44" width="84" height="40" fill="none">
+                      <path d="M22 34 L45 14 L68 34 Z" fill="#FFB74D"></path>
+                      <path d="M16 36 L45 8 L74 36 Z" fill="none" stroke="#2B2D42" stroke-width="2.2" stroke-linejoin="round"></path>
+                      <circle cx="45" cy="11" r="4" stroke="#E76F51" stroke-width="1.5" stroke-dasharray="2 1.5"></circle>
+                    </svg>
+        <Fragment slot="desc"><strong>Sót khe trắng ở góc nhọn</strong> do không phóng to kiểm tra.</Fragment>
+      </CompareCard>
+    </CompareGrid>
+  </Fragment>
+
+  <Fragment slot="tool">
+    <SubBlock title={"1. Gắn Reference cho Layer Line Art"}>
+      <CanvasPill>            Chạm vào Layer <span class="kbd">Line Art</span> → chọn <span class="kbd">Reference</span> để Procreate nhận diện đường viền khi đổ màu ở các lớp bên dưới.</CanvasPill>
+    </SubBlock>
+    
+    <SubBlock title={"2. Đổ màu tự động (ColorDrop)"}>
+      <CanvasPill>            Tạo các Layer mới <strong>bên dưới Line Art</strong> rồi dùng <strong>ColorDrop</strong> (kéo thả chấm màu góc phải) để đổ màu tự động theo viền nét.</CanvasPill>
+    </SubBlock>
+    
+    <SubBlock title={"3. Dặm kín các góc nhọn bị hở"}>
+      <CanvasPill>            Phóng to (chụm mở 2 ngón) và dùng cọ <strong>Studio Pen</strong> dặm lại các góc nhọn bị hở như đuôi tóc, kẽ áo hoặc góc mắt.</CanvasPill>
+    </SubBlock>
+    
+    <SubBlock title={"4. Quy trình 3 bước không lem nét"}>
+      <BrushBox>
+        <Fragment slot="note">              Thực hiện đúng thứ tự giúp bước đổ bóng Cel Shading ở Buổi 6 siêu nhanh:</Fragment>
+        <BrushItem name={"Bước A • Reference"}>Bật duy nhất trên Layer Line Art</BrushItem>
+        <BrushItem name={"Bước B • ColorDrop"}>Đổ màu vào đúng Layer từng vùng</BrushItem>
+        <BrushItem name={"Bước C • Studio Pen"}>Dặm kín khe trắng &amp; tắt Reference</BrushItem>
+      </BrushBox>
+    </SubBlock>
+  </Fragment>
+
+  <Fragment slot="in-class">Tô màu phẳng hoàn chỉnh <strong>toàn bộ nhân vật Buổi 4</strong> (tách đúng từng Layer).</Fragment>
+  <Fragment slot="homework">Tô màu phẳng cho <strong>nhân vật bán thân đã đi nét ở Tiết 12</strong>.</Fragment>
+</LessonLayout>

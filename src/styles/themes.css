@@ -1,0 +1,143 @@
+/* Per-session colour schema. Layout sets <html data-session="N">. */
+:root[data-session="1"] {
+  --accent: #FF8A65;
+  --primary: #3B82A6;
+  --primary-light: #EBF5FA;
+  --primary-border: #BDE0EE;
+  --accent-peach: var(--accent);
+  --accent-peach-dark: #D85C37;
+  --accent-peach-light: #FFF3EE;
+  --accent-peach-border: #FFCAB8;
+  --accent-green: #2A9D8F;
+  --accent-green-light: #E8F7F5;
+  --accent-green-border: #B5E4DD;
+}
+
+:root[data-session="2"] {
+  --accent: #4DB6AC;
+  --primary: #2B8A80;
+  --primary-light: #E9F7F6;
+  --primary-border: #B2DFDB;
+  --accent-peach: #F4A261;
+  --accent-peach-dark: #D97736;
+  --accent-peach-light: #FFF3E8;
+  --accent-peach-border: #FAD4B4;
+  --accent-green: #2A9D8F;
+  --accent-green-light: #E8F7F5;
+  --accent-green-border: #B5E4DD;
+}
+
+:root[data-session="3"] {
+  --accent: #7986CB;
+  --primary: var(--accent);
+  --primary-light: #EEF0FA;
+  --primary-border: #C5CBE9;
+  --accent-peach: #9FA8DA;
+  --accent-peach-dark: #5563B0;
+  --accent-peach-light: #F4F5FC;
+  --accent-peach-border: #D1D6F0;
+  --accent-green: #2A9D8F;
+  --accent-green-light: #E8F7F5;
+  --accent-green-border: #B5E4DD;
+  --primary-dark: #5563B0;
+}
+
+:root[data-session="4"] {
+  --accent: #F06292;
+  --primary: #E0487B;
+  --primary-light: #FFF0F5;
+  --primary-border: #F8BBD0;
+  --accent-peach: #F4A261;
+  --accent-peach-dark: #D97736;
+  --accent-peach-light: #FFF3E8;
+  --accent-peach-border: #FAD4B4;
+  --accent-green: #2A9D8F;
+  --accent-green-light: #E8F7F5;
+  --accent-green-border: #B5E4DD;
+  --primary-dark: #C22F62;
+}
+
+:root[data-session="5"] {
+  --accent: #FFB74D;
+  --primary: #C97010;
+  --primary-light: #FFF7E8;
+  --primary-border: #FFE0B2;
+  --accent-peach: #FFB74D;
+  --accent-peach-dark: #B86408;
+  --accent-peach-light: #FFF8EB;
+  --accent-peach-border: #FFD9A0;
+  --accent-green: #2A9D8F;
+  --accent-green-light: #E8F7F5;
+  --accent-green-border: #B5E4DD;
+}
+
+:root[data-session="6"] {
+  --accent: #9575CD;
+  --primary: var(--accent);
+  --primary-light: #F3EFFB;
+  --primary-border: #D5C6EE;
+  --accent-peach: #F4A261;
+  --accent-peach-dark: #D97736;
+  --accent-peach-light: #FFF3E8;
+  --accent-peach-border: #FAD4B4;
+  --accent-green: #2A9D8F;
+  --accent-green-light: #E8F7F5;
+  --accent-green-border: #B5E4DD;
+  --primary-dark: #6E4EB0;
+}
+
+:root[data-session="7"] {
+  --accent: #4FC3F7;
+  --primary: #0288D1;
+  --primary-light: #EAF7FE;
+  --primary-border: #B3E5FC;
+  --accent-peach: #F4A261;
+  --accent-peach-dark: #D97736;
+  --accent-peach-light: #FFF3E8;
+  --accent-peach-border: #FAD4B4;
+  --accent-green: #2A9D8F;
+  --accent-green-light: #E8F7F5;
+  --accent-green-border: #B5E4DD;
+}
+
+:root[data-session="8"] {
+  --accent: #81C784;
+  --primary: #3D8B40;
+  --primary-light: #EFF8EF;
+  --primary-border: #B9E1BB;
+  --accent-peach: #81C784;
+  --accent-peach-dark: #357A38;
+  --accent-peach-light: #F2FAF2;
+  --accent-peach-border: #C3E6C5;
+  --accent-green: #2E8B57;
+  --accent-green-light: #E8F7EE;
+  --accent-green-border: #B5E4C9;
+}
+
+:root[data-session="9"] {
+  --accent: #E57373;
+  --primary: #C84B4B;
+  --primary-light: #FFF1F1;
+  --primary-border: #F5C2C2;
+  --accent-peach: #E57373;
+  --accent-peach-dark: #B93E3E;
+  --accent-peach-light: #FFF4F4;
+  --accent-peach-border: #F6CACA;
+  --accent-green: #2A9D8F;
+  --accent-green-light: #E8F7F5;
+  --accent-green-border: #B5E4DD;
+}
+
+:root[data-session="10"] {
+  --accent: #5C6BC0;
+  --primary: #3F51B5;
+  --primary-light: #EEF0FA;
+  --primary-border: #C5CAE9;
+  --accent-peach: #5C6BC0;
+  --accent-peach-dark: #3949AB;
+  --accent-peach-light: #F3F4FC;
+  --accent-peach-border: #C5CAE9;
+  --accent-green: #2A9D8F;
+  --accent-green-light: #E8F7F5;
+  --accent-green-border: #B5E4DD;
+}

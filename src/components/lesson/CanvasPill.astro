@@ -1,0 +1,23 @@
+<div class="canvas-pill" style={Astro.props.style}><slot /></div>
+
+<style is:global>
+  .canvas-pill {
+    background-color: var(--primary-light);
+    border: 1px solid var(--primary-border);
+    border-radius: var(--radius-sm);
+    padding: 8px 11px;
+    font-size: 11.5px;
+    line-height: 1.45;
+  }
+
+  .kbd {
+    display: inline-block;
+    background-color: #FFFFFF;
+    border: 1px solid var(--primary-border);
+    border-radius: 5px;
+    padding: 0 6px;
+    font-weight: 700;
+    color: var(--primary);
+    font-size: 11px;
+  }
+</style>

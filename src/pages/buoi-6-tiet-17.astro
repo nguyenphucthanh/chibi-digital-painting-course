@@ -1,0 +1,128 @@
+---
+import LessonLayout from '../layouts/LessonLayout.astro';
+import { BulletList, VisualBox, ExampleRow, CompareGrid, CompareCard, SubBlock, CanvasPill, GestureGrid, GestureCard, BrushBox, BrushItem } from '../components/lesson';
+---
+
+<LessonLayout n={17}
+  badge="Vẽ Chibi Digital Cơ Bản • Procreate"
+  footer="Giáo trình Vẽ Chibi Digital Cơ Bản trên iPad & Procreate (12+)"
+  classTime="20 phút"
+  brush={"Studio Pen • Soft Brush"}
+>
+  <Fragment slot="visual">
+    <div class="header-visual" aria-label="Minh họa mắt chibi có highlight và má hồng">
+                <svg viewBox="0 0 110 110" width="102" height="102" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Nền má mềm -->
+                  <circle cx="55" cy="58" r="36" fill="#FFF3E8" stroke="#D5C6EE" stroke-width="2" />
+                  <!-- Má hồng pastel dưới mắt -->
+                  <ellipse cx="32" cy="74" rx="11" ry="6" fill="#FFABAB" opacity="0.68" />
+                  <ellipse cx="78" cy="74" rx="11" ry="6" fill="#FFABAB" opacity="0.68" />
+                  <!-- Mắt trái -->
+                  <ellipse cx="39" cy="56" rx="9" ry="11" fill="#4A3B6B" />
+                  <circle cx="36" cy="51" r="3.4" fill="#FFFFFF" />
+                  <circle cx="43" cy="61" r="1.7" fill="#FFFFFF" />
+                  <!-- Mắt phải -->
+                  <ellipse cx="71" cy="56" rx="9" ry="11" fill="#4A3B6B" />
+                  <circle cx="68" cy="51" r="3.4" fill="#FFFFFF" />
+                  <circle cx="75" cy="61" r="1.7" fill="#FFFFFF" />
+                  <!-- Miệng nhỏ cười -->
+                  <path d="M51 70 Q55 74 59 70" stroke="#6E4EB0" stroke-width="2.2" stroke-linecap="round" />
+                  <!-- Ngôi sao lấp lánh -->
+                  <path d="M88 18 L90.5 23.5 L96 26 L90.5 28.5 L88 34 L85.5 28.5 L80 26 L85.5 23.5 Z" fill="#9575CD" />
+                  <path d="M22 20 L23.5 23.5 L27 25 L23.5 26.5 L22 30 L20.5 26.5 L17 25 L20.5 23.5 Z" fill="#F4A261" />
+                </svg>
+              </div>
+  </Fragment>
+
+  <Fragment slot="art">
+    <BulletList>
+                <li><strong>Highlight tóc</strong> vẽ dạng vòng hoặc mảng nhỏ ở phía đón sáng.</li>
+                <li><strong>Thêm 2 chấm trắng trong mắt</strong> (1 to, 1 nhỏ) giúp mắt long lanh.</li>
+                <li><strong>Đặt má hồng nhẹ</strong> ngay sát dưới mắt để tăng độ dễ thương.</li>
+    </BulletList>
+    
+    <VisualBox label={"Trước & Sau khi thêm Highlight + Má hồng"}>
+      <ExampleRow>
+                    <img src="assets/tiet-17-spec-1.png" alt="Minh họa trước và sau khi thêm highlight và má hồng" style="max-width: 100%; height: auto;">
+      </ExampleRow>
+      <Fragment slot="caption">2 chấm sáng trong mắt + má hồng dưới mắt + vòng sáng tóc = Gương mặt có hồn</Fragment>
+    </VisualBox>
+    
+    <CompareGrid>
+      <CompareCard kind="do">
+        <svg viewBox="0 0 90 54" width="84" height="50" fill="none">
+                      <ellipse cx="32" cy="24" rx="8" ry="10" fill="#4A3B6B"></ellipse>
+                      <circle cx="29" cy="20" r="3" fill="#FFFFFF"></circle>
+                      <circle cx="35" cy="28" r="1.5" fill="#FFFFFF"></circle>
+                      <ellipse cx="58" cy="24" rx="8" ry="10" fill="#4A3B6B"></ellipse>
+                      <circle cx="55" cy="20" r="3" fill="#FFFFFF"></circle>
+                      <circle cx="61" cy="28" r="1.5" fill="#FFFFFF"></circle>
+                      <ellipse cx="26" cy="39" rx="9" ry="4.5" fill="#FF9AA2" opacity="0.65"></ellipse>
+                      <ellipse cx="64" cy="39" rx="9" ry="4.5" fill="#FF9AA2" opacity="0.65"></ellipse>
+                    </svg>
+        <Fragment slot="desc"><strong>1 chấm to + 1 chấm nhỏ</strong> &amp; má hồng nhẹ sát dưới mắt.</Fragment>
+      </CompareCard>
+      <CompareCard kind="dont">
+        <svg viewBox="0 0 90 54" width="84" height="50" fill="none">
+                      <ellipse cx="32" cy="24" rx="8" ry="10" fill="#4A3B6B"></ellipse>
+                      <circle cx="28" cy="19" r="2.2" fill="#FFFFFF"></circle>
+                      <circle cx="34" cy="19" r="2" fill="#FFFFFF"></circle>
+                      <circle cx="31" cy="25" r="2" fill="#FFFFFF"></circle>
+                      <circle cx="36" cy="29" r="1.8" fill="#FFFFFF"></circle>
+                      <circle cx="27" cy="28" r="1.6" fill="#FFFFFF"></circle>
+                      <ellipse cx="58" cy="24" rx="8" ry="10" fill="#4A3B6B"></ellipse>
+                      <circle cx="54" cy="19" r="2.2" fill="#FFFFFF"></circle>
+                      <circle cx="60" cy="19" r="2" fill="#FFFFFF"></circle>
+                      <circle cx="57" cy="25" r="2" fill="#FFFFFF"></circle>
+                      <circle cx="62" cy="29" r="1.8" fill="#FFFFFF"></circle>
+                      <circle cx="25" cy="42" r="7" fill="#E76F51" opacity="0.85"></circle>
+                      <circle cx="65" cy="42" r="7" fill="#E76F51" opacity="0.85"></circle>
+                    </svg>
+        <Fragment slot="desc"><strong>Chấm quá nhiều đốm sáng</strong> hoặc tô má hồng quá đậm, gắt.</Fragment>
+      </CompareCard>
+    </CompareGrid>
+  </Fragment>
+
+  <Fragment slot="tool">
+    <SubBlock title={"1. Tạo Layer Highlight phát sáng"}>
+      <CanvasPill>            Tạo Layer mới → chạm chữ <span class="kbd">N</span> đổi chế độ hòa trộn sang <span class="kbd">Add</span> hoặc <span class="kbd">Screen</span> (<strong>Opacity 40–60%</strong>).</CanvasPill>
+    </SubBlock>
+    
+    <SubBlock title={"2. Phủ má hồng mềm bằng Soft Brush"}>
+      <CanvasPill>            Dùng <span class="kbd">Soft Brush</span> với <strong>lực nhấn nhẹ duy nhất</strong> cho phần má hồng sát dưới mắt (không lạm dụng Soft Brush để đổ bóng).</CanvasPill>
+    </SubBlock>
+    
+    <SubBlock title={"3. Phân công Layer &amp; Cọ rõ ràng"}>
+      <BrushBox>
+        <Fragment slot="note">              Tách riêng 2 Layer ánh sáng và má hồng để dễ chỉnh độ đậm nhạt:</Fragment>
+        <BrushItem name={"Layer Highlight (Add/Screen)"}>Studio Pen • 40–60%</BrushItem>
+        <BrushItem name={"Layer Chấm sáng mắt"}>Studio Pen • Trắng 100%</BrushItem>
+        <BrushItem name={"Layer Má hồng"}>Soft Brush • Lực nhẹ</BrushItem>
+      </BrushBox>
+    </SubBlock>
+    
+    <SubBlock title={"4. Lưu ý nhỏ khi thêm điểm sáng"}>
+      <GestureGrid>
+        <GestureCard title={"Cùng hướng sáng"}>
+          <Fragment slot="icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6E4EB0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                              <path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8z"></path>
+                            </svg>
+          </Fragment>
+          Chấm mắt đặt theo nguồn sáng
+        </GestureCard>
+        <GestureCard title={"Màu má hồng"}>
+          <Fragment slot="icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6E4EB0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                              <circle cx="12" cy="12" r="7" fill="#FFD6DC" stroke="#E5738A"></circle>
+                            </svg>
+          </Fragment>
+          Chọn hồng đào / cam san hô
+        </GestureCard>
+      </GestureGrid>
+    </SubBlock>
+  </Fragment>
+
+  <Fragment slot="in-class">Vẽ <strong>Highlight tóc</strong>, <strong>ánh sáng mắt</strong> và <strong>má hồng</strong> cho nhân vật.</Fragment>
+  <Fragment slot="homework">Áp dụng trọn bộ <strong>Cel Shading + Highlight</strong> cho <strong>nhân vật bán thân ở Buổi 5</strong>.</Fragment>
+</LessonLayout>

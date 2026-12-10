@@ -1,0 +1,35 @@
+---
+import '../styles/index.css';
+
+const courses = [
+  { href: '/chibi-drawing-level-1', title: 'Chibi Drawing Level 1', desc: 'Nền tảng vẽ chibi cơ bản.' },
+  { href: '/chibi-drawing-level-2', title: 'Chibi Drawing Level 2', desc: 'Nâng cao: tạo dáng, biểu cảm, chi tiết.' },
+  { href: '/digital-painting-course', title: 'Digital Painting', desc: 'Vẽ chibi digital & chuyên đề màu sắc trên Procreate.' },
+];
+---
+
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chibi Digital Course</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Quicksand:wght@600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="container">
+      <h1 style="font-family: var(--font-heading)">Chibi Digital Course</h1>
+      <div class="lessons-grid">
+        {courses.map((c) => (
+          <a class="lesson-card" href={c.href}>
+            <h3 class="lesson-name">{c.title}</h3>
+            <p class="lesson-goal">{c.desc}</p>
+            <span class="open-link">Xem khóa học →</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </body>
+</html>
