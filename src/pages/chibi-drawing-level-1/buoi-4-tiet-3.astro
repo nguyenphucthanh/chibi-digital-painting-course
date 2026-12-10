@@ -1,0 +1,33 @@
+---
+import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard } from '../../components/lesson';
+---
+
+<ChibiLessonLayout session={4} n={3} title="Trang phục người Do Thái" goal="Vẽ trang phục người Do Thái thời Kinh Thánh ở mức độ đơn giản (1-2 lớp, một ít phụ kiện)." sessionTitle="Trang phục, ký họa dáng, một số động tác - tư thế nâng cao">
+  <Fragment slot="visual"><div class="header-visual"><img src="/assets/outfit-sample.png" alt="" style="height:90px;width:auto" /></div></Fragment>
+
+    <SubBlock title="Trang phục cơ bản (thời Kinh Thánh)">
+      <VisualBox label="Chibi 3 đầu • Áo dạng váy, áo choàng (không có quần)">
+        <img src="/assets/outfit-sample.png" style="max-width: 100%; height: auto;" />
+      </VisualBox>
+      <BulletList>
+        <li><strong>Nam – áo ngắn tới đầu gối</strong>: có thắt lưng, khăn quấn đầu.</li>
+        <li><strong>Nam – áo dài &amp; áo khoác ngoài</strong>: áo dài mắt cá, thêm lớp áo khoác.</li>
+        <li><strong>Nữ – áo dài &amp; khăn trùm đầu</strong>: khăn kiểu Đức Mẹ, thắt lưng nơ.</li>
+        <li><strong>Pha-ri-sêu / Kinh sư</strong>: áo choàng dài có tua rua (tzitzit).</li>
+      </BulletList>
+    </SubBlock>
+    <SubBlock title="Mức độ đơn giản">
+      <BulletList>
+        <li>Chỉ <strong>1-2 lớp</strong> áo, thêm <strong>1 ít phụ kiện</strong> (thắt lưng, khăn, gậy, cuộn sách).</li>
+        <li>Vẽ khối <strong>áo dài như hình thang</strong> phủ lên khung xương, bo nét sau.</li>
+      </BulletList>
+    </SubBlock>
+    <CompareGrid>
+      <CompareCard kind="do"><Fragment slot="desc">Giữ <strong>1-2 lớp</strong>, nếp áo <strong>ít và gọn</strong>.</Fragment></CompareCard>
+      <CompareCard kind="dont"><Fragment slot="desc">Thêm quá nhiều <strong>lớp, nếp gấp, phụ kiện</strong> → rối, mất dáng nhân vật.</Fragment></CompareCard>
+    </CompareGrid>
+
+  <Fragment slot="in-class">Vẽ trang phục người Do Thái ở mức <strong>đơn giản</strong> (1-2 lớp, 1 ít phụ kiện).</Fragment>
+  <Fragment slot="homework">Vẽ <strong>Chúa Giêsu</strong> (áo 1 hoặc 2 lớp, có hoặc không có vải chéo màu đỏ), <strong>Đức Mẹ</strong>, và <strong>Thánh Bổn Mạng của mình</strong>.</Fragment>
+</ChibiLessonLayout>

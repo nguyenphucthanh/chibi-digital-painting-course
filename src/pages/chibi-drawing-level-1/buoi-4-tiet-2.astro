@@ -1,0 +1,35 @@
+---
+import ChibiLessonLayout from '../../layouts/ChibiLessonLayout.astro';
+import { BulletList, VisualBox, SubBlock, CompareGrid, CompareCard } from '../../components/lesson';
+---
+
+<ChibiLessonLayout session={4} n={2} title="Vẽ bàn tay và bàn chân" goal="Vẽ bàn tay, bàn chân đơn giản bằng cách quy hình trước rồi mới chia ngón." sessionTitle="Trang phục, ký họa dáng, một số động tác - tư thế nâng cao">
+  <Fragment slot="visual"><div class="header-visual"><img src="/assets/hand-and-feet.png" alt="" style="height:90px;width:auto" /></div></Fragment>
+
+    <VisualBox label="Cách vẽ bàn tay &amp; bàn chân đơn giản">
+      <img src="/assets/hand-and-feet.png" style="max-width: 100%; height: auto;" />
+    </VisualBox>
+    <SubBlock title="Bàn tay">
+      <ol class="steps">
+        <li>Quy hình <strong>lòng bàn tay bằng hình tròn</strong>.</li>
+        <li>Mở rộng từ lòng bàn tay dài ra → chỗ cho <strong>4 ngón</strong> (cả quy hình giống <strong>trái xoài</strong>).</li>
+        <li>Quy hình cho <strong>ngón cái</strong>.</li>
+        <li><strong>Chia các ngón</strong>.</li>
+        <li><strong>Tỉa</strong> đầu ngón cho tròn trịa.</li>
+      </ol>
+    </SubBlock>
+    <SubBlock title="Bàn chân">
+      <ol class="steps">
+        <li>Vẽ <strong>hình thang</strong> để quy hình bàn chân.</li>
+        <li>Dùng phần nhỏ ở mũi bàn chân chia <strong>5 ngón</strong>: ngón cái to nhất, chiếm khoảng <strong>1/4</strong>; phần còn lại chia 4 ngón.</li>
+        <li><strong>Tỉa</strong> đầu ngón, gót, lòng bàn chân cho tròn trịa.</li>
+      </ol>
+    </SubBlock>
+    <CompareGrid>
+      <CompareCard kind="do"><Fragment slot="desc"><strong>Quy hình khối</strong> trước, chia ngón sau.</Fragment></CompareCard>
+      <CompareCard kind="dont"><Fragment slot="desc">Vẽ <strong>từng ngón</strong> ngay từ đầu → sai tỉ lệ, bàn tay méo.</Fragment></CompareCard>
+    </CompareGrid>
+
+  <Fragment slot="in-class">Luyện vẽ <strong>bàn tay và bàn chân</strong> theo từng bước quy hình.</Fragment>
+  <Fragment slot="homework">Vẽ <strong>bàn tay và bàn chân</strong> ở vài tư thế khác nhau theo các bước đã học.</Fragment>
+</ChibiLessonLayout>
