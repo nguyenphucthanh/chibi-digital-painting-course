@@ -23,9 +23,9 @@ const tone = {
 }[kind];
 ---
 
-<article class:list={['flex flex-col gap-[11px] rounded-lg border-[1.5px] bg-white px-[15px] py-3.5', tone.panel]}>
-  <div class:list={['flex items-center gap-[9px] border-b-[1.5px] border-dashed pb-2', tone.rule]}>
-    <div class:list={['flex size-[30px] shrink-0 items-center justify-center rounded-[9px]', tone.icon]}>
+<article class:list={['flex flex-col gap-3 rounded-lg border-2 bg-white px-4 py-3.5', tone.panel]}>
+  <div class:list={['flex items-center gap-2 border-b-2 border-dashed pb-2', tone.rule]}>
+    <div class:list={['flex size-8 shrink-0 items-center justify-center rounded-sm', tone.icon]}>
       {icon ? <Fragment set:html={icon} /> : <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
         {kind === 'art' ? (
           <>
@@ -45,7 +45,7 @@ const tone = {
         )}
       </svg>}
     </div>
-    <h2 class:list={['font-heading text-[0.9062rem] font-bold tracking-[0.4px] uppercase', tone.title]}>{title}</h2>
+    <h2 class:list={['font-heading text-base font-bold tracking-wide uppercase', tone.title]}>{title}</h2>
   </div>
   <slot />
 </article>

@@ -11,9 +11,9 @@ const meta = {
 }[kind];
 ---
 
-<div class:list={['flex flex-col gap-[5px] rounded-lg border-[1.5px] px-[15px] py-3', meta.card]}>
+<div class:list={['flex flex-col gap-1 rounded-lg border border-x-6 px-4 py-3 shadow-xl', meta.card]}>
   <div class="flex items-center justify-between gap-2">
-    <div class:list={['inline-flex items-center gap-1.5 font-heading text-[0.8438rem] font-bold', meta.accent]}>
+    <div class:list={['inline-flex items-center gap-1.5 font-heading text-sm font-bold', meta.accent]}>
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
         {kind === 'class' ? (
           <>
@@ -29,7 +29,7 @@ const meta = {
       </svg>
       {meta.title}
     </div>
-    <span class:list={['rounded-full bg-white px-2 py-0.5 text-[0.6562rem] font-bold', meta.accent]}>{time ?? meta.time}</span>
+    <span class:list={['rounded-full bg-white px-2 py-0.5 text-xs font-bold', meta.accent]}>{time ?? meta.time}</span>
   </div>
-  <p class="text-[0.7188rem] leading-[1.48] text-ink"><slot /></p>
+  <p class="text-xs leading-normal text-ink"><slot /></p>
 </div>

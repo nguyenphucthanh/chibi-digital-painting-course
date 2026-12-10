@@ -12,13 +12,13 @@ const { session, n, back = '/digital-painting-course', backLabel = 'Giáo trình
 
 <!-- Screen-only app bar: back to index (left), print / PDF (right). Hidden when printing. -->
 <header
-  class="sticky top-0 z-100 -mx-3 mb-4 flex items-center justify-between gap-3 border-b border-[#E3E6EC] bg-paper/88 px-4 py-2.5 backdrop-blur-[10px] mobile:px-3 mobile:py-2 print:hidden"
+  class="sticky top-0 z-100 -mx-3 mb-4 flex items-center justify-between gap-3 border-b border-[#E3E6EC] bg-paper/88 px-4 py-2.5 backdrop-blur-sm mobile:px-3 mobile:py-2 print:hidden"
 >
   <BackLink href={back} label={backLabel} class="mobile:mr-auto" />
-  <span class="flex-1 text-center font-heading text-[0.875rem] font-bold text-muted mobile:hidden">Buổi {session} • Tiết {n}</span>
+  <span class="flex-1 text-center font-heading text-sm font-bold text-muted mobile:hidden">Buổi {session} • Tiết {n}</span>
   <button
     type="button"
-    class="ml-auto inline-flex cursor-pointer items-center gap-2 rounded-full border-none bg-[linear-gradient(135deg,var(--primary),var(--primary-dark))] px-4 py-2 font-heading text-[0.875rem] font-bold text-white shadow-none transition duration-150 hover:-translate-y-0.5 hover:shadow-[0_8px_22px_color-mix(in_srgb,var(--primary)_45%,transparent)] active:translate-y-0 mobile:px-3 mobile:py-[9px]"
+    class="ml-auto inline-flex cursor-pointer items-center gap-2 rounded-full border-none bg-[linear-gradient(135deg,var(--primary),var(--primary-dark))] px-4 py-2 font-heading text-sm font-bold text-white shadow-none transition duration-150 hover:-translate-y-0.5 hover:shadow-[0_8px_22px_color-mix(in_srgb,var(--primary)_45%,transparent)] active:translate-y-0 mobile:px-3 mobile:py-2"
     onclick="window.print()"
   >
     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">

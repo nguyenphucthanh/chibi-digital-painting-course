@@ -10,7 +10,7 @@ const courses = [
 ---
 
 <IndexLayout title="Chibi Digital Course">
-  <h1 class="font-heading text-[clamp(1.5rem,3vw,2rem)] leading-[1.25] font-bold text-ink">Chibi Digital Course</h1>
+  <h1 class="font-heading text-[clamp(1.5rem,3vw,2rem)] leading-tight font-bold text-ink">Chibi Digital Course</h1>
   <div class="grid grid-cols-3 gap-3.5 max-[900px]:grid-cols-2 max-[620px]:grid-cols-1">
     {courses.map((c) => <IndexCard href={c.href} title={c.title} goal={c.desc} cta="Xem khóa học →" />)}
   </div>

@@ -2,8 +2,8 @@
 // Tinted box: optional note (slot "note"), optional artwork (slot "visual"), optional list of <BrushItem> (default slot).
 ---
 
-<div class="flex flex-col gap-1.5 rounded-md border border-primary-border bg-[color-mix(in_srgb,var(--primary-light)_25%,#fff)] px-[11px] py-[9px]">
-  {Astro.slots.has('note') && <div class="text-[0.675rem] leading-[1.35] text-muted"><slot name="note" /></div>}
+<div class="flex flex-col gap-1.5 rounded-md border border-primary-border bg-[color-mix(in_srgb,var(--primary-light)_25%,#fff)] px-3 py-2">
+  {Astro.slots.has('note') && <div class="text-xs leading-snug text-muted"><slot name="note" /></div>}
   <slot name="visual" />
-  {Astro.slots.has('default') && <ul class="flex list-none flex-col gap-[4.5px]"><slot /></ul>}
+  {Astro.slots.has('default') && <ul class="flex list-none flex-col gap-1"><slot /></ul>}
 </div>

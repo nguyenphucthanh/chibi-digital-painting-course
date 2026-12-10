@@ -7,8 +7,8 @@ const { brush, label = 'Cọ dùng hôm nay:' } = Astro.props;
 ---
 
 <div
-  class="mt-auto flex items-center justify-between gap-2 rounded-md bg-[linear-gradient(135deg,var(--primary),var(--primary-dark))] px-[13px] py-[9px] text-[0.7375rem] text-white"
+  class="mt-auto flex items-center justify-between gap-2 rounded-md bg-[linear-gradient(135deg,var(--primary),var(--primary-dark))] px-3 py-2 text-xs text-white"
 >
   <span>{label}</span>
-  <strong class="rounded-full bg-white/20 px-[9px] py-0.5 font-heading text-[0.8125rem]">{brush}</strong>
+  <strong class="rounded-full bg-white/20 px-2 py-0.5 font-heading text-sm">{brush}</strong>
 </div>

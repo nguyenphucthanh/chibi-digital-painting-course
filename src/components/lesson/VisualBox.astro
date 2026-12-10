@@ -5,7 +5,7 @@ interface Props {
 ---
 
 <div class="flex flex-col gap-2 rounded-md border border-peach-border bg-peach-light px-3 py-2.5">
-  <div class="font-heading text-[0.7188rem] font-bold tracking-[0.3px] text-peach-dark uppercase">{Astro.props.label}</div>
+  <div class="font-heading text-xs font-bold tracking-wide text-peach-dark uppercase">{Astro.props.label}</div>
   <slot />
-  {Astro.slots.has('caption') && <div class="mt-0.5 text-center text-[0.6562rem] font-medium text-muted"><slot name="caption" /></div>}
+  {Astro.slots.has('caption') && <div class="mt-0.5 text-center text-xs font-medium text-muted"><slot name="caption" /></div>}
 </div>

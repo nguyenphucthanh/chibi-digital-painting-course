@@ -44,7 +44,7 @@ const toolIcon = Astro.slots.has('tool-icon') ? await Astro.slots.render('tool-i
 >
   <slot name="visual" slot="visual" />
 
-  <section class="grid flex-none grid-cols-[1fr_1fr] gap-[5mm] screen:*:min-w-0 mobile:grid-cols-1 print:min-h-0 print:flex-1">
+  <section class="grid flex-none grid-cols-2 gap-5 screen:*:min-w-0 mobile:grid-cols-1 print:min-h-0 print:flex-1">
     <Panel kind="art" icon={artIcon}>
       <slot name="art" />
     </Panel>
